@@ -61,6 +61,26 @@ for _q in ["promo code", "code"]:
         FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
                       + f"&forumchoice%5B%5D=9&searchin=first&sort=newest&rss=1&page={_p}"))
 CODE_DAYS = 7               # 할인코드 딜은 7일까지 보여준다 (가격은 24시간 지나면 숨김)
+# 미국 인기 딜 블로그들 (유명 브랜드 아마존 딜과 할인코드가 많음)
+BLOG_FEEDS = [
+    ("Hip2Save", "https://hip2save.com/feed/"),
+    ("Hip2Save", "https://hip2save.com/category/amazon/feed/"),
+    ("Hip2Save", "https://hip2save.com/category/beauty/feed/"),
+    ("KrazyCouponLady", "https://thekrazycouponlady.com/feed"),
+    ("KrazyCouponLady", "https://thekrazycouponlady.com/deals/amazon/feed"),
+    ("9to5Toys", "https://9to5toys.com/feed/"),
+    ("9to5Toys", "https://9to5toys.com/guides/amazon/feed/"),
+    ("PassionForSavings", "https://passionforsavings.com/feed/"),
+    ("LivingRichWithCoupons", "https://www.livingrichwithcoupons.com/feed"),
+    ("TheFreebieGuy", "https://thefreebieguy.com/feed/"),
+    ("MojoSavings", "https://www.mojosavings.com/feed"),
+    ("BensBargains", "https://www.bensbargains.com/rss/"),
+    ("DealNews", "https://www.dealnews.com/c142/Health-Beauty/?rss=1"),
+    ("DealNews", "https://www.dealnews.com/c202/Clothing-Accessories/?rss=1"),
+    ("DealNews", "https://www.dealnews.com/c196/Home-Garden/?rss=1"),
+    ("DealNews", "https://www.dealnews.com/s313/Amazon/?rss=1"),
+]
+FEEDS += BLOG_FEEDS
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "deals.json")
@@ -182,6 +202,17 @@ def parse_item(source, item):
     lower = strip_tags(desc_html).lower() + " " + title.lower()
 
     asin = find_asin(blob)
+    if not asin:
+        for short in re.findall(r'https?://(?:amzn\.to|a\.co|link\.amazon)/[A-Za-z0-9/_\-]+', html.unescape(desc_html or "") + " " + link)[:2]:
+            key = "short:" + short
+            if key in LINK_ASIN:
+                asin = LINK_ASIN[key] or None
+            elif RESOLVE_BUDGET[0] > 0:
+                RESOLVE_BUDGET[0] -= 1
+                asin = find_asin(resolve(short))
+                LINK_ASIN[key] = asin or ""
+            if asin:
+                break
     if not asin and ("amazon" in lower):
         asin = resolve_asin(link, desc_html)  # 딜 사이트의 이동 링크를 따라가서 아마존 상품번호를 찾는다
     if not asin:
@@ -228,7 +259,8 @@ def parse_item(source, item):
         if m and m.group(1).startswith("http"):
             image = m.group(1)
 
-    clean = re.sub(r"\s*(?:at|@)\s*Amazon.*$", "", title, flags=re.I)
+    clean = re.sub(r"\s*(?:at|@|on)\s*Amazon.*$", "", title, flags=re.I)
+    clean = re.sub(r"\s+(?:Only|Just|As Low As|Under|from)\s+\$.*$", "", clean, flags=re.I)
     clean = re.sub(r"\s+(?:\$\s?[\d,.]+|\d+(?:\.\d+)?%\s*off|w/\s|\+\s*Free).*$", "", clean, flags=re.I)
     clean = re.sub(r"^(?:Select Accounts|PRIME|AMAZON)\s*:?\s*(?:with code \S+\s*)?", "", clean, flags=re.I)
     clean = re.sub(r"[\s–—\-,:]+$", "", clean)
