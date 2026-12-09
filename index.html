@@ -3,145 +3,194 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>미쿡집핫딜 · 미국 아마존 할인코드 모음</title>
-<meta name="description" content="미국 아마존 핫딜과 숨은 할인코드를 매시간 자동으로 모아요. 코드를 누르면 바로 복사돼요.">
+<title>미쿡집핫딜 · 미국 아마존 할인코드</title>
+<meta name="claude:search" content="A Korean price-comparison style page for US Amazon deals and promo codes. Visitors search, pick a category like beauty, food, fashion or home, and browse product cards with list price, sale price, ratings and copyable promo codes. Clean white and bright blue shopping-portal look.">
+<meta name="description" content="미국 아마존 할인코드와 핫딜을 15분마다 모아요. 별점 4.0 이상, 정가와 할인가를 그대로 보여드려요.">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
 <style>
+  /* VOICE 깔끔한 가격비교 포털 / IDEA 쇼핑 앱 첫 화면 / PICTURE 파란 배너와 카테고리 아이콘 / COLOUR 스마트 블루 #0092FF, 그레이, 할인 레드 / TYPE Pretendard */
   :root{
-    --bg:#fbf7f2; --card:#fff; --ink:#1d1a17; --muted:#857c72; --line:#ece4da;
-    --accent:#e0483e; --accent-soft:#fde9e6; --navy:#1f2a44; --green:#2f7d5b; --green-soft:#e3f3ea;
+    --blue:#0092ff; --blue-d:#0077d9; --blue-l:#e8f4ff; --blue-ll:#f3f9ff;
+    --ink:#1b1d21; --sub:#5f6670; --mute:#9aa1aa; --line:#e9ecf0; --bg:#f4f6f9; --card:#fff;
+    --red:#ff3b3b; --star:#ffb400;
   }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
-  header{position:sticky;top:0;z-index:10;background:rgba(251,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .bar{display:flex;align-items:center;gap:12px;height:60px}
-  .logo{font-weight:800;font-size:20px;letter-spacing:-.5px;text-decoration:none}
-  .logo span{color:var(--accent)}
-  .bar .sp{flex:1}
-  .pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:600 13px inherit;cursor:pointer;text-decoration:none;white-space:nowrap}
-  .pill.ig{display:inline-flex;align-items:center;justify-content:center;width:38px;height:34px;padding:0;color:#c13584}
-  .pill.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-  .hero{padding:34px 0 18px}
-  .hero h1{font-size:clamp(26px,5vw,40px);line-height:1.2;margin:0 0 10px;letter-spacing:-1px}
-  .hero h1 em{font-style:normal;color:var(--accent)}
-  .hero p{margin:0;color:var(--muted);font-size:15px}
-  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,170px));gap:10px;margin:20px 0 6px}
-  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-  .stat b{display:block;font-size:22px}
-  .stat small{color:var(--muted);font-size:12px}
-  .controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 14px}
-  .controls input{flex:1;min-width:180px;border:1px solid var(--line);border-radius:999px;padding:9px 14px;font:inherit;background:#fff}
-  .controls select{border:1px solid var(--line);border-radius:999px;padding:8px 12px;font:600 13px inherit;background:#fff}
-  .cats{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;margin-top:14px;scrollbar-width:none}
-  .cats::-webkit-scrollbar{display:none}
-  .cat{flex:none;border:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;font:700 14px inherit;cursor:pointer;color:var(--ink)}
-  .cat.on{background:var(--accent);border-color:var(--accent);color:#fff}
-  .stars{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px}
-  .stars b{color:#f5a623;font-size:13px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding-bottom:40px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;position:relative}
-  .card{padding-top:0;overflow:hidden}
-  .img{margin:0 -16px;aspect-ratio:1/1;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;position:relative}
-  .img img{width:100%;height:100%;object-fit:contain;padding:10px;box-sizing:border-box}
-  .img .ph{font-size:44px;opacity:.25}
-  .img .badge{position:absolute;top:12px;left:12px;font-size:15px;background:var(--accent);color:#fff}
-  .pick{font-size:11px;font-weight:800;color:#fff;background:var(--navy);border-radius:6px;padding:3px 7px}
-  .note{margin:0;font-size:13px;color:var(--ink);background:#fff6d9;border-radius:8px;padding:6px 8px}
-  .top{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-  .badge{font-weight:800;font-size:13px;color:var(--accent);background:var(--accent-soft);border-radius:8px;padding:3px 8px}
-  .tag{font-size:11px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 6px}
-  .save{position:absolute;top:10px;right:10px;z-index:2;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:16px;cursor:pointer;color:#bbb}
-  .save.on{color:var(--accent)}
-  .title{font-weight:600;font-size:15px;line-height:1.4;margin:0;padding-right:20px}
-  .title small{display:block;color:var(--muted);font-weight:400;font-size:12px;margin-top:3px}
-  .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-  .plist{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:2px}
-  .plist .row{display:flex;justify-content:space-between;gap:6px}
-  .plist .row b{color:var(--ink)}
-  .plist .row.final b{color:var(--accent);font-size:18px}
-  .pat{font-size:11px;color:var(--muted)}
-  .price b{font-size:22px}
-  .price s{color:var(--muted);font-size:13px}
-  .code{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--accent-soft);color:var(--accent);border-radius:12px;padding:9px 12px;cursor:pointer;font-family:ui-monospace,Menlo,monospace;font-weight:800;letter-spacing:1px}
-  .code span{font-family:Pretendard,sans-serif;font-size:12px;letter-spacing:0;font-weight:700;background:var(--accent);color:#fff;border-radius:7px;padding:3px 8px}
-  .clip{background:var(--green-soft);color:var(--green);border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600}
-  .go{margin-top:auto;display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;border-radius:12px;padding:11px;font-weight:700;font-size:14px}
-  .meta{font-size:11px;color:var(--muted)}
-  .nop{font-size:13px;font-weight:600;color:var(--muted)}
-  .empty{text-align:center;color:var(--muted);padding:60px 0}
-  @media(max-width:600px){
-    .cats{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;margin-top:14px;scrollbar-width:none}
-  .cats::-webkit-scrollbar{display:none}
-  .cat{flex:none;border:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;font:700 14px inherit;cursor:pointer;color:var(--ink)}
-  .cat.on{background:var(--accent);border-color:var(--accent);color:#fff}
-  .stars{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px}
-  .stars b{color:#f5a623;font-size:13px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-    .card{padding:0 12px 12px;gap:8px;border-radius:14px}
-    .img{margin:0 -12px}
-    .title{font-size:13px;padding-right:0}.title small{font-size:11px}
-    .price b{font-size:17px}.price s{font-size:11px}
-    .code{padding:7px 8px;font-size:12px;letter-spacing:.5px}.code span{font-size:11px}
-    .clip{font-size:11px;padding:6px 8px}
-    .go{padding:9px;font-size:12px}
-    .meta{display:none}
-    .img .badge{font-size:12px;top:8px;left:8px}
-    .save{width:30px;height:30px;font-size:13px;top:6px;right:6px}
-  }
-  footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:12px;line-height:1.7}
-  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
-  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  *{box-sizing:border-box;min-width:0}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;cursor:pointer}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+  /* 헤더 */
+  header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+  .top{display:flex;align-items:center;gap:10px;height:56px}
+  .logo{display:flex;align-items:baseline;gap:6px;font-weight:900;font-size:23px;letter-spacing:-1px;color:var(--blue)}
+  .logo small{font-size:11px;font-weight:600;color:var(--mute);letter-spacing:0}
+  .sp{flex:1}
+  .ibtn{width:38px;height:38px;border:0;background:none;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;color:var(--sub);position:relative}
+  .ibtn:hover{background:var(--bg)}
+  .ibtn.on{color:var(--red)}
+  .ibtn .cnt{position:absolute;top:3px;right:2px;min-width:16px;height:16px;border-radius:8px;background:var(--red);color:#fff;font-size:10px;font-weight:700;line-height:16px;padding:0 4px}
+  .ibtn .cnt:empty,.ibtn .cnt[data-n="0"]{display:none}
+  .lang{border:1px solid var(--line);background:#fff;border-radius:8px;height:30px;padding:0 9px;font-size:12px;font-weight:700;color:var(--sub)}
+  .search{padding:0 0 12px}
+  .sbox{display:flex;align-items:center;gap:8px;border:2px solid var(--blue);border-radius:12px;height:46px;padding:0 12px;background:#fff}
+  .sbox input{flex:1;border:0;outline:0;font:16px inherit;background:none}
+  .sbox svg{color:var(--blue);flex:none}
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap bar">
-    <a class="logo" href="./">미쿡집<span>핫딜</span></a>
-    <div class="sp"></div>
-    <button class="pill" id="savedBtn">♥ <span id="savedCount">0</span></button>
-    <a class="pill ig" href="https://instagram.com/mikook.zip" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-    <button class="pill" id="langBtn">EN</button>
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="./">미쿡집핫딜<small>US Amazon</small></a>
+      <div class="sp"></div>
+      <button class="ibtn" id="savedBtn" aria-label="찜한 딜">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+        <span class="cnt" id="savedCount"></span>
+      </button>
+      <a class="ibtn" href="https://instagram.com/mikook.zip" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <button class="lang" id="langBtn">EN</button>
+    </div>
+    <div class="search">
+      <label class="sbox">
+        <input id="q" type="search" autocomplete="off">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </label>
+    </div>
   </div>
 </header>
 
+<style>
+  /* 배너 */
+  .banners{padding:14px 0 4px}
+  .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;scrollbar-width:none;border-radius:16px}
+  .track::-webkit-scrollbar{display:none}
+  .bn{flex:0 0 100%;scroll-snap-align:start;border-radius:16px;padding:22px 22px;min-height:132px;color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:4px}
+  .bn h2{margin:0;font-size:21px;line-height:1.3;letter-spacing:-.5px;font-weight:800}
+  .bn p{margin:0;font-size:13px;opacity:.9}
+  .bn .big{font-size:30px;font-weight:900;letter-spacing:-1px}
+  .bn svg.deco{position:absolute;right:-10px;bottom:-14px;width:150px;height:150px;opacity:.18}
+  .b1{background:linear-gradient(120deg,#0092ff,#0063d1)}
+  .b2{background:linear-gradient(120deg,#ff7a9c,#ff4f7b)}
+  .b3{background:linear-gradient(120deg,#1b2b4b,#33507f)}
+  .dots{display:flex;justify-content:center;gap:5px;margin-top:8px}
+  .dots i{width:6px;height:6px;border-radius:3px;background:#cfd6de;transition:.2s}
+  .dots i.on{width:16px;background:var(--blue)}
+  @media(min-width:760px){.bn{flex-basis:calc(50% - 5px)}.bn h2{font-size:23px}}
+</style>
 <main class="wrap">
-  <section class="hero">
-    <h1 data-i18n="h1"></h1>
-    <p data-i18n="sub"></p>
-    <div class="stats">
-      <div class="stat"><b id="sDeals">0</b><small data-i18n="sDeals"></small></div>
-      <div class="stat"><b id="sCodes">0</b><small data-i18n="sCodes"></small></div>
-      <div class="stat"><b id="sUpdated">–</b><small data-i18n="sUpdated"></small></div>
+  <section class="banners" aria-label="배너">
+    <div class="track" id="track">
+      <a class="bn b1" href="#" data-go="code">
+        <p data-i18n="b1a"></p>
+        <h2><span class="big" id="bCodes">0</span><span data-i18n="b1b"></span></h2>
+        <p data-i18n="b1c"></p>
+        <svg class="deco" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M3 9V5a2 2 0 0 1 2-2h4l12 12-6 6L3 9z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+      </a>
+      <a class="bn b2" href="#" data-go="kbeauty">
+        <p data-i18n="b2a"></p>
+        <h2 data-i18n="b2b"></h2>
+        <p data-i18n="b2c"></p>
+        <svg class="deco" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M9 3h6v4H9zM8 7h8l1 14H7z"/></svg>
+      </a>
+      <a class="bn b3" href="#" data-go="best">
+        <p data-i18n="b3a"></p>
+        <h2 data-i18n="b3b"></h2>
+        <p data-i18n="b3c"></p>
+        <svg class="deco" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </a>
     </div>
+    <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
   </section>
 
-  <div class="cats" id="cats">
-    <button class="cat on" data-cat="all" data-i18n="cAll"></button>
-    <button class="cat" data-cat="kbeauty" data-i18n="cBeauty"></button>
-    <button class="cat" data-cat="food" data-i18n="cFood"></button>
-    <button class="cat" data-cat="fashion" data-i18n="cFashion"></button>
-    <button class="cat" data-cat="living" data-i18n="cLiving"></button>
-  </div>
-  <div class="controls">
-    <button class="pill on" data-tab="all" data-i18n="tAll"></button>
-    <button class="pill" data-tab="code" data-i18n="tCode"></button>
-    <input id="q" type="search">
-    <select id="sort">
+<style>
+  /* 카테고리 아이콘 */
+  .cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:#fff;border-radius:16px;padding:14px 6px 10px;margin:12px 0}
+  .cat{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--sub);padding:2px 0}
+  .cat .ic{width:48px;height:48px;border-radius:16px;background:var(--blue-ll);color:var(--blue);display:flex;align-items:center;justify-content:center;transition:.15s}
+  .cat.on{color:var(--blue);font-weight:800}
+  .cat.on .ic{background:var(--blue);color:#fff}
+</style>
+  <nav class="cats" id="cats">
+    <button class="cat on" data-cat="all"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></span><span data-i18n="cAll"></span></button>
+    <button class="cat" data-cat="kbeauty"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 2h6v5H9zM7 7h10v13a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M7 12h10"/></svg></span><span data-i18n="cBeauty"></span></button>
+    <button class="cat" data-cat="food"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></span><span data-i18n="cFood"></span></button>
+    <button class="cat" data-cat="fashion"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 3 3 6l2 5 2-1v11h10V10l2 1 2-5-5-3a4 4 0 0 1-8 0z"/></svg></span><span data-i18n="cFashion"></span></button>
+    <button class="cat" data-cat="living"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span data-i18n="cLiving"></span></button>
+  </nav>
+
+<style>
+  /* 목록 */
+  .listhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 10px}
+  .listhead h3{margin:0;font-size:18px;letter-spacing:-.4px}
+  .listhead h3 em{font-style:normal;color:var(--blue)}
+  .bar{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:18px;height:34px;padding:0 14px;font-size:13px;font-weight:700;color:var(--sub)}
+  .chip.on{border-color:var(--blue);color:var(--blue);background:var(--blue-ll)}
+  .bar .sp{flex:1}
+  .bar select{border:0;background:none;font:700 13px inherit;color:var(--sub);padding:6px 2px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-bottom:30px}
+  @media(min-width:760px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
+  .card{background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+  .thumb{display:block;aspect-ratio:1/1;background:#fff;position:relative;border-bottom:1px solid var(--line)}
+  .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:12px}
+  .thumb .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#d5dbe2}
+  .heart{position:absolute;top:8px;right:8px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:center;color:#c3c9d1;z-index:2}
+  .heart.on{color:var(--red)}
+  .badges{position:absolute;left:8px;top:8px;display:flex;gap:4px;z-index:2}
+  .bdg{font-size:10.5px;font-weight:800;border-radius:5px;padding:2px 6px;background:var(--blue);color:#fff}
+  .bdg.pick{background:var(--ink)}
+  .body{padding:10px 11px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .name{font-size:13.5px;line-height:1.4;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+  .orig{font-size:12px;color:var(--mute);display:flex;gap:4px;align-items:center}
+  .orig s{color:var(--mute)}
+  .now{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .now .pct{color:var(--red);font-weight:900;font-size:17px}
+  .now b{font-size:18px;font-weight:900;letter-spacing:-.3px;white-space:nowrap}
+  .now small{font-size:11px;color:var(--blue);font-weight:700}
+  .meta{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--mute);flex-wrap:wrap}
+  .meta .st{color:var(--ink);font-weight:700;display:inline-flex;align-items:center;gap:2px}
+  .meta .st svg{color:var(--star)}
+  .code{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:6px;background:var(--blue-l);border:0;border-radius:9px;padding:7px 8px 7px 10px;width:100%;text-align:left}
+  .code code{font:800 13px ui-monospace,Menlo,monospace;color:var(--blue-d);letter-spacing:.5px;overflow:hidden;text-overflow:ellipsis}
+  .code span{flex:none;background:var(--blue);color:#fff;font-size:11px;font-weight:700;border-radius:6px;padding:3px 8px}
+  .buy{display:flex;align-items:center;justify-content:center;gap:4px;height:36px;border-radius:9px;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--sub)}
+  .card:not(:has(.code)) .buy{margin-top:auto}
+  .buy:hover{border-color:var(--blue);color:var(--blue)}
+  .stamp{font-size:10.5px;color:var(--mute)}
+  .empty{text-align:center;color:var(--mute);padding:60px 0;background:#fff;border-radius:14px}
+  .more{display:block;margin:0 auto 30px;border:1px solid var(--line);background:#fff;border-radius:22px;height:44px;padding:0 26px;font-size:14px;font-weight:700;color:var(--sub)}
+</style>
+  <div class="listhead"><h3 id="listTitle"></h3><span class="stamp" id="updated"></span></div>
+  <div class="bar">
+    <button class="chip on" data-tab="all" data-i18n="tAll"></button>
+    <button class="chip" data-tab="code" data-i18n="tCode"></button>
+    <div class="sp"></div>
+    <select id="sort" aria-label="정렬">
       <option value="best" data-i18n="oBest"></option>
       <option value="new" data-i18n="oNew"></option>
       <option value="pct" data-i18n="oPct"></option>
       <option value="low" data-i18n="oLow"></option>
     </select>
   </div>
-
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" hidden></div>
+  <button class="more" id="more" hidden></button>
 </main>
 
+<style>
+  footer{background:#fff;border-top:1px solid var(--line);padding:22px 0 36px;color:var(--mute);font-size:12px;line-height:1.7}
+  footer b{color:var(--sub)}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:rgba(27,29,33,.94);color:#fff;padding:11px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;white-space:nowrap}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
 <footer>
   <div class="wrap">
+    <b>미쿡집핫딜</b>
     <div data-i18n="foot1"></div>
     <div>As an Amazon Associate I earn from qualifying purchases.</div>
     <div data-i18n="foot2"></div>
@@ -150,105 +199,118 @@
 <div class="toast" id="toast"></div>
 
 <script>
+{
 const T = {
-  ko:{h1:'미국 아마존,<br><em>지금 더 싸게</em> 사요',sub:'아마존 핫딜이랑 숨은 할인코드를 매시간 자동으로 모아요. 코드를 누르면 바로 복사돼요.',
-      sDeals:'진행 중 딜',sCodes:'할인코드',sUpdated:'마지막 수집',tAll:'전체',tCode:'할인코드',tClip:'쿠폰 클립',cAll:'전체',cBeauty:'💄 K뷰티',cFood:'🍫 식품',cFashion:'👗 패션',cLiving:'🏠 생활',oBest:'추천순',
-      q:'상품 검색',oNew:'최신순',oPct:'할인율순',oLow:'낮은 가격순',copy:'복사',copied:'코드 복사 완료! 결제할 때 붙여넣으세요',
-      clip:'✂️ 상품 페이지에서 쿠폰 체크하기',go:'아마존에서 보기',ago:'전 가격',min:'분',hr:'시간',now:'방금',
-      empty:'지금은 조건에 맞는 딜이 없어요. 한 시간마다 새로 채워져요!',savedOnly:'찜한 딜만 보는 중',
-      note:'가격과 코드는 수집 시점 기준이라 바뀔 수 있어요. 최종 가격은 아마존에서 확인하세요.',
-      foot1:'미쿡집핫딜은 공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 수집 시점 기준이며 언제든 바뀔 수 있어요.',
+  ko:{q:'찾는 상품을 검색해 보세요',b1a:'지금 쓸 수 있는 아마존',b1b:'개 할인코드',b1c:'코드를 누르면 바로 복사돼요',
+      b2a:'미국에서 사는 K뷰티',b2b:'K뷰티 특가 모아보기',b2c:'스킨케어, 메이크업, 헤어까지',
+      b3a:'검증된 딜만',b3b:'별점 4.0 이상, 리뷰 50개 이상',b3c:'부풀린 할인율은 걸러서 보여드려요',
+      cAll:'전체',cBeauty:'K뷰티',cFood:'식품',cFashion:'패션',cLiving:'생활',
+      tAll:'전체',tCode:'할인코드',oBest:'추천순',oNew:'최신순',oPct:'할인율순',oLow:'낮은 가격순',
+      lt:{all:'오늘의 <em>핫딜</em>',kbeauty:'<em>K뷰티</em> 핫딜',food:'<em>식품</em> 핫딜',fashion:'<em>패션</em> 핫딜',living:'<em>생활</em> 핫딜',saved:'<em>찜한</em> 딜'},
+      copy:'복사',copied:'코드 복사 완료! 결제할 때 붙여넣으세요',buy:'아마존에서 구매',
+      cur:'현재가',list:'정가',typ:'평소가',withCode:'코드 적용가',asOf:'기준',upd:'업데이트',more:'더 보기',
+      empty:'조건에 맞는 딜이 아직 없어요. 15분마다 새로 채워져요.',
+      foot1:'공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 표시된 시각 기준이며 언제든 바뀔 수 있어요.',
       foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.'},
-  en:{h1:'Amazon deals,<br><em>cheaper right now</em>',sub:'Hot Amazon deals and hidden promo codes, collected automatically every hour. Tap a code to copy it.',
-      sDeals:'Live deals',sCodes:'Promo codes',sUpdated:'Last update',tAll:'All',tCode:'Promo codes',tClip:'Clip coupons',cAll:'All',cBeauty:'💄 Beauty',cFood:'🍫 Food',cFashion:'👗 Fashion',cLiving:'🏠 Home',oBest:'Recommended',
-      q:'Search products',oNew:'Newest',oPct:'Biggest discount',oLow:'Lowest price',copy:'Copy',copied:'Code copied! Paste it at checkout',
-      clip:'✂️ Clip the coupon on the product page',go:'View on Amazon',ago:'ago',min:'m',hr:'h',now:'just now',
-      empty:'No matching deals right now. New ones arrive every hour!',savedOnly:'Showing saved deals',
-      note:'Prices and codes are as of collection time and may change. Check the final price on Amazon.',
-      foot1:'Mikookzip Hotdeal gathers publicly posted deals. Prices and codes are as of collection time and may change at any time.',
+  en:{q:'Search for a product',b1a:'Amazon promo codes you can use now',b1b:' promo codes',b1c:'Tap a code to copy it',
+      b2a:'K-beauty in the US',b2b:'K-beauty deals',b2c:'Skincare, makeup and hair',
+      b3a:'Verified deals only',b3b:'4.0+ stars, 50+ reviews',b3c:'Inflated discounts are filtered out',
+      cAll:'All',cBeauty:'Beauty',cFood:'Food',cFashion:'Fashion',cLiving:'Home',
+      tAll:'All',tCode:'Promo codes',oBest:'Recommended',oNew:'Newest',oPct:'Biggest discount',oLow:'Lowest price',
+      lt:{all:"Today's <em>deals</em>",kbeauty:'<em>Beauty</em> deals',food:'<em>Food</em> deals',fashion:'<em>Fashion</em> deals',living:'<em>Home</em> deals',saved:'<em>Saved</em> deals'},
+      copy:'Copy',copied:'Code copied! Paste it at checkout',buy:'Buy on Amazon',
+      cur:'Now',list:'List',typ:'Typical',withCode:'with code',asOf:'as of',upd:'Updated',more:'Show more',
+      empty:'No matching deals yet. New ones arrive every 15 minutes.',
+      foot1:'We gather publicly posted deals. Prices and codes are as of the time shown and may change at any time.',
       foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.'}
 };
-const store = {get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-let lang = store.get('lang','ko'), tab='all', cat='all', saved=new Set(store.get('saved',[])), savedOnly=false, DATA={deals:[],updated:0};
-const $ = s=>document.querySelector(s);
-const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const money = n=>n==null?'':'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-function ago(ts){const t=T[lang],m=Math.max(0,Math.round((Date.now()/1000-ts)/60));
-  if(m<2)return t.now; const s=m<60?m+t.min:Math.round(m/60)+t.hr; return lang==='ko'?s+' '+t.ago:s+' '+t.ago;}
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let lang=store.get('lang','ko'),tab='all',cat='all',savedOnly=false,shown=40,DATA={deals:[],updated:0};
+const saved=new Set(store.get('saved',[]));
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>n==null?'':'$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const asinImg=a=>`https://images-na.ssl-images-amazon.com/images/P/${encodeURIComponent(a)}.01._SCLZZZZZZZ_SX500_.jpg`;
+const ph='<span class="ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span>';
+window.imgFail=el=>{const fb=el.dataset.fb;if(fb){el.dataset.fb='';el.src=fb;return;}el.outerHTML=ph;};
+const star='<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>';
+const heartSvg='<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
 
-// 아마존 어소시에이트 공식 상품 이미지 링크 (SiteStripe 이미지와 같은 방식)
-const amzImg = a=>`https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(a)}&Format=_SL400_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=${encodeURIComponent(DATA.tag||'mikookzip-20')}`;
-const asinImg = a=>`https://images-na.ssl-images-amazon.com/images/P/${encodeURIComponent(a)}.01._SCLZZZZZZZ_SX500_.jpg`;
-function imgFail(el){const fb=el.dataset.fb; if(fb&&el.src!==fb){el.dataset.fb=el.dataset.fb2||'';el.dataset.fb2='';el.src=fb;return;} el.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'🛍'}));}
-function priceBlock(d,t){
-  if(d.price==null) return '';
-  const ko=lang==='ko';
-  const origLabel = d.kind==='code' ? (ko?'현재 가격':'Current price') : d.kind==='typical' ? (ko?'평소 가격':'Typical price') : (ko?'정가':'List price');
-  const finalLabel = d.kind==='code' ? (ko?'코드 적용가':'With code') : (ko?'할인가':'Sale price');
-  const at = d.price_at ? new Date(d.price_at*1000) : null;
-  const stamp = at ? (ko?`${at.getMonth()+1}/${at.getDate()} ${String(at.getHours()).padStart(2,'0')}:${String(at.getMinutes()).padStart(2,'0')} 기준 가격`:`Price as of ${at.toLocaleString('en-US',{month:'numeric',day:'numeric',hour:'numeric',minute:'2-digit'})}`) : '';
-  return `<div class="plist">
-    ${d.original?`<div class="row"><span>${origLabel}</span><s>${money(d.original)}</s></div>`:''}
-    <div class="row final"><span>${finalLabel}</span><b>${money(d.price)}</b></div>
-    ${stamp?`<div class="pat">${stamp}</div>`:''}
-  </div>`;
-}
-function applyLang(){
-  const t=T[lang]; document.documentElement.lang=lang;
-  document.querySelectorAll('[data-i18n]').forEach(el=>el.innerHTML=t[el.dataset.i18n]);
-  $('#q').placeholder=t.q; $('#langBtn').textContent=lang==='ko'?'EN':'한국어'; render();
+function stamp(ts){const d=new Date(ts*1000),p=n=>String(n).padStart(2,'0');return `${d.getMonth()+1}/${d.getDate()} ${p(d.getHours())}:${p(d.getMinutes())}`;}
+function card(d,t){
+  const name=lang==='ko'&&d.title_ko?d.title_ko:d.title;
+  const origLabel=d.kind==='code'?t.cur:d.kind==='typical'?t.typ:t.list;
+  return `<article class="card">
+    <a class="thumb" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">
+      <img src="${esc(d.image||asinImg(d.asin))}" data-fb="${d.image?asinImg(d.asin):''}" alt="" loading="lazy" onerror="imgFail(this)" onload="if(this.naturalWidth<10)imgFail(this)">
+    </a>
+    <div class="badges">${d.pick?'<span class="bdg pick">PICK</span>':''}${d.code?`<span class="bdg">${lang==='ko'?'코드':'CODE'}</span>`:''}</div>
+    <button class="heart ${saved.has(d.asin)?'on':''}" data-save="${esc(d.asin)}" aria-label="찜">${heartSvg}</button>
+    <div class="body">
+      <a class="name" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener" title="${esc(d.title)}">${esc(name)}</a>
+      ${d.original?`<div class="orig">${origLabel} <s>${money(d.original)}</s></div>`:''}
+      ${d.price!=null?`<div class="now">${d.discount?`<span class="pct">${d.discount}%</span>`:''}<b>${money(d.price)}</b>${d.kind==='code'?`<small>${t.withCode}</small>`:''}</div>`:''}
+      <div class="meta">${d.rating?`<span class="st">${star}${d.rating.toFixed(1)}</span><span>(${(d.reviews||0).toLocaleString('en-US')})</span>`:''}${d.price_at?`<span>· ${stamp(d.price_at)} ${t.asOf}</span>`:''}</div>
+      ${d.code?`<button class="code" data-code="${esc(d.code)}"><code>${esc(d.code)}</code><span>${t.copy}</span></button>`:''}
+      <a class="buy" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">${t.buy}</a>
+    </div>
+  </article>`;
 }
 function render(){
-  const t=T[lang], q=$('#q').value.trim().toLowerCase();
-  const live=DATA.deals.filter(d=>d.ok);
+  const t=T[lang],q=$('#q').value.trim().toLowerCase();
+  const live=DATA.deals.filter(d=>d.ok!==false);
   let list=live.filter(d=>{
-    if(savedOnly && !saved.has(d.asin))return false;
-    if(cat!=='all' && (d.cat||d.cat_guess)!==cat)return false;
+    if(savedOnly&&!saved.has(d.asin))return false;
+    if(cat!=='all'&&(d.cat||d.cat_guess)!==cat)return false;
     if(tab==='code'&&!d.code)return false;
-    if(q && !(d.title+' '+(d.title_ko||'')).toLowerCase().includes(q))return false;
+    if(q&&!(d.title+' '+(d.title_ko||'')).toLowerCase().includes(q))return false;
     return true;});
   const s=$('#sort').value;
-  const score=d=>(d.pick?1000:0)+((d.rating||4.2)-3.5)*Math.log10((d.reviews||30)+10)*3+(d.discount||0)/15+(d.code?2:0)+(d.image?1:0);
-  list.sort((a,b)=> s==='best'?score(b)-score(a) : s==='pct'?(b.discount||0)-(a.discount||0) : s==='low'?(a.price??1e9)-(b.price??1e9) : b.posted-a.posted);
-  if(s==='new') list.sort((a,b)=>(b.pick?1:0)-(a.pick?1:0) || (a.order??0)-(b.order??0));
-  $('#grid').innerHTML=list.map(d=>{
-    const main = lang==='ko'&&d.title_ko? d.title_ko : d.title;
-    const sub  = lang==='ko'&&d.title_ko? `<small>${esc(d.title)}</small>`:'';
-    return `<article class="card">
-      <button class="save ${saved.has(d.asin)?'on':''}" data-save="${esc(d.asin)}" aria-label="save">♥</button>
-      <a class="img" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">
-        <img src="${esc(d.image||asinImg(d.asin))}" data-fb="${d.image?asinImg(d.asin):amzImg(d.asin)}" data-fb2="${amzImg(d.asin)}" alt="" loading="lazy" onerror="imgFail(this)" onload="if(this.naturalWidth<10)imgFail(this)">
-        ${d.discount?`<span class="badge">-${d.discount}%</span>`:''}
-      </a>
-      <div class="top">${d.pick?`<span class="pick">미쿡집 PICK</span>`:''}${d.code?`<span class="tag">${lang==='ko'?'할인코드':'Promo code'}</span>`:''}</div>
-      <h3 class="title">${esc(main)}${sub}</h3>
-      ${d.rating?`<div class="stars"><b>★ ${d.rating.toFixed(1)}</b>${d.reviews?`(${d.reviews.toLocaleString('en-US')})`:''}</div>`:''}
-      ${d.note?`<p class="note">${esc(d.note)}</p>`:''}
-      ${priceBlock(d,t)}
-      ${d.code?`<div class="code" data-code="${esc(d.code)}">${esc(d.code)}<span>${t.copy}</span></div>`:''}
-      <a class="go" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">${t.go} →</a>
-    </article>`}).join('');
-  $('#empty').hidden=list.length>0; $('#empty').textContent=savedOnly?t.savedOnly+' · '+t.empty:t.empty;
-  $('#sDeals').textContent=live.length;
-  $('#sCodes').textContent=live.filter(d=>d.code).length;
-  $('#sUpdated').textContent=DATA.updated?ago(DATA.updated).replace(' '+t.ago,'').replace(t.ago,''):'–';
-  $('#savedCount').textContent=saved.size; $('#savedBtn').classList.toggle('on',savedOnly);
+  const score=d=>(d.pick?1000:0)+((d.rating||4.2)-3.5)*Math.log10((d.reviews||30)+10)*3+(d.discount||0)/15+(d.code?2:0);
+  list.sort((a,b)=>s==='best'?score(b)-score(a):s==='pct'?(b.discount||0)-(a.discount||0):s==='low'?(a.price??1e9)-(b.price??1e9):(b.price_at||b.posted)-(a.price_at||a.posted));
+  $('#grid').innerHTML=list.slice(0,shown).map(d=>card(d,t)).join('');
+  $('#more').hidden=list.length<=shown; $('#more').textContent=`${t.more} (${list.length-shown})`;
+  $('#empty').hidden=list.length>0; $('#empty').textContent=t.empty;
+  $('#listTitle').innerHTML=t.lt[savedOnly?'saved':cat]+` <span style="color:var(--mute);font-size:14px;font-weight:600">${list.length}</span>`;
+  $('#bCodes').textContent=live.filter(d=>d.code).length;
+  $('#updated').textContent=DATA.updated?`${t.upd} ${stamp(DATA.updated)}`:'';
+  const c=$('#savedCount');c.textContent=saved.size||'';c.dataset.n=saved.size;$('#savedBtn').classList.toggle('on',savedOnly);
 }
-function toast(msg){const el=$('#toast');el.textContent=msg;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),1800);}
-async function copy(txt){try{await navigator.clipboard.writeText(txt)}catch{const a=document.createElement('textarea');a.value=txt;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(T[lang].copied);}
+function applyLang(){
+  const t=T[lang];document.documentElement.lang=lang;
+  document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t[el.dataset.i18n]);
+  $('#q').placeholder=t.q;$('#langBtn').textContent=lang==='ko'?'EN':'한국어';render();
+}
+function toast(m){const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),1800);}
+async function copy(x){try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement('textarea');a.value=x;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(T[lang].copied);}
+function setCat(c){cat=c;shown=40;document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===c));render();}
+function setTab(x){tab=x;shown=40;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===x));render();}
+function toList(){$('#listTitle').scrollIntoView({behavior:'smooth',block:'start'});}
 
 document.addEventListener('click',e=>{
-  const c=e.target.closest('[data-code]'); if(c){copy(c.dataset.code);return;}
-  const s=e.target.closest('[data-save]'); if(s){const a=s.dataset.save; saved.has(a)?saved.delete(a):saved.add(a); store.set('saved',[...saved]); render(); return;}
-  const cb=e.target.closest('[data-cat]'); if(cb){cat=cb.dataset.cat;document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b===cb));render();return;}
-  const tb=e.target.closest('[data-tab]'); if(tb){tab=tb.dataset.tab;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b===tb));render();}
+  const c=e.target.closest('[data-code]');if(c){copy(c.dataset.code);return;}
+  const h=e.target.closest('[data-save]');if(h){const a=h.dataset.save;saved.has(a)?saved.delete(a):saved.add(a);store.set('saved',[...saved]);render();return;}
+  const cb=e.target.closest('[data-cat]');if(cb){savedOnly=false;setCat(cb.dataset.cat);return;}
+  const tb=e.target.closest('[data-tab]');if(tb){setTab(tb.dataset.tab);return;}
+  const g=e.target.closest('[data-go]');if(g){e.preventDefault();savedOnly=false;const v=g.dataset.go;
+    if(v==='code'){setCat('all');setTab('code');}else if(v==='best'){setTab('all');$('#sort').value='best';setCat('all');}else{setTab('all');setCat(v);}toList();}
 });
+$('#savedBtn').onclick=()=>{savedOnly=!savedOnly;render();toList();};
 $('#langBtn').onclick=()=>{lang=lang==='ko'?'en':'ko';store.set('lang',lang);applyLang();};
-$('#savedBtn').onclick=()=>{savedOnly=!savedOnly;render();};
-$('#q').oninput=render; $('#sort').onchange=render;
+$('#more').onclick=()=>{shown+=40;render();};
+$('#q').addEventListener('input',()=>{shown=40;render();});
+$('#sort').onchange=()=>{shown=40;render();};
 
-fetch('data/deals.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();}).catch(()=>render());
+// 배너 자동 넘김
+const track=$('#track'),dots=[...document.querySelectorAll('#dots i')];
+const idx=()=>Math.round(track.scrollLeft/track.clientWidth);
+track.addEventListener('scroll',()=>{const i=idx();dots.forEach((d,j)=>d.classList.toggle('on',j===i));},{passive:true});
+let auto=setInterval(()=>{if(track.scrollWidth<=track.clientWidth+5)return;const n=(idx()+1)%dots.length;track.scrollTo({left:n*track.clientWidth,behavior:'smooth'});},4500);
+track.addEventListener('pointerdown',()=>clearInterval(auto),{once:true});
+
 applyLang();
+fetch('data/deals.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();}).catch(()=>render());
+}
 </script>
 </body>
 </html>
