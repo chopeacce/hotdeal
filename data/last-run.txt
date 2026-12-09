@@ -1,15 +1,17 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+링크추적 709041자, 아마존 23개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20501724-magic-the-gathering-secret
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
+링크추적 547826자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502969-fellowes-breyta-xl-mousepa
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 3개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -55,9 +57,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
 [Slickdeals] 글 25개
@@ -66,24 +68,22 @@
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
+사진 B000J5DE2M: 성공
+사진 B008RNLIYY: 성공
+사진 B07NY32N38: 성공
 사진 0874845882: 실패
 사진 0815364458: 실패
 번역 실패 (gemini-flash-latest): HTTP Error 503: Service Unavailable
-번역 실패 (gemini-2.5-flash): HTTP Error 404: Not Found
-번역 실패 (gemini-2.0-flash): HTTP Error 404: Not Found
+번역 실패 (gemini-flash-lite-latest): HTTP Error 503: Service Unavailable
+번역 실패 (gemini-flash-latest): The read operation timed out
 번역 실패 (gemini-flash-latest): HTTP Error 503: Service Unavailable
-번역 실패 (gemini-2.5-flash): HTTP Error 404: Not Found
-번역 실패 (gemini-2.0-flash): HTTP Error 404: Not Found
-번역 실패 (gemini-flash-latest): HTTP Error 503: Service Unavailable
-번역 실패 (gemini-2.5-flash): HTTP Error 404: Not Found
-번역 실패 (gemini-2.0-flash): HTTP Error 404: Not Found
-번역: 177개 새로 번역
+번역: 106개 새로 번역
 
 아마존 언급했지만 상품번호 못 찾은 글:
-DealNews: Timekettle LiveTalk AI Real-Time Translation Open-Ear Earbud | https://www.dealnews.com/products/Timekettle/Timekettle-Live-Talk-AI-Real-Time-Translation-Open-Ear-Earbuds/569555.html?
 DealNews: Jonathan Adler Cheval Coaster Set for $60 + free shipping w/ | https://www.dealnews.com/Jonathan-Adler-Cheval-Coaster-Set-for-60-free-shipping-w-Prime/22478040.html?iref=rss
 DealNews: Hygge Games I Should Have Known That Trivia Game for $10 + f | https://www.dealnews.com/Hygge-Games-I-Should-Have-Known-That-Trivia-Game-for-10-free-shipping-w-Prime/22477940.html?ire
 DealNews: Nespresso Vertuo Pop+ Coffee & Espresso Maker by Breville fo | https://www.dealnews.com/Nespresso-Vertuo-Pop-Coffee-Espresso-Maker-by-Breville-for-99-free-shipping-w-Prime/22477923.ht
+DealNews: Timekettle LiveTalk AI Real-Time Translation Open-Ear Earbud | https://www.dealnews.com/products/Timekettle/Timekettle-Live-Talk-AI-Real-Time-Translation-Open-Ear-Earbuds/569555.html?
 Slickdeals: $7.99: Amazon Basics 65W Fast Charging USB-C Nano GaN Wall C | https://slickdeals.net/f/20502570-7-99-amazon-basics-65w-fast-charging-usb-c-nano-gan-wall-charger-white-at-woot?utm_sou
 Slickdeals: Levoit Superior Nook Evaporative Humidifier, Mist-Free, Tap- | https://slickdeals.net/f/20484249-levoit-superior-nook-evaporative-humidifier-mist-free-tap-water-friendly-3l-30h-runtim
 Slickdeals: $194.99: [NEW] Philips Baristina Espresso Machine+Milk Froth | https://slickdeals.net/f/20502678-194-99-new-philips-baristina-espresso-machine-milk-frother-bundle-black-bar303-60-at-w
