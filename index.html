@@ -616,7 +616,7 @@ fetch('data/deals.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();
 // firebase-config.js에 설정이 들어 있을 때만 켜져요. 비어 있으면 로그인 버튼이 안 보이고 찜은 이 기기에만 저장돼요.
 const cfg=window.FIREBASE_CONFIG,MZ=window.MZ;
 if(cfg&&cfg.apiKey&&MZ){try{
-  const B='https://www.gstatic.com/firebasejs/11.10.0/';
+  const B='https://www.gstatic.com/firebasejs/13.4.0/';
   const [A,AU,FS]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-auth.js'),import(B+'firebase-firestore.js')]);
   const app=A.initializeApp(cfg),auth=AU.getAuth(app),db=FS.getFirestore(app);
   const provider=new AU.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});
