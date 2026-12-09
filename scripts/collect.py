@@ -52,6 +52,20 @@ for _q in ["owala", "stanley", "yeti", "dyson", "ninja", "e.l.f.", "medicube", "
                   + "&searcharea=deals&searchin=first&sort=newest&rss=1"))
     FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
                   + "&searcharea=forum&searchin=first&sort=newest&rss=1"))
+# 뷰티, 간식, 패션은 인기 브랜드를 매번 확인한다 (특히 패션)
+PRIORITY_QUERIES = [
+    # 뷰티
+    "elf cosmetics", "maybelline", "loreal", "nyx", "la roche-posay", "cosrx", "anua", "beauty of joseon", "biodance",
+    "olaplex", "sol de janeiro", "summer fridays", "drunk elephant", "tree hut", "mielle",
+    # 간식
+    "takis", "cheez-it", "goldfish", "jack link's", "chick-fil-a", "oreo", "lindt", "reese's", "liquid iv", "celsius",
+    # 패션
+    "gap", "levi's", "new balance", "adidas", "nike", "free people", "crocs", "birkenstock", "carhartt",
+    "columbia", "the north face", "calvin klein", "champion", "crz yoga", "amazon essentials", "hanes", "uggs", "hoka",
+]
+for _q in PRIORITY_QUERIES:
+    FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
+                  + "&searcharea=deals&searchin=first&sort=newest&rss=1"))
 CORE_FEEDS = len(FEEDS)
 ROTATE_FEEDS = []
 for _cat_q in (amazon_search.KBEAUTY_QUERIES + amazon_search.FASHION_QUERIES
@@ -519,6 +533,8 @@ KNOWN_BRAND = re.compile(r"\b(?:" + "|".join(re.escape(b) for b in amazon_search
     "kitchenaid", "vitamix", "levoit", "bissell", "roborock", "lodge", "pyrex", "oxo", "simplehuman", "brita",
     "gap", "levi's", "ugg", "crocs", "new balance", "adidas", "nike", "carhartt", "columbia", "the north face",
     "calvin klein", "tommy hilfiger", "champion", "free people", "birkenstock", "hoka", "crz yoga",
+    "amazon essentials", "hanes", "lululemon", "alo", "abercrombie", "aerie", "skims", "spanx", "steve madden", "dr. martens",
+    "converse", "vans", "puma", "under armour", "lands' end", "j.crew", "madewell", "old navy", "banana republic",
     "jack link's", "chick-fil-a", "takis", "cheez-it", "goldfish", "pringles", "oreo", "reese's", "hershey's",
     "lindt", "ghirardelli", "starbucks", "liquid i.v.", "celsius", "olipop", "poppi", "kind", "premier protein",
     "fairlife", "nongshim", "bibigo", "buldak", "haribo", "nutella", "kirkland", "trader joe's",
@@ -623,6 +639,9 @@ def main():
     json.dump(st0, open(STATE_FILE, "w", encoding="utf-8"))
     found = {}
     for source, url in FEEDS + pick:
+        if time.time() - RUN_START > 6 * 60:
+            LOG.append("피드 읽기 시간 초과로 나머지는 다음 실행에")
+            break
         try:
             root = ET.fromstring(fetch(url))
         except Exception as e:
@@ -836,6 +855,8 @@ def main():
             d["ok"], d["why"] = False, "AI 판정 대기"
         elif re.fullmatch(r"[A-Z]{4,9}", d.get("brand") or "") and not re.search(r"[AEIOU].*[AEIOU]", d.get("brand") or ""):
             d["ok"], d["why"] = False, "이름 없는 브랜드"
+        elif c in ("fashion", "living") and KNOWN_BRAND.search(d.get("title") or ""):
+            pass  # 유명 브랜드 패션·생활 딜은 그대로 통과
         elif c == "fashion" and d.get("source") != "Amazon" and not d.get("code"):
             d["ok"], d["why"] = False, "트렌디하지 않은 패션"
         elif c == "fashion" and d.get("source") != "Amazon" and (d.get("reviews") or 0) < 1000:
