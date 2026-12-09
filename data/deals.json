@@ -1,7 +1,33 @@
 {
- "updated": 1796800043,
+ "updated": 1796800228,
  "tag": "mikookzip-20",
  "deals": [
+  {
+   "asin": "0815364458",
+   "title": "Research for Educational Chang...utledge Research in Education)",
+   "price": 55.99,
+   "original": 69.99,
+   "discount": 20,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796800152,
+   "url": "https://www.amazon.com/dp/0815364458?tag=mikookzip-20",
+   "image": null
+  },
+  {
+   "asin": "B07F47XTK9",
+   "title": "True Party Plastic Cups, Dispo..., 16 oz, Set of 24, Multicolor",
+   "price": 7.48,
+   "original": 13.1,
+   "discount": 43,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796800062,
+   "url": "https://www.amazon.com/dp/B07F47XTK9?tag=mikookzip-20",
+   "image": "https://m.media-amazon.com/images/I/71EbUzpPbrL._AC_SL1500_.jpg"
+  },
   {
    "asin": "B00A4Z0EZM",
    "title": "Century Drill & Tool 38324 Self Feed Wood Bit, 1-1/2\"",

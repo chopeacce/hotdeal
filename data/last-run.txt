@@ -1,0 +1,24 @@
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[DealNews] 글 50개
+[DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
+[camelcamelcamel] 글 20개
+[camelcamelcamel] 아마존 딜 2개 (https://camelcamelcamel.com/top_drops/feed)
+[Reddit] 피드 실패: HTTP Error 404: Not Found
+[Reddit] 피드 실패: HTTP Error 429: Too Many Requests
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+사진 0815364458: 실패
+사진 B07F47XTK9: 성공
+
+아마존 언급했지만 상품번호 못 찾은 글:
+Slickdeals: Select Accounts: 3-Pk Philips Norelco OneBlade 360 Replaceme | https://slickdeals.net/f/20499135-3-count-philips-norelco-oneblade-360-replacement-blades-17-97-w-s-s-free-shipping-w-pr
+Slickdeals: 45-Lb FITPLAM 5-in-1 Adjustable PE Dumbbell Weight Set $56 + | https://slickdeals.net/f/20491617-45-lb-fitplam-5-in-1-adjustable-pe-dumbbell-weight-set-55-99-free-shipping?utm_source=
+Slickdeals: Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger  | https://slickdeals.net/f/20501634-65w-amazon-basics-usb-c-gan-wall-charger-white-9-50-free-shipping-w-prime-or-on-35?utm
+Slickdeals: Obla Men's Lightweight 1/4-Zip Stretch Golf Pullover w/ Cont | https://slickdeals.net/f/20492199-obla-men-s-lightweight-1-4-zip-golf-pullover-w-contrast-collar-s-3xl-various-colors-16
+Slickdeals: G Gradual Men's Fleece Quarter-Zip Pullovers (2 Styles, Vari | https://slickdeals.net/f/20476206-g-gradual-men-s-fleece-quarter-zip-pullovers-2-styles-s-3xl-various-colors-16-99-free-
+Slickdeals: 59' Forlivese 1200-LED Warm White Christmas Cluster Lights w | https://slickdeals.net/f/20499066-forlivese-1200-led-59-warm-white-christmas-cluster-string-lights-w-remote-timer-14-99-
+Slickdeals: New Balance Men's Fresh Foam 520 v9 Running Shoe (White/Silv | https://slickdeals.net/f/20500812-new-balance-men-s-fresh-foam-520-v9-running-shoe-various-sizes-35-58?utm_source=rss&ut
+Slickdeals: Select Accounts: 16-Pk 1.2-Oz Jack Link's Jalapeno Beef & Ch | https://slickdeals.net/f/20466945-select-accounts-16-pk-1-2-oz-jack-link-s-jalapeno-beef-cheese-sticks-13-80-w-s-s?utm_s
