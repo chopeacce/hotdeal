@@ -81,15 +81,20 @@ def follow(url):
                 final += " " + r.read(400000).decode("utf-8", "ignore")
     except urllib.error.HTTPError as e:
         final = e.geturl() or ""
-    except Exception:
-        pass
+        LOG.append(f"링크추적 {e.code}: {url[:70]}")
+    except Exception as e:
+        LOG.append(f"링크추적 실패 {type(e).__name__}: {url[:70]}")
+    else:
+        if len(LOG) < 120:
+            am = re.findall(r"amazon\.com[^\s\"'<>]{0,80}", urllib.parse.unquote(urllib.parse.unquote(final)))
+            LOG.append(f"링크추적 {len(final)}자, 아마존 {len(am)}개 {am[:2]}: {url[:60]}")
     RESOLVE_CACHE[url] = final
     return final
 
 
 def resolve_asin(link, desc_html):
     hrefs = re.findall(r'href=["\']([^"\']+)', html.unescape(desc_html or ""))
-    cands = [h for h in hrefs if re.search(r"click|/lw/|go\.|redirect|out", h, re.I)] + [link]
+    cands = [link] + [h for h in hrefs if re.search(r"click|/lw/|go\.|redirect|out", h, re.I)]
     for h in cands[:3]:
         if h.startswith("http"):
             a = find_asin(follow(h))
