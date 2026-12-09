@@ -46,6 +46,12 @@ for _q in ["skincare", "korean skincare", "cosrx", "sunscreen", "serum", "makeup
            "kitchen", "home", "storage", "bedding", "cleaning"]:
     FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q + " amazon")
                   + "&searcharea=deals&searchin=first&sort=newest&rss=1&page=1"))
+# 꼭 챙겨야 하는 인기 브랜드는 매번 확인한다
+for _q in ["owala", "stanley", "yeti", "dyson", "ninja", "e.l.f.", "medicube", "cerave", "laneige", "ugg"]:
+    FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
+                  + "&searcharea=deals&searchin=first&sort=newest&rss=1"))
+    FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
+                  + "&searcharea=forum&searchin=first&sort=newest&rss=1"))
 CORE_FEEDS = len(FEEDS)
 ROTATE_FEEDS = []
 for _cat_q in (amazon_search.KBEAUTY_QUERIES + amazon_search.FASHION_QUERIES
