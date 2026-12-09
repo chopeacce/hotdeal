@@ -270,7 +270,11 @@ def parse_item(source, item):
             break
     clip = bool(CLIP_RE.search(text))
 
-    prices = [money(p) for p in PRICE_RE.findall(title)]
+    # "Free S&H on $35+" 같은 무료배송 조건 금액은 가격이 아니니 지운다
+    SHIP = re.compile(r"(?:free\s*(?:s&h|shipping|ship)|shipping|s&h|orders?|spend)[^$]{0,25}\$\s?\d+(?:\.\d+)?\+?|\$\s?\d+(?:\.\d+)?\+", re.I)
+    title_p = SHIP.sub(" ", title)
+    text = SHIP.sub(" ", text)
+    prices = [money(p) for p in PRICE_RE.findall(title_p)]
     price = prices[0] if prices else None
     orig_m = ORIG_RE.search(text)
     orig = money(orig_m.group(1)) if orig_m else (max(prices) if len(prices) > 1 and max(prices) > (price or 0) else None)
@@ -760,7 +764,7 @@ def main():
             return age > 2 * 3600
         return age > (8 if d.get("watch") else 20) * 3600
     todo = sorted([d for d in deals if _due(d)],
-                  key=lambda d: (not d.get("ok"), d["asin"] not in PREFETCH, bool(d.get("watch")), d.get("cat") not in ("beauty_any", "kbeauty"), d.get("checked_at") or 0))[:2500]
+                  key=lambda d: (not d.get("ok"), not KNOWN_BRAND.search(d.get("title") or ""), d["asin"] not in PREFETCH, bool(d.get("watch")), d.get("cat") not in ("beauty_any", "kbeauty"), d.get("checked_at") or 0))[:2500]
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=6) as ex:  # 여러 상품을 동시에 확인해서 빨리 끝낸다
         pre = [d for d in todo if d["asin"] in PREFETCH]
