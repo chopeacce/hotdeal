@@ -279,6 +279,11 @@ def amazon_page(asin):
         info["list_price"] = after("basisPrice", 900)
         ctx = page[max(0, i - 1500):i + 400]
         info["list_kind"] = "typical" if "Typical price" in ctx or "Typical:" in ctx else "list"
+    rel = []
+    for a in re.findall(r'/dp/([A-Z0-9]{10})', page):
+        if a != asin and a not in rel:
+            rel.append(a)
+    info["related"] = rel[:15]
     if re.search(r"Korea, Republic of|Made in Korea|Country of Origin[^<]{0,80}Korea|K-?Beauty", page, re.I):
         info["korea"] = True
     if "Currently unavailable" in page and not info["price"]:
@@ -523,11 +528,11 @@ def main():
     for a, w in watch.items():  # 감시 목록 상품도 확인 대상에 넣는다 (8시간마다)
         if a not in by_asin and a not in block and now - w.get("checked", 0) > 8 * 3600:
             d = {"asin": a, "title": "", "code": None, "clip": False, "source": "Amazon", "watch": True,
-                 "cat": w["cat"], "posted": int(now), "url": f"https://www.amazon.com/dp/{a}?tag={TAG}"}
+                 "cat": w.get("cat"), "posted": int(now), "url": f"https://www.amazon.com/dp/{a}?tag={TAG}"}
             deals.append(d)
             by_asin[a] = d
     todo = sorted([d for d in deals if now - (d.get("checked_at") or 0) > (8 if d.get("watch") else 20) * 3600],
-                  key=lambda d: (bool(d.get("watch")), d.get("checked_at") or 0))[:500]
+                  key=lambda d: (bool(d.get("watch")), d.get("cat") not in ("beauty_any", "kbeauty"), d.get("checked_at") or 0))[:500]
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=6) as ex:  # 여러 상품을 동시에 확인해서 빨리 끝낸다
         results = list(ex.map(lambda d: (d, amazon_page(d["asin"])), todo))
@@ -546,6 +551,13 @@ def main():
         d["amz_price"], d["list_price"], d["list_kind"] = info.get("price"), info.get("list_price"), info.get("list_kind")
         if info.get("image"):
             d["amz_image"] = info["image"]
+        # 같이 본 상품도 감시 목록에 넣어서 인기 상품을 넓혀 간다 (K뷰티는 같은 K뷰티를 따라가도록)
+        if len(watch) < 5000 and (d.get("cat") in ("kbeauty", "beauty_any") or d.get("watch")):
+            src_cat = d.get("cat")
+            for a in info.get("related", [])[:12]:
+                if a not in watch and a not in by_asin:
+                    watch[a] = {"cat": "beauty_any" if src_cat in ("kbeauty", "beauty_any", "beauty") else None,
+                                "q": "related:" + d["asin"], "checked": 0}
         if d.get("cat") == "beauty_any":  # 뷰티 차트 상품은 한국 브랜드일 때만 K뷰티로
             kbx = re.compile(KEYWORDS["kbeauty"], re.I)
             d["cat"] = "kbeauty" if info.get("korea") or kbx.search(info.get("title") or "") else "beauty"
