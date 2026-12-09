@@ -16,7 +16,7 @@ service cloud.firestore {
       allow read: if request.auth != null;
       allow write: if request.auth != null
         && request.auth.token.email_verified == true
-        && request.auth.token.email == 'ADMIN_EMAIL';
+        && request.auth.token.email == 'priscillapeacce@gmail.com';
     }
     match /{document=**} {
       allow read, write: if false;
