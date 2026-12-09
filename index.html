@@ -57,6 +57,7 @@
   .clip{background:var(--green-soft);color:var(--green);border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600}
   .go{margin-top:auto;display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;border-radius:12px;padding:11px;font-weight:700;font-size:14px}
   .meta{font-size:11px;color:var(--muted)}
+  .nop{font-size:13px;font-weight:600;color:var(--muted)}
   .empty{text-align:center;color:var(--muted);padding:60px 0}
   @media(max-width:600px){
     .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -182,7 +183,7 @@ function render(){
       <div class="top">${d.pick?`<span class="pick">미쿡집 PICK</span>`:`<span class="tag">${esc(d.source)}</span>`}</div>
       <h3 class="title">${esc(main)}${sub}</h3>
       ${d.note?`<p class="note">${esc(d.note)}</p>`:''}
-      ${d.price!=null?`<div class="price"><b>${money(d.price)}</b>${d.original?`<s>${money(d.original)}</s>`:''}</div>`:`<div class="meta">${lang==='ko'?'가격은 아마존에서 확인':'See price on Amazon'}</div>`}
+      ${d.price!=null?`<div class="price"><b>${money(d.price)}</b>${d.original?`<s>${money(d.original)}</s>`:''}</div>`:`<div class="nop">${lang==='ko'?'가격은 아마존에서 확인':'See price on Amazon'}</div>`}
       ${d.code?`<div class="code" data-code="${esc(d.code)}">${esc(d.code)}<span>${t.copy}</span></div>`:''}
       ${d.clip?`<div class="clip">${t.clip}</div>`:''}
       <a class="go" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">${t.go} →</a>

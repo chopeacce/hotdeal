@@ -209,7 +209,8 @@ def parse_item(source, item):
 
     clean = re.sub(r"\s*(?:at|@)\s*Amazon.*$", "", title, flags=re.I)
     clean = re.sub(r"\s+(?:\$\s?[\d,.]+|\d+(?:\.\d+)?%\s*off|w/\s|\+\s*Free).*$", "", clean, flags=re.I)
-    clean = re.sub(r"^Select Accounts:\s*", "", clean, flags=re.I)
+    clean = re.sub(r"^(?:Select Accounts|PRIME|AMAZON)\s*:?\s*(?:with code \S+\s*)?", "", clean, flags=re.I)
+    clean = re.sub(r"[\s–—\-,:]+$", "", clean)
     return base_deal(source, item, asin, clean, price, orig, pct, code, clip, image)
 
 
