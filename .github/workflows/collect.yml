@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "7 * * * *"   # 매시간 7분
   workflow_dispatch:       # Actions 탭에서 수동 실행 버튼
+  push:                    # 내 추천 딜이나 수집기를 고치면 바로 실행
+    branches: [main]
+    paths:
+      - data/my-deals.txt
+      - scripts/**
+      - .github/workflows/collect.yml
 
 permissions:
   contents: write
