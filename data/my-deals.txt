@@ -3,5 +3,4 @@
 # 링크는 아마존 주소나 amzn.to 짧은 링크 둘 다 돼요. 내 태그(mikookzip-20)는 자동으로 붙어요.
 # 맨 앞에 #을 붙인 줄은 무시돼요. 아래는 예시라 #이 붙어 있어요.
 # https://www.amazon.com/dp/B0XXXXXXXX | SAVE50NOW | 겨울 필수템, 코드 넣으면 반값
-https://link.amazon/B0cPo2D8L | | 달바 멀티밤
-https://link.amazon/B0dCXK3Mv | | NYX 버터 글로스
+https://link.amazon/B0dCXK3Mv | | NYX 버터 글로스 (결제 시 쿠폰 $0.87 할인) | 5.10/4.23
