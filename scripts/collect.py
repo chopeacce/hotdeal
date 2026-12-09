@@ -566,6 +566,13 @@ KNOWN_BRAND = re.compile(r"\b(?:" + "|".join(re.escape(b) for b in amazon_search
     "jack link's", "chick-fil-a", "takis", "cheez-it", "goldfish", "pringles", "oreo", "reese's", "hershey's",
     "lindt", "ghirardelli", "starbucks", "liquid i.v.", "celsius", "olipop", "poppi", "kind", "premier protein",
     "fairlife", "nongshim", "bibigo", "buldak", "haribo", "nutella", "kirkland", "trader joe's",
+    # 생활 유명 브랜드
+    "tide", "gain", "downy", "dawn", "cascade", "bounty", "charmin", "clorox", "lysol", "febreze", "swiffer",
+    "method", "mrs. meyer's", "scrub daddy", "the pink stuff", "ziploc", "glad", "hefty", "rubbermaid",
+    "cuisinart", "hamilton beach", "instant pot", "keurig", "bedsure", "brooklinen", "casper", "tempur-pedic",
+    "colgate", "crest", "oral-b", "philips", "dove", "olay", "aveeno", "cetaphil", "gillette", "venus",
+    "duracell", "energizer", "pampers", "huggies", "purina", "greenies", "kong", "blue buffalo", "temptations",
+    "amazon basics", "lego", "crayola", "yankee candle", "bath & body works", "dyson", "irobot", "roomba",
 ]) + r")\b", re.I)
 
 
