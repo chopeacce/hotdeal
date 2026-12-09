@@ -622,6 +622,8 @@ def main():
         if (not d.get("checked_at") or not amz) and not d.get("watch"):
             # 아마존 확인 전이면 딜 글에 적힌 가격(정가, 할인가)을 그대로 쓴다. 글 올라온 시각 기준.
             fp, fo = d.get("feed_price"), d.get("feed_orig")
+            if fp and not fo and d.get("feed_pct") and 5 <= d["feed_pct"] <= 70:
+                fo = round(fp / (1 - d["feed_pct"] / 100), 2)  # "40% off" 처럼 할인율만 적힌 글은 정가를 거꾸로 계산
             if not fp or not fo or fp >= fo:
                 d["why"] = "딜 글에 정가/할인가 없음"
                 continue
