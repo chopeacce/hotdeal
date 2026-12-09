@@ -686,7 +686,7 @@ def main():
     for d in deals:
         o = old.get(d["asin"], {})
         for k in ("rating", "reviews", "checked_at", "amz_price", "list_price", "list_kind", "amz_image", "cat",
-                  "title_ko", "feed_price", "feed_pct", "feed_orig", "brand", "good"):
+                  "title_ko", "feed_price", "feed_pct", "feed_orig", "brand", "good", "ok"):
             if o.get(k) is not None and d.get(k) is None and (k != "title_ko" or o.get("title") == d["title"]):
                 d[k] = o[k]
         d.setdefault("feed_price", d.get("price"))
