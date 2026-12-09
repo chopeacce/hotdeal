@@ -1,7 +1,20 @@
 {
- "updated": 1796801873,
+ "updated": 1796801945,
  "tag": "mikookzip-20",
  "deals": [
+  {
+   "asin": "B0GJSJ6VRB",
+   "title": "3-Piece YIHOUSE Memory Foam Bathroom Rug Set (Classic Solid - Dark Grey)",
+   "price": 9.99,
+   "original": null,
+   "discount": null,
+   "code": null,
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796801840,
+   "url": "https://www.amazon.com/dp/B0GJSJ6VRB?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22854450.thumb"
+  },
   {
    "asin": "B0BRNRFJN2",
    "title": "6.1-Oz Weber Savory Steakhouse Seasoning (Savory Steakhouse)",
@@ -1322,7 +1335,7 @@
    "original": null,
    "discount": null,
    "code": "ILEKCLJ2",
-   "clip": false,
+   "clip": true,
    "source": "Slickdeals",
    "posted": 1796790215,
    "url": "https://www.amazon.com/dp/B0B9MTW1MH?tag=mikookzip-20",
@@ -1912,6 +1925,19 @@
    "posted": 1796753506,
    "url": "https://www.amazon.com/dp/B0FHJY9RQQ?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/1/7/1/9/9/0/1/300x300/22843854.thumb"
+  },
+  {
+   "asin": "B06WLH71PS",
+   "title": "14-Lb Nutrish Indoor Complete Dry Cat Food",
+   "price": 16.23,
+   "original": null,
+   "discount": 5,
+   "code": null,
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796752361,
+   "url": "https://www.amazon.com/dp/B06WLH71PS?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22843575.thumb"
   },
   {
    "asin": "B0FLDFBQTQ",

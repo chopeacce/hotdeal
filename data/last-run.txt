@@ -1,8 +1,8 @@
 [Slickdeals] 글 25개
+링크추적 680780자, 아마존 20개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20482350-amazon-fs-with-code-160-me
 [Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
-링크추적 553284자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502942-6-1-oz-weber-savory-steakh
-링크추적 551220자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502939-little-tikes-sesame-street
+링크추적 551984자, 아마존 31개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502948-3-piece-yihouse-memory-foa
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
@@ -11,7 +11,7 @@
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-링크추적 604027자, 아마존 43개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20501682-24-pack-0-7-oz-bauducco-me
+링크추적 552053자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20499180-14-lb-nutrish-indoor-compl
 [Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
@@ -48,7 +48,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
@@ -69,12 +69,6 @@
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
-사진 B08H26SHRP: 성공
-사진 B001G60GMO: 성공
-사진 0787945617: 성공
-사진 B0026GZBEG: 성공
-사진 B001PR07JQ: 성공
-사진 B00198RKF0: 성공
 사진 0815364458: 실패
 
 아마존 언급했지만 상품번호 못 찾은 글:
