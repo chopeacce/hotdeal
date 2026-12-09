@@ -237,7 +237,7 @@ CHART_PAGES = [
 CHART_PAGES += [(c, p + "?pg=2") for c, p in CHART_PAGES if "bestsellers" in p]
 
 
-def discover_charts(state, log, max_pages=10, max_seconds=120):
+def discover_charts(state, log, max_pages=6, max_seconds=60):
     t0 = time.time()
     watch = state.setdefault("watch", {})
     pos = state.get("chart_pos", 0) % len(CHART_PAGES)

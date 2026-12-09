@@ -111,7 +111,7 @@ def follow(url):
         return f"amazon.com/dp/{LINK_ASIN[key]}" if LINK_ASIN[key] else ""
     if url in RESOLVE_CACHE:
         return RESOLVE_CACHE[url]
-    if RESOLVE_BUDGET[0] <= 0 or time.time() - RUN_START > 5 * 60:  # 링크 추적은 최대 5분
+    if RESOLVE_BUDGET[0] <= 0 or time.time() - RUN_START > 4 * 60:  # 링크 추적은 최대 4분
         return ""
     RESOLVE_BUDGET[0] -= 1
     final = ""
@@ -417,6 +417,8 @@ def gemini(prompt):
             return json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
         except Exception as e:
             LOG.append(f"번역 실패 ({model}): {str(e)[:100]}")
+            if "429" in str(e):  # 무료 사용량 초과면 이번 실행은 번역 그만
+                return "quota"
             time.sleep(8)  # 구글 서버가 바쁠 때(503) 잠깐 쉬고 다시
     return None
 
@@ -437,7 +439,7 @@ def translate_titles(deals):
         return
     done = 0
     for i in range(0, min(len(todo), 900), 40):
-        if time.time() - t0 > 6 * 60:  # 번역은 한 번에 최대 6분
+        if time.time() - t0 > 4 * 60 or time.time() - RUN_START > 17 * 60:  # 번역은 최대 4분, 전체 17분 넘으면 멈춤
             break
         chunk = todo[i:i + 40]
         prompt = ("아마존 상품 딜 제목 목록이야. 각각에 대해 {\"ko\": 한국어 상품명, \"cat\": 카테고리, \"good\": true/false} 객체를 만들어서 "
@@ -449,6 +451,8 @@ def translate_titles(deals):
                   "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
                   + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
         arr = gemini(prompt)
+        if arr == "quota":
+            break
         if isinstance(arr, list) and len(arr) == len(chunk):
             for d, t in zip(chunk, arr):
                 if isinstance(t, dict):
@@ -478,7 +482,7 @@ def main():
     except Exception:
         st0 = {}
     rp = st0.get("feed_pos", 0) % max(1, len(ROTATE_FEEDS))
-    pick = [ROTATE_FEEDS[(rp + i) % len(ROTATE_FEEDS)] for i in range(min(45, len(ROTATE_FEEDS)))]
+    pick = [ROTATE_FEEDS[(rp + i) % len(ROTATE_FEEDS)] for i in range(min(30, len(ROTATE_FEEDS)))]
     st0["feed_pos"] = (rp + len(pick)) % max(1, len(ROTATE_FEEDS))
     json.dump(st0, open(STATE_FILE, "w", encoding="utf-8"))
     found = {}
@@ -541,7 +545,6 @@ def main():
         state = {}
     load_prefetch()
     amazon_search.discover_charts(state, LOG)
-    amazon_search.discover(state, LOG)
     json.dump(state, open(STATE_FILE, "w", encoding="utf-8"))
 
     # 빼기로 한 상품 (data/blocklist.txt)
