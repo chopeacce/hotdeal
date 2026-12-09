@@ -4,6 +4,7 @@
 검색 결과에 정가(줄 그은 가격)가 같이 나온 상품만 가져온다.
 검색어가 많아서 한 번 실행에 일부만 돌리고 다음 실행에 이어서 한다.
 """
+import base64
 import html
 import re
 import time
@@ -182,7 +183,13 @@ def discover(state, log, max_queries=6, max_seconds=60):
             try:
                 raw = fetch(eng(q))
                 page = urllib.parse.unquote(urllib.parse.unquote(raw))
+                for b64 in re.findall(r"[?&;]u=a1([A-Za-z0-9_\-]+)", raw):  # Bing 이동 링크 풀기
+                    try:
+                        page += " " + base64.urlsafe_b64decode(b64 + "=" * (-len(b64) % 4)).decode("utf-8", "ignore")
+                    except Exception:
+                        pass
                 got = {a.upper() for a in ASIN_IN_URL.findall(page)}
+                got |= {a.upper() for a in re.findall(r"dp\s*(?:›|&#8250;|&rsaquo;)\s*([A-Z0-9]{10})", page)}
                 if not got and done < 2:
                     log.append(f"검색엔진 응답 확인: {len(raw)}자 {re.sub(r'\\s+', ' ', raw[:150])}")
                 found |= got
@@ -219,6 +226,7 @@ CHART_PAGES = [
     ("living", "gp/bestsellers/kitchen"), ("living", "gp/movers-and-shakers/kitchen"),
     ("living", "gp/bestsellers/home-garden/1063252"), ("living", "gp/bestsellers/appliances"),
 ]
+CHART_PAGES += [(c, p + "?pg=2") for c, p in CHART_PAGES if "bestsellers" in p]
 
 
 def discover_charts(state, log, max_pages=10, max_seconds=120):
@@ -233,7 +241,9 @@ def discover_charts(state, log, max_pages=10, max_seconds=120):
             try:
                 page = fetch("https://www.amazon.com/" + path)
                 found = set(re.findall(r'/dp/([A-Z0-9]{10})', page)) | \
-                    set(re.findall(r'"id":"([A-Z0-9]{10})"', page)) | set(re.findall(r'data-asin="([A-Z0-9]{10})"', page))
+                    set(re.findall(r'"id":"([A-Z0-9]{10})"', page)) | set(re.findall(r'data-asin="([A-Z0-9]{10})"', page)) | \
+                    set(re.findall(r'(?:&quot;|\\?")(?:asin|id)(?:&quot;|\\?"):(?:&quot;|\\?")([A-Z0-9]{10})', page)) | \
+                    set(re.findall(r'/(?:dp|product)(?:/|%2F)(B0[A-Z0-9]{8})', page))
                 if found:
                     break
                 log.append(f"차트 빈 페이지 {path} ({len(page)}자)")
