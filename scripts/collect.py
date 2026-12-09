@@ -333,14 +333,20 @@ def amazon_page(asin):
 
 def resolve(url):
     """amzn.to 같은 짧은 링크를 실제 주소로 펼친다."""
-    if "amzn.to" not in url and "a.co/" not in url:
+    if "amzn.to" not in url and "a.co/" not in url and "link.amazon" not in url:
         return url
     try:
         req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA}, method="HEAD")
         with urllib.request.urlopen(req, timeout=20) as r:
             return r.geturl()
+    except urllib.error.HTTPError as e:
+        return e.geturl() or url
     except Exception:
-        return url
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": BROWSER_UA}), timeout=20) as r:
+                return r.geturl() + " " + r.read(300000).decode("utf-8", "ignore")
+        except Exception:
+            return url
 
 
 def my_deals(old):
@@ -438,16 +444,19 @@ def translate_titles(deals):
         LOG.append("번역: GEMINI_API_KEY 없음")
         return
     done = 0
-    for i in range(0, min(len(todo), 900), 40):
+    for i in range(0, min(len(todo), 1200), 80):
         if time.time() - t0 > 4 * 60 or time.time() - RUN_START > 17 * 60:  # 번역은 최대 4분, 전체 17분 넘으면 멈춤
             break
-        chunk = todo[i:i + 40]
+        chunk = todo[i:i + 80]
         prompt = ("아마존 상품 딜 제목 목록이야. 각각에 대해 {\"ko\": 한국어 상품명, \"cat\": 카테고리, \"good\": true/false} 객체를 만들어서 "
                   "입력과 같은 순서, 같은 개수의 JSON 배열로만 답해.\n"
                   "ko 규칙: 한국 쇼핑몰 상품명처럼 자연스럽고 짧게, 브랜드명은 영어 그대로, 수량과 용량은 숫자로 남겨.\n"
                   "cat은 다음 중 하나: kbeauty(한국 브랜드 화장품. COSRX, 메디큐브, 아비브, 달바, 아누아, 조선미녀 등), beauty(그 밖의 화장품, 스킨케어, 헤어, 향수, 미용기기. e.l.f., L'Oreal, CeraVe, Maybelline 등), food(식품, 음료, 영양제), "
-                  "good 규칙: 미국에 사는 20~30대 한국 여성이 인스타에서 보고 사고 싶어할 만한 상품이면 true. 잘 알려진 브랜드, 요즘 유행하는 아이템, "
-                  "평이 좋은 인기 상품은 true. 뷰티는 e.l.f., L'Oreal, Maybelline, NYX, CeraVe, La Roche-Posay, Summer Fridays, Sol de Janeiro, Drunk Elephant, Olaplex, K18, Dyson 같은 핫한 브랜드와 한국 브랜드는 true. 이름 모를 저가 잡동사니, 촌스러운 디자인, 공구, 자동차·산업 용품, 의료기기, 교체 부품, 너무 평범한 생필품은 false.\n"
+                  "good 규칙: 아주 엄격하게 골라. 미국에 사는 20~30대 한국 여성이 인스타에서 보고 바로 사고 싶어할 상품만 true.\n"
+                  "- true: 미국이나 한국에서 이름이 잘 알려진 브랜드의 인기 상품 (예: Stanley, Owala, Dyson, Ninja, e.l.f., L'Oreal, CeraVe, COSRX, 메디큐브, 아누아, Gap, UGG, Levi's, Jack Link's, Chick-fil-A).\n"
+                  "- false: 알리익스프레스나 테무에 있을 법한 이름 모를 중국산 브랜드(알파벳을 아무렇게나 붙인 브랜드 포함), 저가 잡동사니, 촌스러운 디자인, "
+                  "피부에 자극적일 수 있는 거친 각질 제거 도구나 스크럽 타월, 공구, 자동차·산업 용품, 의료기기, 교체 부품, 너무 평범한 생필품.\n"
+                  "- 애매하면 false.\n"
                   "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
                   + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
         arr = gemini(prompt)
