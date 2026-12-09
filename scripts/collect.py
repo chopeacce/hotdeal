@@ -434,6 +434,21 @@ KEYWORDS = {
 }
 
 
+# 직접 엄선해서 올리는 딜 블로그와 잘 알려진 브랜드는 AI 판정 전에도 먼저 보여준다
+TRUSTED_SOURCES = {"Hip2Save", "9to5Toys", "KrazyCouponLady", "MojoSavings", "미쿡집 PICK"}
+KNOWN_BRAND = re.compile(r"\b(?:" + "|".join(re.escape(b) for b in amazon_search.KBEAUTY_BRANDS + [
+    "e.l.f.", "elf", "l'oreal", "maybelline", "nyx", "cerave", "la roche-posay", "neutrogena", "olaplex", "k18",
+    "summer fridays", "sol de janeiro", "drunk elephant", "the ordinary", "tree hut", "mielle", "revlon", "dyson",
+    "stanley", "owala", "yeti", "hydro flask", "ninja", "shark", "cosori", "keurig", "nespresso", "le creuset",
+    "kitchenaid", "vitamix", "levoit", "bissell", "roborock", "lodge", "pyrex", "oxo", "simplehuman", "brita",
+    "gap", "levi's", "ugg", "crocs", "new balance", "adidas", "nike", "carhartt", "columbia", "the north face",
+    "calvin klein", "tommy hilfiger", "champion", "free people", "birkenstock", "hoka", "crz yoga",
+    "jack link's", "chick-fil-a", "takis", "cheez-it", "goldfish", "pringles", "oreo", "reese's", "hershey's",
+    "lindt", "ghirardelli", "starbucks", "liquid i.v.", "celsius", "olipop", "poppi", "kind", "premier protein",
+    "fairlife", "nongshim", "bibigo", "buldak", "haribo", "nutella", "kirkland", "trader joe's",
+]) + r")\b", re.I)
+
+
 def guess_cat(title):
     t = title.lower()
     for c, rx in KEYWORDS.items():
@@ -732,7 +747,7 @@ def main():
             d["ok"], d["why"] = False, "카테고리 제외"  # 공구, 책, 자동차 부품 같은 건 뺀다
         elif d.get("good") is False:
             d["ok"], d["why"] = False, "구린 상품 (AI 판정)"
-        elif "good" not in d:
+        elif "good" not in d and not (d.get("source") in TRUSTED_SOURCES or KNOWN_BRAND.search(d.get("title") or "")):
             d["ok"], d["why"] = False, "AI 판정 대기"
         elif re.fullmatch(r"[A-Z]{4,9}", d.get("brand") or "") and not re.search(r"[AEIOU].*[AEIOU]", d.get("brand") or ""):
             d["ok"], d["why"] = False, "이름 없는 브랜드"
