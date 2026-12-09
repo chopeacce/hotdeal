@@ -300,7 +300,9 @@ def parse_item(source, item):
     clean = re.sub(r"\s+(?:\$\s?[\d,.]+|\d+(?:\.\d+)?%\s*off|w/\s|\+\s*Free).*$", "", clean, flags=re.I)
     clean = re.sub(r"^(?:Select Accounts|PRIME|AMAZON)\s*:?\s*(?:with code \S+\s*)?", "", clean, flags=re.I)
     clean = re.sub(r"[\s–—\-,:]+$", "", clean)
-    return base_deal(source, item, asin, clean, price, orig, pct, code, clip, image)
+    d = base_deal(source, item, asin, clean, price, orig, pct, code, clip, image)
+    d["sns"] = bool(re.search(r"S&S|subscribe\s*(?:&|and)\s*save", html.unescape(title + " " + text), re.I))  # 정기배송 할인
+    return d
 
 
 def base_deal(source, item, asin, title, price, orig, pct, code, clip, image):
@@ -567,6 +569,13 @@ KNOWN_BRAND = re.compile(r"\b(?:" + "|".join(re.escape(b) for b in amazon_search
 ]) + r")\b", re.I)
 
 
+# 디지털은 요즘 핫한 기기만 (에어팟, 킨들 등)
+DIGITAL_HOT = re.compile(r"airpods|apple watch|\bipad\b|macbook|airtag|apple pencil|magsafe|kindle|echo (?:dot|show|pop|spot)|fire tv|"
+                         r"anker|instax|fujifilm|\bbose\b|\bjbl\b|sony (?:wh|wf|ult)|\bbeats\b|nintendo switch|playstation|\bps5\b|"
+                         r"garmin|fitbit|galaxy (?:buds|watch|tab)|oura|meta quest|\bdji\b|gopro|marshall|sonos|ultimate ears|"
+                         r"kindle scribe|apple tv|homepod|nespresso", re.I)
+
+
 def guess_cat(title):
     t = title.lower()
     for c, rx in KEYWORDS.items():
@@ -629,7 +638,7 @@ def translate_titles(deals):
                   + ("- 사이트 주인이 직접 뺀 상품들이야. 이런 느낌이면 false: " + json.dumps(BAD_EXAMPLES[-25:], ensure_ascii=False) + "\n" if BAD_EXAMPLES else "") +
                   "- 애매하면 false.\n"
                   "입력은 [제목, 브랜드, 별점, 리뷰 수] 목록이야.\n"
-                  "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
+                  "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), digital(에어팟, 킨들, 아이패드, 애플워치, 앤커, 인스탁스, 보스, JBL 같은 인기 전자기기), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
                   + json.dumps([[d["title"], d.get("brand") or "", d.get("rating"), d.get("reviews")] for d in chunk], ensure_ascii=False))
         arr = gemini(prompt)
         if arr == "quota":
@@ -750,7 +759,7 @@ def main():
     for d in deals:
         o = old.get(d["asin"], {})
         for k in ("rating", "reviews", "checked_at", "amz_price", "list_price", "list_kind", "amz_image", "cat",
-                  "title_ko", "feed_price", "feed_pct", "feed_orig", "brand", "good", "ok"):
+                  "title_ko", "feed_price", "feed_pct", "feed_orig", "brand", "good", "ok", "sns"):
             if o.get(k) is not None and d.get(k) is None and (k != "title_ko" or o.get("title") == d["title"]):
                 d[k] = o[k]
         d.setdefault("feed_price", d.get("price"))
@@ -820,8 +829,16 @@ def main():
             fp, fo = d.get("feed_price"), d.get("feed_orig")
             if fp and not fo and d.get("feed_pct") and 5 <= d["feed_pct"] <= 70:
                 fo = round(fp / (1 - d["feed_pct"] / 100), 2)  # "40% off" 처럼 할인율만 적힌 글은 정가를 거꾸로 계산
+            if fp and not fo and d.get("sns") is False and not d.get("code"):
+                # 원래 가격은 안 적혀 있지만 딜로 올라온 가격 (정기배송 할인은 제외) → "딜 가격"으로 표시
+                if d.get("rating") is not None and (d["rating"] < 4.0 or (d.get("reviews") or 0) < 50):
+                    d["why"] = "별점 4.0 미만 또는 리뷰 50개 미만"
+                    continue
+                d.update({"price": fp, "original": None, "discount": None, "kind": "deal", "ok": True,
+                          "price_basis": "post", "price_at": d["posted"]})
+                continue
             if not fp or not fo or fp >= fo:
-                d["why"] = "딜 글에 정가/할인가 없음"
+                d["why"] = "딜 글에 정가/할인가 없음" if not d.get("sns") else "정기배송 할인이라 제외"
                 continue
             orig, final = fo, fp
             d["kind"] = "list"
@@ -883,7 +900,12 @@ def main():
             continue
         if c == "beauty_any":
             c = "beauty"
-        if c not in ("kbeauty", "beauty", "food", "fashion", "living"):
+        if DIGITAL_HOT.search(d.get("title") or "") and c in (None, "etc", "digital", "living") and not re.search(r"nespresso", d.get("title") or "", re.I):
+            d["cat"] = c = "digital"
+        if c == "digital" and not DIGITAL_HOT.search(d.get("title") or ""):
+            d["ok"], d["why"] = False, "핫하지 않은 전자기기"
+            continue
+        if c not in ("kbeauty", "beauty", "food", "fashion", "living", "digital"):
             d["ok"], d["why"] = False, "카테고리 제외"  # 공구, 책, 자동차 부품 같은 건 뺀다
         elif d.get("good") is False:
             d["ok"], d["why"] = False, "구린 상품 (AI 판정)"

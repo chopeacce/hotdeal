@@ -113,8 +113,9 @@
 
 <style>
   /* 카테고리 아이콘 */
-  .cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:#fff;border-radius:16px;padding:14px 6px 10px;margin:12px 0}
+  .cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;background:#fff;border-radius:16px;padding:14px 6px 10px;margin:12px 0}
   .cat{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--sub);padding:2px 0}
+  @media(max-width:400px){.cat .ic{width:42px!important;height:42px!important}.cat{font-size:11.5px!important}}
   .cat .ic{width:48px;height:48px;border-radius:16px;background:var(--blue-ll);color:var(--blue);display:flex;align-items:center;justify-content:center;transition:.15s}
   .cat.on{color:var(--blue);font-weight:800}
   .cat.on .ic{background:var(--blue);color:#fff}
@@ -125,6 +126,7 @@
     <button class="cat" data-cat="food"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></span><span data-i18n="cFood"></span></button>
     <button class="cat" data-cat="fashion"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 3 3 6l2 5 2-1v11h10V10l2 1 2-5-5-3a4 4 0 0 1-8 0z"/></svg></span><span data-i18n="cFashion"></span></button>
     <button class="cat" data-cat="living"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span data-i18n="cLiving"></span></button>
+    <button class="cat" data-cat="digital"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span data-i18n="cDigital"></span></button>
   </nav>
 
 <style>
@@ -209,22 +211,22 @@ const T = {
   ko:{q:'찾는 상품을 검색해 보세요',b1a:'지금 쓸 수 있는 아마존',b1b:'개 할인코드',b1c:'코드를 누르면 바로 복사돼요',
       b2a:'K뷰티부터 미국 인기 브랜드까지',b2b:'뷰티 특가 모아보기',b2c:'스킨케어, 메이크업, 헤어까지',
       b3a:'검증된 딜만',b3b:'별점 4.0 이상, 리뷰 50개 이상',b3c:'부풀린 할인율은 걸러서 보여드려요',
-      cAll:'전체',cBeauty:'뷰티',cFood:'식품',cFashion:'패션',cLiving:'생활',
+      cAll:'전체',cBeauty:'뷰티',cFood:'식품',cFashion:'패션',cLiving:'생활',cDigital:'디지털',
       tAll:'전체',tCode:'할인코드',oBest:'추천순',oNew:'최신순',oPct:'할인율순',oLow:'낮은 가격순',
-      lt:{all:'오늘의 <em>핫딜</em>',beauty:'<em>뷰티</em> 핫딜',food:'<em>식품</em> 핫딜',fashion:'<em>패션</em> 핫딜',living:'<em>생활</em> 핫딜',saved:'<em>찜한</em> 딜'},
+      lt:{all:'오늘의 <em>핫딜</em>',beauty:'<em>뷰티</em> 핫딜',food:'<em>식품</em> 핫딜',fashion:'<em>패션</em> 핫딜',living:'<em>생활</em> 핫딜',digital:'<em>디지털</em> 핫딜',saved:'<em>찜한</em> 딜'},
       copy:'복사',copied:'코드 복사 완료! 결제할 때 붙여넣으세요',buy:'아마존에서 구매',
-      cur:'현재가',list:'정가',typ:'평소가',withCode:'코드 적용가',asOf:'기준',upd:'업데이트',more:'더 보기',
+      cur:'현재가',list:'정가',typ:'평소가',withCode:'코드 적용가',dealP:'딜 가격',asOf:'기준',upd:'업데이트',more:'더 보기',
       empty:'조건에 맞는 딜이 아직 없어요. 15분마다 새로 채워져요.',
       foot1:'공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 표시된 시각 기준이며 언제든 바뀔 수 있어요.',
       foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.'},
   en:{q:'Search for a product',b1a:'Amazon promo codes you can use now',b1b:' promo codes',b1c:'Tap a code to copy it',
       b2a:'K-beauty to US favorites',b2b:'Beauty deals',b2c:'Skincare, makeup and hair',
       b3a:'Verified deals only',b3b:'4.0+ stars, 50+ reviews',b3c:'Inflated discounts are filtered out',
-      cAll:'All',cBeauty:'Beauty',cFood:'Food',cFashion:'Fashion',cLiving:'Home',
+      cAll:'All',cBeauty:'Beauty',cFood:'Food',cFashion:'Fashion',cLiving:'Home',cDigital:'Tech',
       tAll:'All',tCode:'Promo codes',oBest:'Recommended',oNew:'Newest',oPct:'Biggest discount',oLow:'Lowest price',
-      lt:{all:"Today's <em>deals</em>",beauty:'<em>Beauty</em> deals',food:'<em>Food</em> deals',fashion:'<em>Fashion</em> deals',living:'<em>Home</em> deals',saved:'<em>Saved</em> deals'},
+      lt:{all:"Today's <em>deals</em>",beauty:'<em>Beauty</em> deals',food:'<em>Food</em> deals',fashion:'<em>Fashion</em> deals',living:'<em>Home</em> deals',digital:'<em>Tech</em> deals',saved:'<em>Saved</em> deals'},
       copy:'Copy',copied:'Code copied! Paste it at checkout',buy:'Buy on Amazon',
-      cur:'Now',list:'List',typ:'Typical',withCode:'with code',asOf:'as of',upd:'Updated',more:'Show more',
+      cur:'Now',list:'List',typ:'Typical',withCode:'with code',dealP:'deal price',asOf:'as of',upd:'Updated',more:'Show more',
       empty:'No matching deals yet. New ones arrive every 15 minutes.',
       foot1:'We gather publicly posted deals. Prices and codes are as of the time shown and may change at any time.',
       foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.'}
@@ -255,7 +257,7 @@ function card(d,t){
     <div class="body">
       <a class="name" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener" title="${esc(d.title)}">${esc(name)}</a>
       ${d.original?`<div class="orig">${origLabel} <s>${money(d.original)}</s></div>`:''}
-      ${d.price!=null?`<div class="now">${d.discount?`<span class="pct">${d.discount}%</span>`:''}<b>${money(d.price)}</b>${d.kind==='code'?`<small>${t.withCode}</small>`:''}</div>`:''}
+      ${d.price!=null?`<div class="now">${d.discount?`<span class="pct">${d.discount}%</span>`:''}<b>${money(d.price)}</b>${d.kind==='code'?`<small>${t.withCode}</small>`:d.kind==='deal'?`<small>${t.dealP}</small>`:''}</div>`:''}
       <div class="meta">${d.rating?`<span class="st">${star}${d.rating.toFixed(1)}</span><span>(${(d.reviews||0).toLocaleString('en-US')})</span>`:''}${d.price_at?`<span>· ${stamp(d.price_at)} ${t.asOf}</span>`:''}</div>
       ${d.code?`<button class="code" data-code="${esc(d.code)}"><code>${esc(d.code)}</code><span>${t.copy}</span></button>`:''}
       <a class="buy" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">${t.buy}</a>
