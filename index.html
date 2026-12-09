@@ -291,8 +291,20 @@ function applyLang(){
 }
 function toast(m){const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),1800);}
 async function copy(x){try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement('textarea');a.value=x;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(T[lang].copied);}
-function setCat(c){cat=c;shown=40;document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===c));render();}
-function setTab(x){tab=x;shown=40;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===x));render();}
+const CATS=['all','beauty','food','fashion','living','digital'];
+// 지금 보고 있는 카테고리·탭·정렬을 주소(#beauty 등)와 브라우저에 기억해서 새로고침해도 그대로 보이게
+function saveView(){const h=[cat!=='all'?cat:'',tab==='code'?'code':''].filter(Boolean).join('-');
+  try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch{}
+  store.set('view',{cat,tab,sort:$('#sort').value});}
+function setCat(c){cat=CATS.includes(c)?c:'all';shown=40;document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));saveView();render();}
+function setTab(x){tab=x==='code'?'code':'all';shown=40;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));saveView();render();}
+function loadView(){const v=store.get('view',{})||{};const parts=(location.hash||'').replace('#','').split('-').filter(Boolean);
+  const hc=parts.find(p=>CATS.includes(p)), ht=parts.includes('code');
+  if(v.sort&&[...$('#sort').options].some(o=>o.value===v.sort))$('#sort').value=v.sort;
+  cat=hc||(location.hash?'all':(v.cat||'all')); tab=ht?'code':(location.hash?'all':(v.tab||'all'));
+  document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));
+  document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));}
+window.addEventListener('hashchange',()=>{loadView();render();});
 function toList(){$('#listTitle').scrollIntoView({behavior:'smooth',block:'start'});}
 
 document.addEventListener('click',e=>{
@@ -307,7 +319,7 @@ $('#savedBtn').onclick=()=>{savedOnly=!savedOnly;render();toList();};
 $('#langBtn').onclick=()=>{lang=lang==='ko'?'en':'ko';store.set('lang',lang);applyLang();};
 $('#more').onclick=()=>{shown+=40;render();};
 $('#q').addEventListener('input',()=>{shown=40;render();});
-$('#sort').onchange=()=>{shown=40;render();};
+$('#sort').onchange=()=>{shown=40;saveView();render();};
 
 // 배너 자동 넘김
 const track=$('#track'),dots=[...document.querySelectorAll('#dots i')];
@@ -316,6 +328,7 @@ track.addEventListener('scroll',()=>{const i=idx();dots.forEach((d,j)=>d.classLi
 let auto=setInterval(()=>{if(track.scrollWidth<=track.clientWidth+5)return;const n=(idx()+1)%dots.length;track.scrollTo({left:n*track.clientWidth,behavior:'smooth'});},4500);
 track.addEventListener('pointerdown',()=>clearInterval(auto),{once:true});
 
+loadView();
 applyLang();
 fetch('data/deals.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();}).catch(()=>render());
 }
