@@ -1,15 +1,15 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 1개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -35,7 +35,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=w/%20code&searcharea=)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
+[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
@@ -97,9 +97,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=bedding%20amazon&sear)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=bedding%20amazon&sear)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=cleaning%20amazon&sea)
 [Slickdeals] 글 25개
@@ -110,60 +110,48 @@
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
-아마존 검색 실패 'medicube korean': HTTP Error 503: Service Unavailable
-아마존 검색 실패 'abib korean': HTTP Error 503: Service Unavailable
-아마존 검색 실패 'd'alba korean': HTTP Error 503: Service Unavailable
-아마존 검색으로 새로 찾은 상품: 0개
-아마존 확인: 58개 (17초), 남은 것 392개
-번역 실패 (gemini-flash-latest): HTTP Error 503: Service Unavailable
-번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+상품 찾기 'medicube': 0개
+상품 찾기 'abib': 0개
+상품 찾기 'd'alba': 0개
+상품 찾기 'cosrx': 0개
+상품 찾기 'anua': 0개
+상품 찾기 'beauty of joseon': 0개
+상품 찾기 'torriden': 0개
+상품 찾기 'round lab': 0개
+상품 찾기 'skin1004': 0개
+상품 찾기 'biodance': 0개
+상품 찾기 'mixsoon': 0개
+상품 찾기 'numbuzin': 0개
+상품 찾기 'laneige': 0개
+상품 찾기 'innisfree': 0개
+상품 찾기 'some by mi': 0개
+상품 찾기 'isntree': 0개
+상품 찾기 'tirtir': 0개
+상품 찾기 'rom&nd': 0개
+상품 찾기 'clio': 0개
+상품 찾기 'peripera': 0개
+상품 찾기 'ma:nyo': 0개
+상품 찾기 'illiyoon': 0개
+상품 찾기 'aestura': 0개
+상품 찾기 'dr.jart+': 0개
+감시 목록 새로 추가: 0개 (전체 0개)
+아마존 확인: 57개 (9초), 남은 것 395개
 번역 실패 (gemini-flash-latest): The read operation timed out
 번역 실패 (gemini-flash-latest): The read operation timed out
-번역 실패 (gemini-flash-lite-latest): HTTP Error 503: Service Unavailable
-번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
-번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
-번역 실패 (gemini-flash-latest): The read operation timed out
-번역 실패 (gemini-flash-lite-latest): HTTP Error 503: Service Unavailable
-번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
-번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
-번역/분류: 280개
-사이트에 보이는 딜: 33
-빠진 이유: {"아직 확인 전": 447, "별점 4.0 미만 또는 리뷰 50개 미만": 29, "정가 부풀리기 의심": 4, "인기 생활템 아님": 7, "할인 작음": 9, "할인 없음": 22, "카테고리 제외": 40, "아마존 가격 없음": 4, "트렌디하지 않은 패션": 19, "할인율 과장 의심 (70% 초과)": 2}
+번역/분류: 104개
+사이트에 보이는 딜: 40
+빠진 이유: {"아직 확인 전": 395, "별점 4.0 미만 또는 리뷰 50개 미만": 44, "카테고리 제외": 50, "정가 부풀리기 의심": 5, "인기 생활템 아님": 12, "할인 작음": 9, "할인 없음": 29, "아마존 가격 없음": 4, "트렌디하지 않은 패션": 26, "할인율 과장 의심 (70% 초과)": 4}
 
-링크추적 580907자, 아마존 82개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503110-10-pack-1-oz-doritos-nacho
-링크추적 565173자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503107-elegoo-saturn-4-ultra-16k-
-링크추적 565467자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503092-prime-members-steptastic-4
-링크추적 552926자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503089-4-pack-elixir-acoustic-gui
-링크추적 557896자, 아마존 34개 ['amazon.com]', 'amazon.com']: https://slickdeals.net/f/20503086-super-mario-galaxy-movie-b
-링크추적 905754자, 아마존 0개 []: https://www.dealnews.com/Apexshift-Mens-Warm-Fleece-Winter-P
-링크추적 903618자, 아마존 0개 []: https://www.dealnews.com/Kinder-Joy-6-Pack-for-5-free-shippi
-링크추적 612180자, 아마존 23개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20492178-petdsh-dog-winter-reflecti
-링크추적 566639자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502150-skechers-women-s-go-walk-n
-링크추적 552907자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20501304-converse-chuck-taylor-all-
-링크추적 567075자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20501130-adidas-men-s-barreda-mundi
-링크추적 567655자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20500578-adidas-cloudfoam-cuxxion-s
-링크추적 579296자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20496819-adidas-spiritain-2000-snea
-링크추적 580719자, 아마존 76개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20494827-lee-women-s-bex-retro-cour
-링크추적 567603자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20494521-puma-men-s-tazon-6-cross-t
-링크추적 586360자, 아마존 85개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20494416-keen-women-s-hightrail-low
-링크추적 631418자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20492841-adidas-women-s-barreda-low
-링크추적 564394자, 아마존 42개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20492745-adidas-originals-mens-retr
-링크추적 641839자, 아마존 97개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20489460-hobibear-toddler-little-ki
-링크추적 584865자, 아마존 85개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20489340-hurley-boardy-kids-lace-up
-링크추적 567318자, 아마존 34개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20489163-nike-men-s-waffle-debut-sh
-링크추적 567973자, 아마존 34개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20488893-adidas-kids-break-start-mi
-링크추적 621282자, 아마존 76개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20487606-lugz-women-s-clipper-slip-
-링크추적 582588자, 아마존 88개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20487519-ubfen-unisex-barefoot-shoe
-링크추적 582462자, 아마존 88개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20485551-kufeiti-women-s-platform-f
-링크추적 562219자, 아마존 40개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20485488-lee-men-s-specter-court-sn
-링크추적 569952자, 아마존 61개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20485374-aov-women-s-arch-support-w
+링크추적 564472자, 아마존 22개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20494554-citizen-mens-eco-drive-spo
+링크추적 649043자, 아마존 6개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20496519-32-x-12-honey-can-do-foldi
+링크추적 923652자, 아마존 0개 []: https://www.dealnews.com/Oakley-Mens-Thermonuclear-Protectio
 
 아마존 언급했지만 상품번호 못 찾은 글:
+Slickdeals: 32" x 12" Honey-Can-Do Folding Tabletop Ironing Board w/ Iro | https://slickdeals.net/f/20496519-32-x-12-honey-can-do-folding-tabletop-ironing-board-w-iron-rest-blue-4-99-free-shippin
 Slickdeals: Amazon Basics USB-C Wired In-Ear Earbuds w/ Microphone $4.99 | https://slickdeals.net/f/20502978-amazon-basics-usb-c-wired-in-ear-earbuds-w-microphone-4-99-free-shipping-w-prime-or-6-
+DealNews: Oakley Men's Thermonuclear Protection Shell Jacket (M only)  | https://www.dealnews.com/Oakley-Mens-Thermonuclear-Protection-Shell-Jacket-M-only-for-68-free-shipping/22481143.html?ire
 DealNews: Apexshift Men's Warm Fleece Winter Parka for $50 + free ship | https://www.dealnews.com/Apexshift-Mens-Warm-Fleece-Winter-Parka-for-50-free-shipping/22481125.html?iref=rss
 DealNews: Kinder Joy 6-Pack for $5 + free shipping w/ Prime | https://www.dealnews.com/Kinder-Joy-6-Pack-for-5-free-shipping-w-Prime/22481110.html?iref=rss
-DealNews: Timekettle LiveTalk AI Real-Time Translation Open-Ear Earbud | https://www.dealnews.com/products/Timekettle/Timekettle-Live-Talk-AI-Real-Time-Translation-Open-Ear-Earbuds/569555.html?
 DealNews: Lavazza Gran Riserva Filtro Whole Bean Coffee Dark Roast 2-l | https://www.dealnews.com/products/Lavazza/Lavazza-Gran-Riserva-Filtro-Whole-Bean-Coffee-Dark-Roast-2-2-LB-Bag/259451.htm
 DealNews: Jonathan Adler Cheval Coaster Set for $60 + free shipping w/ | https://www.dealnews.com/Jonathan-Adler-Cheval-Coaster-Set-for-60-free-shipping-w-Prime/22478040.html?iref=rss
-Slickdeals: $7.99: Amazon Basics 65W Fast Charging USB-C Nano GaN Wall C | https://slickdeals.net/f/20502570-7-99-amazon-basics-65w-fast-charging-usb-c-nano-gan-wall-charger-white-at-woot?utm_sou
-Slickdeals: Levoit Superior Nook Evaporative Humidifier, Mist-Free, Tap- | https://slickdeals.net/f/20484249-levoit-superior-nook-evaporative-humidifier-mist-free-tap-water-friendly-3l-30h-runtim
+DealNews: Timekettle LiveTalk AI Real-Time Translation Open-Ear Earbud | https://www.dealnews.com/products/Timekettle/Timekettle-Live-Talk-AI-Real-Time-Translation-Open-Ear-Earbuds/569555.html?
