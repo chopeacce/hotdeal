@@ -15,13 +15,16 @@ import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import amazon_search  # noqa: E402
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 # ---------------- 설정 ----------------
 TAG = os.environ.get("AMAZON_TAG", "mikookzip-20")
 MAX_AGE_HOURS = 24          # 아마존 규정: 가격 정보는 24시간 넘게 두지 않는다
-MAX_DEALS = 600
+MAX_DEALS = 4000
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")  # 있으면 제목을 한국어로 번역
 
 FEEDS = [
@@ -51,6 +54,7 @@ CODE_DAYS = 7               # 할인코드 딜은 7일까지 보여준다 (가�
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "deals.json")
+STATE_FILE = os.path.join(os.path.dirname(__file__), "..", "data", "state.json")
 BLOCK_FILE = os.path.join(os.path.dirname(__file__), "..", "data", "blocklist.txt")
 MY_DEALS = os.path.join(os.path.dirname(__file__), "..", "data", "my-deals.txt")
 BROWSER_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -347,9 +351,10 @@ def my_deals(old):
 GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 
 
-CATS = ["kbeauty", "food", "fashion", "living", "etc"]
+CATS = ["kbeauty", "beauty", "food", "fashion", "living", "etc"]
 KEYWORDS = {
-    "kbeauty": r"skin|serum|toner|sunscreen|spf|moistur|cleanser|lotion|makeup|lipstick|mascara|eyeliner|foundation|nail|hair|shampoo|conditioner|perfume|fragrance|cosrx|anua|beauty|mask|cream|balm|razor|shaver|tallow",
+    "kbeauty": "|".join(re.escape(b) for b in amazon_search.KBEAUTY_BRANDS) + r"|korean (?:skin|beauty|sunscreen|toner|mask)|k-beauty",
+    "beauty": r"skin|serum|toner|sunscreen|spf|moistur|cleanser|lotion|makeup|lipstick|mascara|eyeliner|foundation|nail|hair|shampoo|conditioner|perfume|fragrance|beauty|mask|cream|balm|razor|shaver|tallow",
     "food": r"snack|candy|chocolate|coffee|tea\b|protein|gummies|vitamin|supplement|drink|soda|cookie|chips|jerky|cheese|sauce|seasoning|cereal|nuts|grocery|water|juice|powerade|keebler",
     "fashion": r"women's|men's|dress|shirt|pants|jacket|hoodie|sweater|pullover|leggings|jeans|shoe|sneaker|boot|sock|gloves|hat|bag|wallet|jewelry|bracelet|necklace|earring|belt|pajama|bikini|swimsuit|sweatpants|skirt|coat|vest",
     "living": r"kitchen|cookware|pan|knife|towel|bath|rug|bedding|sheet|pillow|blanket|comforter|mattress|storage|organizer|cleaning|vacuum|mop|lamp|light|curtain|frame|candle|furniture|sofa|chair|shelf|basket|trash|laundry|christmas|decor|wreath|garland|plant|garden",
@@ -396,14 +401,14 @@ def translate_titles(deals):
         LOG.append("번역: GEMINI_API_KEY 없음")
         return
     done = 0
-    for i in range(0, min(len(todo), 450), 30):
-        if time.time() - t0 > 3 * 60:  # 번역은 한 번에 최대 3분
+    for i in range(0, min(len(todo), 900), 40):
+        if time.time() - t0 > 5 * 60:  # 번역은 한 번에 최대 5분
             break
-        chunk = todo[i:i + 30]
+        chunk = todo[i:i + 40]
         prompt = ("아마존 상품 딜 제목 목록이야. 각각에 대해 {\"ko\": 한국어 상품명, \"cat\": 카테고리} 객체를 만들어서 "
                   "입력과 같은 순서, 같은 개수의 JSON 배열로만 답해.\n"
                   "ko 규칙: 한국 쇼핑몰 상품명처럼 자연스럽고 짧게, 브랜드명은 영어 그대로, 수량과 용량은 숫자로 남겨.\n"
-                  "cat은 다음 중 하나: kbeauty(스킨케어, 메이크업, 헤어, 바디, 향수 등 뷰티 전부), food(식품, 음료, 영양제), "
+                  "cat은 다음 중 하나: kbeauty(한국 브랜드 화장품만. COSRX, 메디큐브, 아비브, 달바, 아누아, 조선미녀 같은 한국 브랜드), beauty(한국 브랜드가 아닌 화장품, 헤어, 미용 도구), food(식품, 음료, 영양제), "
                   "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
                   + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
         arr = gemini(prompt)
@@ -412,7 +417,7 @@ def translate_titles(deals):
                 if isinstance(t, dict):
                     if t.get("ko"):
                         d["title_ko"] = str(t["ko"])[:160]
-                    if t.get("cat") in CATS:
+                    if t.get("cat") in CATS and not d.get("cat"):
                         d["cat"] = t["cat"]
             done += len(chunk)
         time.sleep(5)  # 무료 사용량 제한을 넘지 않게 천천히
@@ -482,6 +487,32 @@ def main():
     deals = [d for d in found.values() if alive(d)]
     deals.sort(key=lambda d: d["posted"], reverse=True)
     deals = deals[:MAX_DEALS]
+    # 아마존에서 카테고리별 인기 브랜드와 뜨는 키워드로 직접 검색해서 할인 상품을 모은다
+    try:
+        state = json.load(open(STATE_FILE, encoding="utf-8"))
+    except Exception:
+        state = {}
+    by_asin = {d["asin"]: d for d in deals}
+    new_from_search = 0
+    for it in amazon_search.run(state, LOG):
+        if it.get("sponsored") and (it.get("reviews") or 0) < 500:
+            continue
+        d = by_asin.get(it["asin"]) or dict(old.get(it["asin"], {}))
+        if not d:
+            new_from_search += 1
+            d = {"asin": it["asin"], "code": None, "clip": False}
+        d.update({k: it[k] for k in ("title", "amz_price", "list_price", "list_kind", "rating", "reviews", "amz_image", "cat") if it.get(k) is not None})
+        if d.get("title") != old.get(it["asin"], {}).get("title"):
+            d.pop("title_ko", None)
+        d.update({"source": "Amazon", "posted": int(now), "checked_at": int(now),
+                  "url": f"https://www.amazon.com/dp/{it['asin']}?tag={TAG}"})
+        d["feed_price"], d["feed_pct"] = None, None
+        if it["asin"] not in by_asin:
+            deals.append(d)
+            by_asin[it["asin"]] = d
+    json.dump(state, open(STATE_FILE, "w", encoding="utf-8"))
+    LOG.append(f"아마존 검색으로 새로 찾은 상품: {new_from_search}개")
+
     # 빼기로 한 상품 (data/blocklist.txt)
     try:
         block = {find_asin("amazon.com/dp/" + l.strip()) or find_asin(l) for l in open(BLOCK_FILE, encoding="utf-8")
@@ -569,10 +600,21 @@ def main():
     pick_asins = {p["asin"] for p in picks}
     deals = picks + [d for d in deals if d["asin"] not in pick_asins]
     translate_titles(deals)
-    for d in deals:  # 공구, 책, 자동차 부품 같은 건 사이트에서 뺀다
-        if not d.get("pick") and (d.get("cat") or d.get("cat_guess")) not in ("kbeauty", "food", "fashion", "living"):
-            if d.get("ok"):
-                d["ok"], d["why"] = False, "카테고리 제외"
+    kb = re.compile(KEYWORDS["kbeauty"], re.I)
+    for d in deals:
+        c = d.get("cat") or d.get("cat_guess")
+        if c == "kbeauty" and d.get("source") != "Amazon" and not kb.search(d["title"]):
+            d["cat"] = c = "beauty"  # 한국 브랜드가 아니면 K뷰티에서 뺀다
+        if d.get("pick") or not d.get("ok"):
+            continue
+        if c not in ("kbeauty", "food", "fashion", "living"):
+            d["ok"], d["why"] = False, "카테고리 제외"  # 공구, 책, 자동차 부품 같은 건 뺀다
+        elif c == "fashion" and d.get("source") != "Amazon" and not d.get("code"):
+            d["ok"], d["why"] = False, "트렌디하지 않은 패션"
+        elif c == "fashion" and d.get("source") != "Amazon" and (d.get("reviews") or 0) < 1000:
+            d["ok"], d["why"] = False, "트렌디하지 않은 패션"
+        elif c == "living" and d.get("source") != "Amazon" and (d.get("reviews") or 0) < 500:
+            d["ok"], d["why"] = False, "인기 생활템 아님"
     LOG.append("사이트에 보이는 딜: " + str(sum(1 for d in deals if d.get("ok"))))
     LOG.append("빠진 이유: " + json.dumps(collections.Counter(d.get("why") for d in deals if not d.get("ok")), ensure_ascii=False))
 
