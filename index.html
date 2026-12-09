@@ -138,9 +138,19 @@
   .listhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 10px}
   .listhead h3{margin:0;font-size:18px;letter-spacing:-.4px}
   .listhead h3 em{font-style:normal;color:var(--blue)}
-  .bar{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+  .bar{display:flex;align-items:center;gap:6px;margin-bottom:12px}
+  .bar .chip{white-space:nowrap;flex:none;padding:0 11px}
+  .bar select{flex:none;min-width:0}
   .chip{border:1px solid var(--line);background:#fff;border-radius:18px;height:34px;padding:0 14px;font-size:13px;font-weight:700;color:var(--sub)}
   .chip.on{border-color:var(--blue);color:var(--blue);background:var(--blue-ll)}
+  .chip.mine{display:inline-flex;align-items:center;gap:4px;border-color:#ffd0dc;color:#e0245e;background:#fff5f8}
+  .chip.mine.on{border-color:#e0245e;background:#ffe6ee}
+  .chip.mine .lk[hidden]{display:none}
+  .gate{text-align:center;background:linear-gradient(135deg,#fff5f8,#eef7ff);border:1px solid #ffd0dc;border-radius:16px;padding:22px 18px;margin:0 0 14px}
+  .gate b{display:block;font-size:17px;margin-bottom:6px}
+  .gate p{margin:0 0 14px;color:var(--sub);font-size:14px;line-height:1.6}
+  .gate button{border:0;background:#e0245e;color:#fff;font:inherit;font-weight:800;font-size:15px;height:46px;padding:0 26px;border-radius:12px}
+  .grid.locked{filter:blur(7px);pointer-events:none;user-select:none;max-height:520px;overflow:hidden;opacity:.85}
   .bar .sp{flex:1}
   .bar select{border:0;background:none;font-family:inherit;font-size:16px;font-weight:700;color:var(--sub);padding:6px 2px;transform:scale(.85);transform-origin:right center}
   .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-bottom:30px}
@@ -180,6 +190,7 @@
   <div class="bar">
     <button class="chip on" data-tab="all" data-i18n="tAll"></button>
     <button class="chip" data-tab="code" data-i18n="tCode"></button>
+    <button class="chip mine" data-tab="mine"><span data-i18n="tMine"></span><span class="lk" id="mineLock"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span></button>
     <div class="sp"></div>
     <select id="sort" aria-label="정렬">
       <option value="best" data-i18n="oBest"></option>
@@ -243,14 +254,14 @@ const T = {
       b2a:'K뷰티부터 미국 인기 브랜드까지',b2b:'뷰티 특가 모아보기',b2c:'스킨케어, 메이크업, 헤어까지',
       b3a:'검증된 딜만',b3b:'별점 4.0 이상, 리뷰 50개 이상',b3c:'부풀린 할인율은 걸러서 보여드려요',
       cAll:'전체',cBeauty:'뷰티',cFood:'식품',cFashion:'패션',cLiving:'생활',cDigital:'디지털',
-      tAll:'전체',tCode:'할인코드',oBest:'추천순',oNew:'최신순',oPct:'할인율순',oLow:'낮은 가격순',
-      lt:{all:'오늘의 <em>핫딜</em>',beauty:'<em>뷰티</em> 핫딜',food:'<em>식품</em> 핫딜',fashion:'<em>패션</em> 핫딜',living:'<em>생활</em> 핫딜',digital:'<em>디지털</em> 핫딜',saved:'<em>찜한</em> 딜'},
+      tAll:'전체',tCode:'할인코드',tMine:'미쿡집 PICK',oBest:'추천순',oNew:'최신순',oPct:'할인율순',oLow:'낮은 가격순',
+      lt:{all:'오늘의 <em>핫딜</em>',beauty:'<em>뷰티</em> 핫딜',food:'<em>식품</em> 핫딜',fashion:'<em>패션</em> 핫딜',living:'<em>생활</em> 핫딜',digital:'<em>디지털</em> 핫딜',saved:'<em>찜한</em> 딜',mine:'<em>미쿡집</em> PICK'},
       copy:'복사',copied:'코드 복사 완료! 결제할 때 붙여넣으세요',buy:'아마존에서 구매',
       cur:'현재가',list:'정가',typ:'평소가',withCode:'코드 적용가',dealP:'딜 가격',asOf:'기준',upd:'업데이트',more:'더 보기',
       empty:'조건에 맞는 딜이 아직 없어요. 15분마다 새로 채워져요.',
       foot1:'공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 표시된 시각 기준이며 언제든 바뀔 수 있어요.',
       foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.',
-      privacy:'개인정보 처리방침',noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
+      privacy:'개인정보 처리방침',gateT:n=>`미쿡집이 직접 고른 제품 ${n}개`,gateP:'인스타에 소개한 제품과 미쿡집 PICK을 회원만 한곳에서 모아 볼 수 있어요. 구글 계정으로 3초면 가입돼요.',gateB:'로그인하고 보기',mineHi:n=>`${n}님을 위한 미쿡집 PICK이에요. 지금 할인 중인 제품만 모았어요.`,noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
       savedOn:n=>`찜한 상품 ${n}개가 지금 할인 중이에요!`,savedNew:n=>`찜한 상품 ${n}개가 새로 할인 중이에요! 눌러서 보기`,
       savedHint:'로그인하면 폰·컴퓨터 어디서든 찜 목록이 똑같이 보여요.',login:'로그인',
       lgT:'로그인하고 찜 목록 저장하기',lgP:'구글 계정으로 로그인하면 찜한 상품이 폰과 컴퓨터 어디서든 똑같이 보여요. 찜한 상품이 할인하면 사이트에 들어왔을 때 바로 알려드려요.',
@@ -262,14 +273,14 @@ const T = {
       b2a:'K-beauty to US favorites',b2b:'Beauty deals',b2c:'Skincare, makeup and hair',
       b3a:'Verified deals only',b3b:'4.0+ stars, 50+ reviews',b3c:'Inflated discounts are filtered out',
       cAll:'All',cBeauty:'Beauty',cFood:'Food',cFashion:'Fashion',cLiving:'Home',cDigital:'Tech',
-      tAll:'All',tCode:'Promo codes',oBest:'Recommended',oNew:'Newest',oPct:'Biggest discount',oLow:'Lowest price',
-      lt:{all:"Today's <em>deals</em>",beauty:'<em>Beauty</em> deals',food:'<em>Food</em> deals',fashion:'<em>Fashion</em> deals',living:'<em>Home</em> deals',digital:'<em>Tech</em> deals',saved:'<em>Saved</em> deals'},
+      tAll:'All',tCode:'Promo codes',tMine:'Mikookzip PICK',oBest:'Recommended',oNew:'Newest',oPct:'Biggest discount',oLow:'Lowest price',
+      lt:{all:"Today's <em>deals</em>",beauty:'<em>Beauty</em> deals',food:'<em>Food</em> deals',fashion:'<em>Fashion</em> deals',living:'<em>Home</em> deals',digital:'<em>Tech</em> deals',saved:'<em>Saved</em> deals',mine:'<em>Mikookzip</em> PICK'},
       copy:'Copy',copied:'Code copied! Paste it at checkout',buy:'Buy on Amazon',
       cur:'Now',list:'List',typ:'Typical',withCode:'with code',dealP:'deal price',asOf:'as of',upd:'Updated',more:'Show more',
       empty:'No matching deals yet. New ones arrive every 15 minutes.',
       foot1:'We gather publicly posted deals. Prices and codes are as of the time shown and may change at any time.',
       foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.',
-      privacy:'Privacy policy',noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
+      privacy:'Privacy policy',gateT:n=>`${n} products hand-picked by Mikookzip`,gateP:'Members can see every product featured on our Instagram and every Mikookzip PICK in one place. Sign up with Google in seconds.',gateB:'Sign in to see',mineHi:n=>`Your Mikookzip PICK${n?', '+n:''}. Only items on sale right now.`,noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
       savedOn:n=>`${n} saved item${n>1?'s are':' is'} on sale now!`,savedNew:n=>`${n} saved item${n>1?'s are':' is'} newly on sale! Tap to see`,
       savedHint:'Sign in to see the same saved list on your phone and computer.',login:'Sign in',
       lgT:'Sign in to keep your saved items',lgP:'Sign in with Google to see your saved items on any device. When a saved item goes on sale, we show it as soon as you visit.',
@@ -502,6 +513,8 @@ function matchScore(d,Q){const h=hay(d);let worst=3;
     if(!s)return 0;worst=Math.min(worst,s);}
   return worst;}
 
+// 회원 전용: 로그인 기능이 켜져 있는데 로그인하지 않았으면 잠금
+function isLocked(){return !!(window.FIREBASE_CONFIG&&window.FIREBASE_CONFIG.apiKey)&&!window.MZ.user&&!window.MZ.authError;}
 function render(){
   const t=T[lang],Q=makeQuery($('#q').value),rel=new Map();
   const live=DATA.deals.filter(d=>d.ok!==false);
@@ -509,6 +522,7 @@ function render(){
     if(savedOnly&&!saved.has(d.asin))return false;
     if(!savedOnly&&cat!=='all'){const c=d.cat||d.cat_guess;const cc=(c==='kbeauty'||c==='beauty_any')?'beauty':c;if(cc!==cat)return false;}
     if(tab==='code'&&!d.code)return false;
+    if(tab==='mine'&&!(d.pick||d.insta))return false;
     if(Q){const r=matchScore(d,Q);if(!r)return false;rel.set(d,r);}
     return true;});
   const s=$('#sort').value;
@@ -520,11 +534,16 @@ function render(){
       .filter(d=>!Q||matchScore(d,Q));
     list=list.concat(ended);
     bar=(onSale?`<div class="savedbar">${t.savedOn(onSale)}</div>`:'')+(!window.MZ.user&&window.MZ.authReady?`<div class="savedbar">${t.savedHint} <button data-login>${t.login}</button></div>`:'');}
-  $('#grid').innerHTML=list.slice(0,shown).map(d=>card(d,t)).join('');
+  const locked=tab==='mine'&&!savedOnly&&isLocked();
+  if(tab==='mine'&&!savedOnly)bar=locked?`<div class="gate"><b>${t.gateT(list.length)}</b><p>${t.gateP}</p><button data-login>${t.gateB}</button></div>`
+    :(window.MZ.user?`<div class="savedbar">${t.mineHi((window.MZ.user.name||'').split(' ')[0])}</div>`:'');
+  $('#grid').innerHTML=(locked?list.slice(0,4):list.slice(0,shown)).map(d=>card(d,t)).join('');
+  $('#grid').classList.toggle('locked',locked);
+  $('#mineLock').hidden=!isLocked();
   $('#savedBar').innerHTML=bar;
-  $('#more').hidden=list.length<=shown; $('#more').textContent=`${t.more} (${list.length-shown})`;
-  $('#empty').hidden=list.length>0; $('#empty').textContent=savedOnly&&!saved.size?t.noSaved:t.empty;
-  $('#listTitle').innerHTML=t.lt[savedOnly?'saved':cat]+` <span style="color:var(--mute);font-size:14px;font-weight:600">${list.length}</span>`;
+  $('#more').hidden=locked||list.length<=shown; $('#more').textContent=`${t.more} (${list.length-shown})`;
+  $('#empty').hidden=locked||list.length>0; $('#empty').textContent=savedOnly&&!saved.size?t.noSaved:t.empty;
+  $('#listTitle').innerHTML=t.lt[savedOnly?'saved':tab==='mine'?'mine':cat]+` <span style="color:var(--mute);font-size:14px;font-weight:600">${list.length}</span>`;
   $('#bCodes').textContent=live.filter(d=>d.code).length;
   $('#updated').textContent=DATA.updated?`${t.upd} ${stamp(DATA.updated)}`:'';
   const c=$('#savedCount');c.textContent=saved.size||'';c.dataset.n=saved.size;$('#savedBtn').classList.toggle('on',savedOnly);
@@ -538,15 +557,15 @@ function toast(m){const el=$('#toast');el.onclick=null;el.classList.remove('tap'
 async function copy(x){try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement('textarea');a.value=x;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(T[lang].copied);}
 const CATS=['all','beauty','food','fashion','living','digital'];
 // 지금 보고 있는 카테고리·탭·정렬을 주소(#beauty 등)와 브라우저에 기억해서 새로고침해도 그대로 보이게
-function saveView(){const h=[cat!=='all'?cat:'',tab==='code'?'code':''].filter(Boolean).join('-');
+function saveView(){const h=[cat!=='all'?cat:'',tab!=='all'?tab:''].filter(Boolean).join('-');
   try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch{}
   store.set('view',{cat,tab,sort:$('#sort').value});}
 function setCat(c){cat=CATS.includes(c)?c:'all';shown=40;document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));saveView();render();}
-function setTab(x){tab=x==='code'?'code':'all';shown=40;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));saveView();render();}
+function setTab(x){tab=['code','mine'].includes(x)?x:'all';if(x==='mine')savedOnly=false;shown=40;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));saveView();render();}
 function loadView(){const v=store.get('view',{})||{};const parts=(location.hash||'').replace('#','').split('-').filter(Boolean);
-  const hc=parts.find(p=>CATS.includes(p)), ht=parts.includes('code');
+  const hc=parts.find(p=>CATS.includes(p)), ht=parts.includes('code')?'code':parts.includes('mine')?'mine':'';
   if(v.sort&&[...$('#sort').options].some(o=>o.value===v.sort))$('#sort').value=v.sort;
-  cat=hc||(location.hash?'all':(v.cat||'all')); tab=ht?'code':(location.hash?'all':(v.tab||'all'));
+  cat=hc||(location.hash?'all':(v.cat||'all')); tab=ht||(location.hash?'all':(['code','mine'].includes(v.tab)?v.tab:'all'));
   document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));
   document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));}
 window.addEventListener('hashchange',()=>{loadView();render();});
