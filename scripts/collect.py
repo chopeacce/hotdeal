@@ -419,7 +419,7 @@ def my_deals(old):
         prev = old.get(asin, {})
         out.append({
             "asin": asin,
-            "title": info.get("title") or prev.get("title") or (parts[2] if len(parts) > 2 and parts[2] else f"Amazon {asin}"),
+            "title": info.get("title") or (prev.get("title") if not (prev.get("title") or "").startswith("Amazon ") else None) or (parts[2] if len(parts) > 2 and parts[2] else f"Amazon {asin}"),
             "title_ko": (prev.get("title_ko") if prev.get("title") == info.get("title") else None) or (parts[2] if len(parts) > 2 and parts[2] else None),
             "note": parts[2] if len(parts) > 2 else "",
             "price": info.get("price"),
@@ -429,7 +429,10 @@ def my_deals(old):
             "clip": False,
             "source": "미쿡집 PICK",
             "pick": True,
-            "ok": True,
+            # 아마존에서 상품 정보를 아직 못 읽었고 이름도 안 적었으면 깨진 카드가 보이지 않게 숨긴다
+            "ok": bool(info.get("title") or prev.get("title", "").strip() and not prev.get("title", "").startswith("Amazon ")
+                       or (len(parts) > 2 and parts[2])),
+            "why": "" if (info.get("title") or (len(parts) > 2 and parts[2])) else "PICK 상품 정보 확인 대기",
             "amz_price": info.get("price"),
             "price_at": int(time.time()),
             "order": n,
