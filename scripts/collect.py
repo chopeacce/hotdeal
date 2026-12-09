@@ -186,7 +186,9 @@ def parse_item(source, item):
         if m and m.group(1).startswith("http"):
             image = m.group(1)
 
-    clean = re.sub(r"\s*\$\s?[\d,.]+(?:\s*\+\s*Free S&H)?\s*$", "", re.sub(r"\s*(?:at|@)\s*Amazon.*$", "", title, flags=re.I))
+    clean = re.sub(r"\s*(?:at|@)\s*Amazon.*$", "", title, flags=re.I)
+    clean = re.sub(r"\s+(?:\$\s?[\d,.]+|\d+(?:\.\d+)?%\s*off|w/\s|\+\s*Free).*$", "", clean, flags=re.I)
+    clean = re.sub(r"^Select Accounts:\s*", "", clean, flags=re.I)
     return base_deal(source, item, asin, clean, price, orig, pct, code, clip, image)
 
 
