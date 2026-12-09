@@ -205,7 +205,7 @@
   .card:not(:has(.code)) .buy{margin-top:auto}
   .buy:hover{border-color:var(--blue);color:var(--blue)}
   .stamp{font-size:10.5px;color:var(--mute)}
-  .empty{text-align:center;color:var(--mute);padding:60px 0;background:#fff;border-radius:14px}
+  .empty{text-align:center;color:var(--mute);padding:48px 16px;background:#fff;border-radius:14px;margin-bottom:36px}
   .more[hidden],.empty[hidden]{display:none}
   .more{display:block;margin:0 auto 30px;border:1px solid var(--line);background:#fff;border-radius:22px;height:44px;padding:0 26px;font-size:14px;font-weight:700;color:var(--sub)}
 </style>
@@ -284,7 +284,7 @@ const T = {
       foot1:'공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 표시된 시각 기준이며 언제든 바뀔 수 있어요.',
       foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.',
       privacy:'개인정보 처리방침',mcT:'회원 전용 할인코드',mcAdd:'+ 코드 추가',mcGo:'사이트 가기',mcUntil:d=>`${d}까지`,mcCopied:'코드 복사 완료! 결제할 때 붙여넣으세요',mcNone:'아직 등록된 회원 전용 코드가 없어요. 곧 채워질 거예요!',
-      mcF:{store:'쇼핑몰 이름 (예: 울타리몰)',code:'할인코드',desc:'혜택 (예: 첫 주문 $10 할인)',url:'쇼핑몰 링크 (https://...)',until:'마감일 (없으면 비워두기)',save:'저장',edit:'수정',del:'삭제',delQ:'이 코드를 지울까요?',need:'쇼핑몰 이름과 코드는 꼭 넣어 주세요',saved:'저장했어요'},gateT:'미쿡집 회원만 받는 할인코드',gateP:'울타리몰·한품 같은 쇼핑몰에서 쓸 수 있는 미쿡집 회원 전용 할인코드와 인스타에 소개한 미쿡집 PICK을 모아 뒀어요. 구글 계정으로 3초면 가입돼요.',gateB:'로그인하고 보기',mineHi:n=>`${n}님만 볼 수 있는 할인코드예요.`,noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
+      mcF:{store:'쇼핑몰 이름 (예: 울타리몰)',code:'할인코드',desc:'혜택 (예: 첫 주문 $10 할인)',url:'쇼핑몰 링크 (https://...)',until:'마감일 (없으면 비워두기)',save:'저장',edit:'수정',del:'삭제',delQ:'이 코드를 지울까요?',need:'쇼핑몰 이름과 코드는 꼭 넣어 주세요',saved:'저장했어요'},gateT:'미쿡집 회원만 받는 할인코드',gateP:'울타리몰·한품 같은 쇼핑몰에서 쓸 수 있는 미쿡집 회원 전용 할인코드와 인스타에 소개한 미쿡집 PICK을 모아 뒀어요. 구글 계정으로 3초면 가입돼요.',gateB:'로그인하고 보기',mineHi:n=>`${n}님만 볼 수 있는 할인코드예요.`,noPick:'지금 할인 중인 미쿡집 PICK이 없어요. 할인이 시작되면 여기에 바로 보여요.',noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
       savedOn:n=>`찜한 상품 ${n}개가 지금 할인 중이에요!`,savedNew:n=>`찜한 상품 ${n}개가 새로 할인 중이에요! 눌러서 보기`,
       savedHint:'로그인하면 폰·컴퓨터 어디서든 찜 목록이 똑같이 보여요.',login:'로그인',
       lgT:'로그인하고 찜 목록 저장하기',lgP:'구글 계정으로 로그인하면 찜한 상품이 폰과 컴퓨터 어디서든 똑같이 보여요. 찜한 상품이 할인하면 사이트에 들어왔을 때 바로 알려드려요.',
@@ -304,7 +304,7 @@ const T = {
       foot1:'We gather publicly posted deals. Prices and codes are as of the time shown and may change at any time.',
       foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.',
       privacy:'Privacy policy',mcT:'Members-only promo codes',mcAdd:'+ Add code',mcGo:'Visit store',mcUntil:d=>`Until ${d}`,mcCopied:'Code copied! Paste it at checkout',mcNone:'No members-only codes yet. Coming soon!',
-      mcF:{store:'Store name',code:'Promo code',desc:'Benefit (e.g. $10 off first order)',url:'Store link (https://...)',until:'Expires (leave blank if none)',save:'Save',edit:'Edit',del:'Delete',delQ:'Delete this code?',need:'Store name and code are required',saved:'Saved'},gateT:'Promo codes just for Mikookzip members',gateP:'Exclusive promo codes for stores like Wooltari and Hanpoom, plus the Mikookzip PICKs featured on our Instagram. Sign up with Google in seconds.',gateB:'Sign in to see',mineHi:n=>`Codes just for you${n?', '+n:''}.`,noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
+      mcF:{store:'Store name',code:'Promo code',desc:'Benefit (e.g. $10 off first order)',url:'Store link (https://...)',until:'Expires (leave blank if none)',save:'Save',edit:'Edit',del:'Delete',delQ:'Delete this code?',need:'Store name and code are required',saved:'Saved'},gateT:'Promo codes just for Mikookzip members',gateP:'Exclusive promo codes for stores like Wooltari and Hanpoom, plus the Mikookzip PICKs featured on our Instagram. Sign up with Google in seconds.',gateB:'Sign in to see',mineHi:n=>`Codes just for you${n?', '+n:''}.`,noPick:'No Mikookzip PICKs on sale right now. They show up here as soon as a sale starts.',noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
       savedOn:n=>`${n} saved item${n>1?'s are':' is'} on sale now!`,savedNew:n=>`${n} saved item${n>1?'s are':' is'} newly on sale! Tap to see`,
       savedHint:'Sign in to see the same saved list on your phone and computer.',login:'Sign in',
       lgT:'Sign in to keep your saved items',lgP:'Sign in with Google to see your saved items on any device. When a saved item goes on sale, we show it as soon as you visit.',
@@ -569,7 +569,7 @@ function render(){
   const live=DATA.deals.filter(d=>d.ok!==false);
   let list=live.filter(d=>{
     if(savedOnly&&!saved.has(d.asin))return false;
-    if(!savedOnly&&cat!=='all'){const c=d.cat||d.cat_guess;const cc=(c==='kbeauty'||c==='beauty_any')?'beauty':c;if(cc!==cat)return false;}
+    if(!savedOnly&&tab!=='mine'&&cat!=='all'){const c=d.cat||d.cat_guess;const cc=(c==='kbeauty'||c==='beauty_any')?'beauty':c;if(cc!==cat)return false;}
     if(tab==='code'&&!d.code)return false;
     if(tab==='mine'&&!savedOnly&&!(d.pick||d.insta))return false; // 회원 전용 탭: 할인코드 + 미쿡집 PICK(인스타 소개템)
     if(Q){const r=matchScore(d,Q);if(!r)return false;rel.set(d,r);}
@@ -592,9 +592,10 @@ function render(){
   $('#grid').classList.toggle('locked',locked);
   $('#mineLock').hidden=!isLocked();
   $('#sort').hidden=locked;
+  document.querySelectorAll('.cat[data-cat],[data-cat]').forEach(b=>b.classList.toggle('on',!mine&&b.dataset.cat===cat));
   $('#savedBar').innerHTML=bar;
   $('#more').hidden=locked||list.length<=shown; $('#more').textContent=`${t.more} (${list.length-shown})`;
-  $('#empty').hidden=locked||list.length>0; $('#empty').textContent=savedOnly&&!saved.size?t.noSaved:t.empty;
+  $('#empty').hidden=locked||list.length>0; $('#empty').textContent=savedOnly&&!saved.size?t.noSaved:mine?t.noPick:t.empty;
   $('#listTitle').innerHTML=t.lt[savedOnly?'saved':mine?'mine':cat]+(mine&&locked?'':` <span style="color:var(--mute);font-size:14px;font-weight:600">${mine?nCodes:list.length}</span>`);
   $('#bCodes').textContent=live.filter(d=>d.code).length;
   $('#updated').textContent=DATA.updated?`${t.upd} ${stamp(DATA.updated)}`:'';
@@ -662,7 +663,7 @@ document.addEventListener('click',e=>{
   const me=e.target.closest('[data-mc-edit]');if(me){codeForm(MCODES.find(c=>c.id===me.dataset.mcEdit));return;}
   const md=e.target.closest('[data-mc-del]');if(md){if(confirm(T[lang].mcF.delQ))window.MZ.deleteCode(md.dataset.mcDel).catch(e=>toast(e.code||e.message));return;}
   if(e.target.closest('[data-close]')){closeSheet();return;}
-  const cb=e.target.closest('[data-cat]');if(cb){savedOnly=false;setCat(cb.dataset.cat);return;}
+  const cb=e.target.closest('[data-cat]');if(cb){savedOnly=false;if(tab==='mine')setTab('all');setCat(cb.dataset.cat);return;}
   const tb=e.target.closest('[data-tab]');if(tb){setTab(tb.dataset.tab);return;}
   const g=e.target.closest('[data-go]');if(g){e.preventDefault();savedOnly=false;const v=g.dataset.go;
     if(v==='code'){setCat('all');setTab('code');}else if(v==='best'){setTab('all');$('#sort').value='best';setCat('all');}else{setTab('all');setCat(v);}toList();}
