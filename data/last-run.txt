@@ -5,15 +5,15 @@
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 5개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 3개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -57,7 +57,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -83,7 +83,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=protein%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=women%27s%20amazon&se)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=women%27s%20amazon&se)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=men%27s%20amazon&sear)
 [Slickdeals] 글 25개
@@ -110,63 +110,64 @@
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
-차트 gp/bestsellers/beauty: 30개
-차트 gp/movers-and-shakers/beauty: 1개
-차트 빈 페이지 gp/new-releases/beauty (3781자)
-차트 gp/new-releases/beauty: 30개
-차트 gp/bestsellers/beauty/11060451: 30개
-차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (341274자)
-차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (337837자)
-차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (347847자)
-차트 gp/movers-and-shakers/beauty/11060451: 0개
-차트 gp/bestsellers/beauty/11058281: 31개
-차트 gp/bestsellers/beauty/11057241: 30개
-차트 gp/bestsellers/beauty/11062741: 30개
-차트 빈 페이지 gp/bestsellers/grocery (3781자)
-차트 gp/bestsellers/grocery: 30개
-차트 빈 페이지 gp/movers-and-shakers/grocery (3781자)
-차트 빈 페이지 gp/movers-and-shakers/grocery (332193자)
-차트 빈 페이지 gp/movers-and-shakers/grocery (343504자)
-차트 gp/movers-and-shakers/grocery: 0개
-차트로 감시 목록 추가: 184개 (전체 184개)
-검색엔진 응답 확인: 15259자 <!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
+차트 빈 페이지 gp/new-releases/grocery (332460자)
+차트 빈 페이지 gp/new-releases/grocery (3781자)
+차트 빈 페이지 gp/new-releases/grocery (332418자)
+차트 gp/new-releases/grocery: 0개
+차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
+차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
+차트 gp/bestsellers/grocery/16322721: 50개
+차트 빈 페이지 gp/bestsellers/grocery/16310231 (3781자)
+차트 gp/bestsellers/grocery/16310231: 50개
+차트 빈 페이지 gp/bestsellers/fashion (3781자)
+차트 gp/bestsellers/fashion: 52개
+차트 빈 페이지 gp/movers-and-shakers/fashion (329526자)
+차트 빈 페이지 gp/movers-and-shakers/fashion (330205자)
+차트 gp/movers-and-shakers/fashion: 2개
+차트 gp/new-releases/fashion: 50개
+차트 gp/bestsellers/fashion/1040660: 50개
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
+차트 gp/movers-and-shakers/fashion/1040660: 0개
+차트 gp/bestsellers/fashion/679337011: 50개
+차트 gp/bestsellers/fashion/15743631: 50개
+차트로 감시 목록 추가: 306개 (전체 490개)
+검색엔진 응답 확인: 15229자 <!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
 <!DOCTYPE html>
 <html lang="en">
 
 <hea
-검색엔진 응답 확인: 129997자 <!DOCTYPE html><html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="tex
-상품 찾기 'sulwhasoo': 0개
-검색엔진 응답 확인: 15241자 <!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
+검색엔진 응답 확인: 132409자 <!DOCTYPE html><html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="tex
+상품 찾기 'i'm from': 0개
+검색엔진 응답 확인: 15217자 <!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
 <!DOCTYPE html>
 <html lang="en">
 
 <hea
-검색엔진 응답 확인: 133017자 <!DOCTYPE html><html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="tex
-상품 찾기 'banila co': 0개
-상품 찾기 'heimish': 0개
-상품 찾기 'purito': 0개
-상품 찾기 'axis-y': 0개
-상품 찾기 'haruharu wonder': 0개
-감시 목록 새로 추가: 0개 (전체 184개)
-아마존 확인: 68개 (22초), 남은 것 432개
+검색엔진 응답 확인: 135871자 <!DOCTYPE html><html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="tex
+상품 찾기 'goodal': 0개
+상품 찾기 'mediheal': 0개
+상품 찾기 'vt cosmetics': 0개
+상품 찾기 'celimax': 0개
+상품 찾기 'centellian24': 0개
+감시 목록 새로 추가: 0개 (전체 490개)
+아마존 확인: 64개 (22초), 남은 것 436개
 번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
 번역 실패 (gemini-flash-lite-latest): HTTP Error 503: Service Unavailable
 번역/분류: 0개
-사이트에 보이는 딜: 56
-빠진 이유: {"아직 확인 전": 347, "별점 4.0 미만 또는 리뷰 50개 미만": 50, "카테고리 제외": 73, "정가 부풀리기 의심": 7, "할인 없음": 34, "인기 생활템 아님": 16, "할인 작음": 10, "아마존 가격 없음": 5, "트렌디하지 않은 패션": 29, "할인율 과장 의심 (70% 초과)": 4}
+사이트에 보이는 딜: 63
+빠진 이유: {"아직 확인 전": 305, "카테고리 제외": 93, "할인 없음": 38, "별점 4.0 미만 또는 리뷰 50개 미만": 56, "정가 부풀리기 의심": 9, "인기 생활템 아님": 19, "할인 작음": 11, "아마존 가격 없음": 5, "트렌디하지 않은 패션": 37, "할인율 과장 의심 (70% 초과)": 4}
 
-링크추적 908909자, 아마존 0개 []: https://www.dealnews.com/Softa-Mikor-King-Japanese-Joinery-S
-링크추적 911950자, 아마존 0개 []: https://www.dealnews.com/Ordora-8-Tier-Adjustable-Pots-and-P
-링크추적 908076자, 아마존 0개 []: https://www.dealnews.com/products/Freeze2-Trim/Vital-Smart-A
-링크추적 901349자, 아마존 0개 []: https://www.dealnews.com/Pudolla-Mens-Lightweight-Stretch-Go
-링크추적 570776자, 아마존 50개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20489874-800rpm-motor-gb01-max-cord
+링크추적 583842자, 아마존 85개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503143-brooks-women-s-glycerin-gt
+링크추적 905538자, 아마존 0개 []: https://www.dealnews.com/10-Foot-LED-Christmas-Ladder-Lights
 
 아마존 언급했지만 상품번호 못 찾은 글:
+Slickdeals: 32" x 12" Honey-Can-Do Folding Tabletop Ironing Board w/ Iro | https://slickdeals.net/f/20496519-32-x-12-honey-can-do-folding-tabletop-ironing-board-w-iron-rest-blue-4-99-free-shippin
 Slickdeals: Amazon Basics USB-C Wired In-Ear Earbuds w/ Microphone $4.99 | https://slickdeals.net/f/20502978-amazon-basics-usb-c-wired-in-ear-earbuds-w-microphone-4-99-free-shipping-w-prime-or-6-
+DealNews: 10-Foot LED Christmas Ladder Lights for $15 + free shipping  | https://www.dealnews.com/10-Foot-LED-Christmas-Ladder-Lights-for-15-free-shipping-w-Prime/22481150.html?iref=rss
 DealNews: Softa Mikor King Japanese Joinery Solid Wood Bed Frame for $ | https://www.dealnews.com/Softa-Mikor-King-Japanese-Joinery-Solid-Wood-Bed-Frame-for-340-free-shipping/22481149.html?iref
 DealNews: Ordora 8-Tier Adjustable Pots and Pans Organizer for $21 + f | https://www.dealnews.com/Ordora-8-Tier-Adjustable-Pots-and-Pans-Organizer-for-21-free-shipping-w-Prime/22481146.html?ire
 DealNews: Vital Smart AI Translation Glasses for $40 + free shipping | https://www.dealnews.com/products/Freeze2-Trim/Vital-Smart-AI-Translation-Glasses/569986.html?iref=rss
 DealNews: Pudolla Men's Lightweight Stretch Golf Pants for from $28 +  | https://www.dealnews.com/Pudolla-Mens-Lightweight-Stretch-Golf-Pants-for-from-28-free-shipping/22481144.html?iref=rss
 DealNews: Oakley Men's Thermonuclear Protection Shell Jacket (M only)  | https://www.dealnews.com/Oakley-Mens-Thermonuclear-Protection-Shell-Jacket-M-only-for-68-free-shipping/22481143.html?ire
-DealNews: Timekettle LiveTalk AI Real-Time Translation Open-Ear Earbud | https://www.dealnews.com/products/Timekettle/Timekettle-Live-Talk-AI-Real-Time-Translation-Open-Ear-Earbuds/569555.html?
-DealNews: Apexshift Men's Warm Fleece Winter Parka for $50 + free ship | https://www.dealnews.com/Apexshift-Mens-Warm-Fleece-Winter-Parka-for-50-free-shipping/22481125.html?iref=rss
