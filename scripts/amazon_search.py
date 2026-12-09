@@ -20,37 +20,47 @@ KBEAUTY_BRANDS = [
     "holika holika", "the face shop", "nature republic", "benton", "by wishtrend", "klairs", "neogen",
     "jumiso", "manyo factory", "mary&may", "ottie", "pyunkang yul", "sioris", "son&park", "wellage",
 ]
-KBEAUTY_QUERIES = [b + " korean" for b in KBEAUTY_BRANDS] + [
-    "korean skincare set", "korean sunscreen", "korean sheet mask", "korean toner pads", "korean lip tint",
-    "korean cushion foundation", "snail mucin", "rice toner", "pdrn serum", "collagen overnight mask",
+KBEAUTY_QUERIES = KBEAUTY_BRANDS + [
+    "medicube zero pore pad", "medicube collagen jelly cream", "medicube age-r booster", "anua heartleaf toner",
+    "anua cleansing oil", "anua niacinamide serum", "beauty of joseon relief sun", "beauty of joseon glow serum",
+    "d'alba white truffle mist", "abib heartleaf sun essence", "biodance collagen mask", "torriden dive-in serum",
+    "round lab birch sunscreen", "skin1004 centella ampoule", "cosrx snail mucin", "cosrx pimple patch",
+    "laneige lip sleeping mask", "laneige water bank", "tirtir cushion", "rom&nd juicy lasting tint",
+    "peripera ink velvet", "numbuzin no.3 serum", "mixsoon bean essence", "isntree hyaluronic acid sun gel",
+    "aestura atobarrier cream", "illiyoon ceramide ato cream", "ma:nyo pure cleansing oil", "dr.jart cicapair",
+    "sulwhasoo first care serum", "banila co clean it zero", "medicube booster pro", "goodal green tangerine vita c",
+    "mediheal toner pad", "vt cica reedle shot", "celimax noni ampoule", "aprilskin carrotene", "ryo hair loss shampoo",
+    "mise en scene perfect serum", "unove deep damage treatment", "dr.g green mild sun", "kaine rosy ceramide",
 ]
 FASHION_QUERIES = [
-    "women oversized sweater trendy", "women cropped cardigan", "baggy jeans women", "wide leg pants women trendy",
-    "women quarter zip pullover fleece", "women puffer jacket cropped", "women lounge set two piece",
-    "women ballet flats", "mary jane shoes women", "women platform sneakers", "ugg tasman", "ugg mini boots",
-    "new balance women sneakers", "adidas women sneakers", "nike women", "crocs classic clog", "birkenstock boston",
-    "levi's women jeans", "carhartt beanie", "women crossbody bag trendy", "women shoulder bag y2k",
-    "tote bag women nylon", "claw clips hair", "gold hoop earrings women", "pearl necklace women", "satin midi skirt",
-    "leg warmers women", "women leggings butt lift", "women yoga set", "women winter coat wool",
-    "men oversized hoodie", "men baggy jeans", "men puffer jacket", "dokotoo women", "prettygarden women",
-    "anrabess women", "zesica women", "trendy queen women", "efan women", "automet women",
+    "gap women", "gap hoodie", "levi's 501 women", "levi's ribcage jeans", "calvin klein women", "tommy hilfiger women",
+    "champion reverse weave", "adidas samba", "adidas gazelle", "nike dunk", "nike women", "new balance 530",
+    "new balance 9060", "ugg tasman", "ugg classic mini", "ugg tazz", "crocs classic", "birkenstock boston",
+    "hoka women", "columbia fleece women", "the north face nuptse", "free people", "carhartt beanie", "carhartt jacket",
+    "crz yoga leggings", "crz yoga butterluxe", "colorfulkoala leggings", "ododos women", "sunzel flare leggings",
+    "baleaf women", "prettygarden sweater", "anrabess women", "dokotoo women", "zesica women", "merokeety sweater",
+    "efan women sweater", "automet women", "trendy queen women", "lillusory sweater", "amazon essentials women sherpa",
+    "women baggy jeans", "women cropped cardigan", "women barrel jeans", "women ballet flats", "women mary jane flats",
+    "women shoulder bag", "women puffer jacket cropped", "women quarter zip fleece", "claw clip", "gold hoop earrings",
 ]
 LIVING_QUERIES = [
-    "stanley quencher tumbler", "owala freesip", "yeti tumbler", "dyson vacuum", "shark vacuum", "shark flexstyle",
-    "ninja creami", "ninja air fryer", "cosori air fryer", "bissell little green", "robot vacuum mop",
-    "le creuset", "our place always pan", "hexclad", "nespresso vertuo", "keurig coffee maker", "vitamix blender",
-    "kitchenaid stand mixer", "levoit air purifier", "levoit humidifier", "sunset lamp", "led strip lights bedroom",
-    "silk pillowcase", "weighted blanket", "aesthetic bedding set", "acrylic organizer", "fridge organizer bins",
-    "label maker", "candle warmer lamp", "shower head filter", "electric toothbrush oral-b", "water flosser",
-    "glass cups with bamboo lids", "electric kettle gooseneck", "rice cooker zojirushi", "cuckoo rice cooker",
-    "kindle paperwhite", "apple airtag", "anker power bank", "instax mini", "bose headphones", "jbl speaker",
+    "stanley quencher", "stanley iceflow", "owala freesip", "yeti rambler", "hydro flask", "dyson v15", "dyson airwrap",
+    "shark flexstyle", "shark navigator", "ninja creami", "ninja air fryer", "ninja slushi", "cosori air fryer",
+    "bissell little green", "roborock", "eufy robot vacuum", "le creuset", "our place always pan", "caraway cookware",
+    "hexclad", "nespresso vertuo", "keurig k-mini", "kitchenaid mixer", "vitamix", "zojirushi", "cuckoo rice cooker",
+    "dash mini waffle maker", "levoit air purifier", "levoit humidifier", "coway air purifier", "govee lights",
+    "sunset lamp", "barefoot dreams blanket", "bedsure blanket", "silk pillowcase", "kitsch satin pillowcase",
+    "the pink stuff", "scrub daddy", "yankee candle", "brita", "lodge cast iron", "pyrex", "oxo", "simplehuman",
+    "kindle paperwhite", "apple airtag", "anker power bank", "fujifilm instax", "bose quietcomfort", "jbl flip",
 ]
 FOOD_QUERIES = [
-    "korean snacks box", "buldak ramen", "korean ramen noodles", "shin ramyun", "korean seaweed snack",
-    "tteokbokki", "gochujang", "korean bbq sauce", "matcha powder", "protein bars", "protein powder",
-    "coffee beans whole", "k-cup pods", "nespresso vertuo pods", "starbucks coffee", "liquid iv", "celsius energy drink",
-    "olive oil", "manuka honey", "mixed nuts", "lindt chocolate", "kettle chips", "beef jerky", "gummy vitamins",
-    "collagen powder", "electrolyte powder", "oatly", "cereal", "dubai chocolate", "freeze dried candy",
+    "chick-fil-a sauce", "jack link's beef jerky", "takis", "cheez-it", "goldfish crackers", "pringles", "doritos",
+    "oreo", "reese's", "hershey's holiday", "lindt lindor", "ghirardelli", "starbucks holiday blend", "peppermint bark",
+    "pumpkin spice", "girl scout cookies", "trader joe's", "kirkland signature", "liquid iv", "celsius", "prime hydration",
+    "olipop", "poppi soda", "kind bars", "rxbar", "quest protein chips", "premier protein", "fairlife", "buldak",
+    "shin ramyun", "nongshim", "bibigo", "orion choco pie", "pepero", "honey butter chips", "turtle chips",
+    "korean seaweed snack", "matcha", "dubai chocolate", "freeze dried candy", "sour patch kids", "haribo",
+    "skinny pop", "smartfood popcorn", "nutella", "jif peanut butter", "maple syrup", "manuka honey",
 ]
 QUERIES = ([("kbeauty", q) for q in KBEAUTY_QUERIES] + [("fashion", q) for q in FASHION_QUERIES]
            + [("living", q) for q in LIVING_QUERIES] + [("food", q) for q in FOOD_QUERIES])
@@ -150,3 +160,40 @@ def run(state, log, max_queries=18, max_seconds=240):
         time.sleep(1.2)
     state["search_pos"] = pos
     return items
+
+
+ASIN_IN_URL = re.compile(r"amazon\.com/(?:[^\s\"'<>]*?/)?(?:dp|gp/product)/([A-Z0-9]{10})", re.I)
+
+
+def discover(state, log, max_queries=24, max_seconds=150):
+    """검색엔진에서 'site:amazon.com 검색어'로 아마존 상품번호(ASIN)를 찾아 감시 목록에 넣는다."""
+    t0 = time.time()
+    watch = state.setdefault("watch", {})
+    pos = state.get("disc_pos", 0) % len(QUERIES)
+    done, added, fails = 0, 0, 0
+    engines = [
+        lambda q: "https://html.duckduckgo.com/html/?q=" + urllib.parse.quote_plus("site:amazon.com " + q),
+        lambda q: "https://www.bing.com/search?count=50&q=" + urllib.parse.quote_plus("site:amazon.com " + q),
+    ]
+    while done < max_queries and time.time() - t0 < max_seconds and fails < 6:
+        cat, q = QUERIES[pos]
+        found = set()
+        for eng in engines:
+            try:
+                page = urllib.parse.unquote(urllib.parse.unquote(fetch(eng(q))))
+                found |= {a.upper() for a in ASIN_IN_URL.findall(page)}
+            except Exception as e:
+                fails += 1
+                log.append(f"상품 찾기 실패 '{q}': {str(e)[:60]}")
+            if len(found) >= 8:
+                break
+            time.sleep(1)
+        for a in found:
+            if a not in watch:
+                watch[a] = {"cat": cat, "q": q, "checked": 0}
+                added += 1
+        log.append(f"상품 찾기 '{q}': {len(found)}개")
+        pos = (pos + 1) % len(QUERIES)
+        done += 1
+    state["disc_pos"] = pos
+    log.append(f"감시 목록 새로 추가: {added}개 (전체 {len(watch)}개)")

@@ -492,26 +492,8 @@ def main():
         state = json.load(open(STATE_FILE, encoding="utf-8"))
     except Exception:
         state = {}
-    by_asin = {d["asin"]: d for d in deals}
-    new_from_search = 0
-    for it in amazon_search.run(state, LOG):
-        if it.get("sponsored") and (it.get("reviews") or 0) < 500:
-            continue
-        d = by_asin.get(it["asin"]) or dict(old.get(it["asin"], {}))
-        if not d:
-            new_from_search += 1
-            d = {"asin": it["asin"], "code": None, "clip": False}
-        d.update({k: it[k] for k in ("title", "amz_price", "list_price", "list_kind", "rating", "reviews", "amz_image", "cat") if it.get(k) is not None})
-        if d.get("title") != old.get(it["asin"], {}).get("title"):
-            d.pop("title_ko", None)
-        d.update({"source": "Amazon", "posted": int(now), "checked_at": int(now),
-                  "url": f"https://www.amazon.com/dp/{it['asin']}?tag={TAG}"})
-        d["feed_price"], d["feed_pct"] = None, None
-        if it["asin"] not in by_asin:
-            deals.append(d)
-            by_asin[it["asin"]] = d
+    amazon_search.discover(state, LOG)
     json.dump(state, open(STATE_FILE, "w", encoding="utf-8"))
-    LOG.append(f"아마존 검색으로 새로 찾은 상품: {new_from_search}개")
 
     # 빼기로 한 상품 (data/blocklist.txt)
     try:
@@ -533,8 +515,16 @@ def main():
 
     # 아마존 상품 페이지에서 지금 가격, 정가, 별점, 리뷰 수, 큰 사진을 확인한다 (하루에 한 번씩 다시 확인)
     t0, got = time.time(), 0
-    todo = sorted([d for d in deals if now - (d.get("checked_at") or 0) > 20 * 3600],
-                  key=lambda d: (d.get("checked_at") or 0, -(d["posted"])))[:450]
+    by_asin = {d["asin"]: d for d in deals}
+    watch = state.get("watch", {})
+    for a, w in watch.items():  # 감시 목록 상품도 확인 대상에 넣는다 (8시간마다)
+        if a not in by_asin and a not in block and now - w.get("checked", 0) > 8 * 3600:
+            d = {"asin": a, "title": "", "code": None, "clip": False, "source": "Amazon", "watch": True,
+                 "cat": w["cat"], "posted": int(now), "url": f"https://www.amazon.com/dp/{a}?tag={TAG}"}
+            deals.append(d)
+            by_asin[a] = d
+    todo = sorted([d for d in deals if now - (d.get("checked_at") or 0) > (8 if d.get("watch") else 20) * 3600],
+                  key=lambda d: (bool(d.get("watch")), d.get("checked_at") or 0))[:500]
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=6) as ex:  # 여러 상품을 동시에 확인해서 빨리 끝낸다
         results = list(ex.map(lambda d: (d, amazon_page(d["asin"])), todo))
@@ -543,6 +533,12 @@ def main():
             continue
         got += 1
         d["checked_at"] = int(now)
+        if d.get("watch"):
+            watch.get(d["asin"], {})["checked"] = int(now)
+            if info.get("title"):
+                if d.get("title") and d["title"] != info["title"]:
+                    d.pop("title_ko", None)
+                d["title"] = info["title"]
         d["rating"], d["reviews"] = info.get("rating"), info.get("reviews")
         d["amz_price"], d["list_price"], d["list_kind"] = info.get("price"), info.get("list_price"), info.get("list_kind")
         if info.get("image"):
@@ -595,6 +591,10 @@ def main():
             continue
         d["ok"] = True
         d["price_at"] = d["checked_at"]
+        if d.get("watch"):
+            d["posted"] = d["checked_at"]
+    deals = [d for d in deals if not d.get("watch") or (d.get("ok") and d.get("title"))]
+    json.dump(state, open(STATE_FILE, "w", encoding="utf-8"))
 
     picks = my_deals(old)
     pick_asins = {p["asin"] for p in picks}
