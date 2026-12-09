@@ -33,6 +33,12 @@
   .controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 14px}
   .controls input{flex:1;min-width:180px;border:1px solid var(--line);border-radius:999px;padding:9px 14px;font:inherit;background:#fff}
   .controls select{border:1px solid var(--line);border-radius:999px;padding:8px 12px;font:600 13px inherit;background:#fff}
+  .cats{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;margin-top:14px;scrollbar-width:none}
+  .cats::-webkit-scrollbar{display:none}
+  .cat{flex:none;border:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;font:700 14px inherit;cursor:pointer;color:var(--ink)}
+  .cat.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .stars{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px}
+  .stars b{color:#f5a623;font-size:13px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding-bottom:40px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;position:relative}
   .card{padding-top:0;overflow:hidden}
@@ -60,7 +66,13 @@
   .nop{font-size:13px;font-weight:600;color:var(--muted)}
   .empty{text-align:center;color:var(--muted);padding:60px 0}
   @media(max-width:600px){
-    .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .cats{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;margin-top:14px;scrollbar-width:none}
+  .cats::-webkit-scrollbar{display:none}
+  .cat{flex:none;border:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;font:700 14px inherit;cursor:pointer;color:var(--ink)}
+  .cat.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .stars{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px}
+  .stars b{color:#f5a623;font-size:13px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
     .card{padding:0 12px 12px;gap:8px;border-radius:14px}
     .img{margin:0 -12px}
     .title{font-size:13px;padding-right:0}.title small{font-size:11px}
@@ -99,12 +111,20 @@
     </div>
   </section>
 
+  <div class="cats" id="cats">
+    <button class="cat on" data-cat="all" data-i18n="cAll"></button>
+    <button class="cat" data-cat="kbeauty" data-i18n="cBeauty"></button>
+    <button class="cat" data-cat="food" data-i18n="cFood"></button>
+    <button class="cat" data-cat="fashion" data-i18n="cFashion"></button>
+    <button class="cat" data-cat="living" data-i18n="cLiving"></button>
+  </div>
   <div class="controls">
     <button class="pill on" data-tab="all" data-i18n="tAll"></button>
     <button class="pill" data-tab="code" data-i18n="tCode"></button>
     <button class="pill" data-tab="clip" data-i18n="tClip"></button>
     <input id="q" type="search">
     <select id="sort">
+      <option value="best" data-i18n="oBest"></option>
       <option value="new" data-i18n="oNew"></option>
       <option value="pct" data-i18n="oPct"></option>
       <option value="low" data-i18n="oLow"></option>
@@ -127,7 +147,7 @@
 <script>
 const T = {
   ko:{h1:'미국 아마존,<br><em>지금 더 싸게</em> 사요',sub:'아마존 핫딜이랑 숨은 할인코드를 매시간 자동으로 모아요. 코드를 누르면 바로 복사돼요.',
-      sDeals:'진행 중 딜',sCodes:'할인코드',sUpdated:'마지막 수집',tAll:'전체',tCode:'할인코드',tClip:'쿠폰 클립',
+      sDeals:'진행 중 딜',sCodes:'할인코드',sUpdated:'마지막 수집',tAll:'전체',tCode:'할인코드',tClip:'쿠폰 클립',cAll:'전체',cBeauty:'💄 K뷰티',cFood:'🍫 식품',cFashion:'👗 패션',cLiving:'🏠 생활',oBest:'추천순',
       q:'상품 검색',oNew:'최신순',oPct:'할인율순',oLow:'낮은 가격순',copy:'복사',copied:'코드 복사 완료! 결제할 때 붙여넣으세요',
       clip:'✂️ 상품 페이지에서 쿠폰 체크하기',go:'아마존에서 보기',ago:'전 가격',min:'분',hr:'시간',now:'방금',
       empty:'지금은 조건에 맞는 딜이 없어요. 한 시간마다 새로 채워져요!',savedOnly:'찜한 딜만 보는 중',
@@ -135,7 +155,7 @@ const T = {
       foot1:'미쿡집핫딜은 공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 수집 시점 기준이며 언제든 바뀔 수 있어요.',
       foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.'},
   en:{h1:'Amazon deals,<br><em>cheaper right now</em>',sub:'Hot Amazon deals and hidden promo codes, collected automatically every hour. Tap a code to copy it.',
-      sDeals:'Live deals',sCodes:'Promo codes',sUpdated:'Last update',tAll:'All',tCode:'Promo codes',tClip:'Clip coupons',
+      sDeals:'Live deals',sCodes:'Promo codes',sUpdated:'Last update',tAll:'All',tCode:'Promo codes',tClip:'Clip coupons',cAll:'All',cBeauty:'💄 Beauty',cFood:'🍫 Food',cFashion:'👗 Fashion',cLiving:'🏠 Home',oBest:'Recommended',
       q:'Search products',oNew:'Newest',oPct:'Biggest discount',oLow:'Lowest price',copy:'Copy',copied:'Code copied! Paste it at checkout',
       clip:'✂️ Clip the coupon on the product page',go:'View on Amazon',ago:'ago',min:'m',hr:'h',now:'just now',
       empty:'No matching deals right now. New ones arrive every hour!',savedOnly:'Showing saved deals',
@@ -144,7 +164,7 @@ const T = {
       foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.'}
 };
 const store = {get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-let lang = store.get('lang','ko'), tab='all', saved=new Set(store.get('saved',[])), savedOnly=false, DATA={deals:[],updated:0};
+let lang = store.get('lang','ko'), tab='all', cat='all', saved=new Set(store.get('saved',[])), savedOnly=false, DATA={deals:[],updated:0};
 const $ = s=>document.querySelector(s);
 const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money = n=>n==null?'':'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -164,12 +184,14 @@ function render(){
   const t=T[lang], q=$('#q').value.trim().toLowerCase();
   let list=DATA.deals.filter(d=>{
     if(savedOnly && !saved.has(d.asin))return false;
+    if(cat!=='all' && (d.cat||d.cat_guess)!==cat)return false;
     if(tab==='code'&&!d.code)return false;
     if(tab==='clip'&&!d.clip)return false;
     if(q && !(d.title+' '+(d.title_ko||'')).toLowerCase().includes(q))return false;
     return true;});
   const s=$('#sort').value;
-  list.sort((a,b)=> s==='pct'?(b.discount||0)-(a.discount||0) : s==='low'?(a.price??1e9)-(b.price??1e9) : b.posted-a.posted);
+  const score=d=>(d.pick?1000:0)+((d.rating||4.2)-3.5)*Math.log10((d.reviews||30)+10)*3+(d.discount||0)/15+(d.code?2:0)+(d.image?1:0);
+  list.sort((a,b)=> s==='best'?score(b)-score(a) : s==='pct'?(b.discount||0)-(a.discount||0) : s==='low'?(a.price??1e9)-(b.price??1e9) : b.posted-a.posted);
   if(s==='new') list.sort((a,b)=>(b.pick?1:0)-(a.pick?1:0) || (a.order??0)-(b.order??0));
   $('#grid').innerHTML=list.map(d=>{
     const main = lang==='ko'&&d.title_ko? d.title_ko : d.title;
@@ -182,6 +204,7 @@ function render(){
       </a>
       <div class="top">${d.pick?`<span class="pick">미쿡집 PICK</span>`:`<span class="tag">${esc(d.source)}</span>`}</div>
       <h3 class="title">${esc(main)}${sub}</h3>
+      ${d.rating?`<div class="stars"><b>★ ${d.rating.toFixed(1)}</b>${d.reviews?`(${d.reviews.toLocaleString('en-US')})`:''}</div>`:''}
       ${d.note?`<p class="note">${esc(d.note)}</p>`:''}
       ${d.price!=null?`<div class="price"><b>${money(d.price)}</b>${d.original?`<s>${money(d.original)}</s>`:''}</div>`:`<div class="nop">${lang==='ko'?'가격은 아마존에서 확인':'See price on Amazon'}</div>`}
       ${d.code?`<div class="code" data-code="${esc(d.code)}">${esc(d.code)}<span>${t.copy}</span></div>`:''}
@@ -201,6 +224,7 @@ async function copy(txt){try{await navigator.clipboard.writeText(txt)}catch{cons
 document.addEventListener('click',e=>{
   const c=e.target.closest('[data-code]'); if(c){copy(c.dataset.code);return;}
   const s=e.target.closest('[data-save]'); if(s){const a=s.dataset.save; saved.has(a)?saved.delete(a):saved.add(a); store.set('saved',[...saved]); render(); return;}
+  const cb=e.target.closest('[data-cat]'); if(cb){cat=cb.dataset.cat;document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b===cb));render();return;}
   const tb=e.target.closest('[data-tab]'); if(tb){tab=tb.dataset.tab;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b===tb));render();}
 });
 $('#langBtn').onclick=()=>{lang=lang==='ko'?'en':'ko';store.set('lang',lang);applyLang();};

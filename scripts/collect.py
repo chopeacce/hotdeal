@@ -38,6 +38,11 @@ for _q in ["promo code", "code", "coupon code", "w/ code", "amazon code", "clip 
     for _p in (1, 2, 3):
         FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
                       + f"&searcharea=deals&searchin=first&sort=newest&rss=1&page={_p}"))
+for _q in ["skincare", "korean skincare", "cosrx", "sunscreen", "serum", "makeup", "hair", "beauty",
+           "snack", "grocery", "coffee", "protein", "women's", "men's", "dress", "jacket", "sneakers",
+           "kitchen", "home", "storage", "bedding", "cleaning"]:
+    FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q + " amazon")
+                  + "&searcharea=deals&searchin=first&sort=newest&rss=1&page=1"))
 for _q in ["promo code", "code"]:
     for _p in (1, 2):
         FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
@@ -255,6 +260,18 @@ def amazon_page(asin):
     m = re.search(r'class="a-offscreen">\$([\d,]+\.\d{2})<', page)
     if m:
         info["price"] = money(m.group(1))
+    m = re.search(r'([0-5]\.\d) out of 5 stars', page)
+    if m:
+        info["rating"] = float(m.group(1))
+    m = re.search(r'id="acrCustomerReviewText"[^>]*>\s*\(?([\d,.]+)\s*([Kk])?', page) or \
+        re.search(r'([\d,]+) (?:global )?ratings', page)
+    if m:
+        n = float(m.group(1).replace(",", ""))
+        if len(m.groups()) > 1 and m.group(2):
+            n *= 1000
+        info["reviews"] = int(n)
+    if "captcha" in page.lower() and not info.get("title"):
+        info["blocked"] = True
     return info
 
 
@@ -310,39 +327,72 @@ def my_deals(old):
 GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-flash-latest"]
 
 
+CATS = ["kbeauty", "food", "fashion", "living", "etc"]
+KEYWORDS = {
+    "kbeauty": r"skin|serum|toner|sunscreen|spf|moistur|cleanser|lotion|makeup|lipstick|mascara|eyeliner|foundation|nail|hair|shampoo|conditioner|perfume|fragrance|cosrx|anua|beauty|mask|cream|balm|razor|shaver|tallow",
+    "food": r"snack|candy|chocolate|coffee|tea\b|protein|gummies|vitamin|supplement|drink|soda|cookie|chips|jerky|cheese|sauce|seasoning|cereal|nuts|grocery|water|juice|powerade|keebler",
+    "fashion": r"women's|men's|dress|shirt|pants|jacket|hoodie|sweater|pullover|leggings|jeans|shoe|sneaker|boot|sock|gloves|hat|bag|wallet|jewelry|bracelet|necklace|earring|belt|pajama|bikini|swimsuit|sweatpants|skirt|coat|vest",
+    "living": r"kitchen|cookware|pan|knife|towel|bath|rug|bedding|sheet|pillow|blanket|comforter|mattress|storage|organizer|cleaning|vacuum|mop|lamp|light|curtain|frame|candle|furniture|sofa|chair|shelf|basket|trash|laundry|christmas|decor|wreath|garland|plant|garden",
+}
+
+
+def guess_cat(title):
+    t = title.lower()
+    for c, rx in KEYWORDS.items():
+        if re.search(rx, t):
+            return c
+    return "etc"
+
+
+def gemini(prompt):
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                       "generationConfig": {"responseMimeType": "application/json"}}).encode()
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
+                                                                   "x-goog-api-key": GEMINI_KEY})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                out = json.loads(r.read())
+            return json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
+        except Exception as e:
+            LOG.append(f"번역 실패 ({model}): {str(e)[:100]}")
+            time.sleep(8)  # 구글 서버가 바쁠 때(503) 잠깐 쉬고 다시
+    return None
+
+
+GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-flash-latest"]
+
+
 def translate_titles(deals):
-    """GEMINI_API_KEY가 있으면 제목을 한국어로 번역한다. 실패해도 영어 제목은 남는다."""
-    todo = [d for d in deals if not d.get("title_ko")]
+    """제목을 한국어로 번역하고 카테고리를 붙인다. 키가 없거나 실패하면 단어로 분류만 한다."""
+    for d in deals:
+        if not d.get("cat"):
+            d["cat_guess"] = guess_cat(d["title"])
+    todo = [d for d in deals if not d.get("title_ko") or not d.get("cat")]
     if not GEMINI_KEY:
         LOG.append("번역: GEMINI_API_KEY 없음")
         return
     done = 0
-    for i in range(0, min(len(todo), 400), 50):
-        chunk = todo[i:i + 50]
-        prompt = ("다음 아마존 상품 딜 제목들을 한국 쇼핑몰 상품명처럼 자연스럽고 짧은 한국어로 번역해줘. "
-                  "브랜드명은 영어 그대로 두고, 수량과 용량은 숫자로 남겨. 입력과 같은 순서, 같은 개수의 JSON 문자열 배열로만 답해.\n"
+    for i in range(0, min(len(todo), 450), 30):
+        chunk = todo[i:i + 30]
+        prompt = ("아마존 상품 딜 제목 목록이야. 각각에 대해 {\"ko\": 한국어 상품명, \"cat\": 카테고리} 객체를 만들어서 "
+                  "입력과 같은 순서, 같은 개수의 JSON 배열로만 답해.\n"
+                  "ko 규칙: 한국 쇼핑몰 상품명처럼 자연스럽고 짧게, 브랜드명은 영어 그대로, 수량과 용량은 숫자로 남겨.\n"
+                  "cat은 다음 중 하나: kbeauty(스킨케어, 메이크업, 헤어, 바디, 향수 등 뷰티 전부), food(식품, 음료, 영양제), "
+                  "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식), etc(전자기기, 공구, 장난감, 책, 그 외).\n"
                   + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
-        body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
-                           "generationConfig": {"responseMimeType": "application/json"}}).encode()
-        for model in GEMINI_MODELS:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-            try:
-                req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
-                                                                       "x-goog-api-key": GEMINI_KEY})
-                with urllib.request.urlopen(req, timeout=90) as r:
-                    out = json.loads(r.read())
-                arr = json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
-                if len(arr) != len(chunk):
-                    raise ValueError(f"개수 불일치 {len(arr)}/{len(chunk)}")
-                for d, t in zip(chunk, arr):
-                    d["title_ko"] = str(t)[:160]
-                done += len(chunk)
-                break
-            except Exception as e:
-                LOG.append(f"번역 실패 ({model}): {str(e)[:120]}")
-                time.sleep(10)  # 구글 서버가 바쁠 때(503) 잠깐 쉬고 다시
-        time.sleep(6)  # 무료 사용량 제한을 넘지 않게 천천히
-    LOG.append(f"번역: {done}개 새로 번역")
+        arr = gemini(prompt)
+        if isinstance(arr, list) and len(arr) == len(chunk):
+            for d, t in zip(chunk, arr):
+                if isinstance(t, dict):
+                    if t.get("ko"):
+                        d["title_ko"] = str(t["ko"])[:160]
+                    if t.get("cat") in CATS:
+                        d["cat"] = t["cat"]
+            done += len(chunk)
+        time.sleep(5)  # 무료 사용량 제한을 넘지 않게 천천히
+    LOG.append(f"번역/분류: {done}개")
 
 
 def main():
@@ -411,22 +461,31 @@ def main():
             d["price"] = d["original"] = None
     deals.sort(key=lambda d: d["posted"], reverse=True)
     deals = deals[:MAX_DEALS]
-    # 사진이 없는 딜은 아마존 상품 페이지에서 사진을 가져온다 (한 번 가져오면 저장해 둠)
-    budget = 120
+    # 아마존 상품 페이지에서 별점, 리뷰 수, 사진을 가져온다 (상품마다 한 번만, 저장해 둠)
+    budget, got = 180, 0
     for d in deals:
-        if d.get("image"):
+        o = old.get(d["asin"], {})
+        for k in ("rating", "reviews", "checked", "cat", "title_ko"):
+            if o.get(k) is not None and d.get(k) is None and (k != "title_ko" or o.get("title") == d["title"]):
+                d[k] = o[k]
+        if not d.get("image") and o.get("image"):
+            d["image"] = o["image"]
+        if d.get("checked") or budget <= 0:
             continue
-        if old.get(d["asin"], {}).get("image"):
-            d["image"] = old[d["asin"]]["image"]
-            continue
-        if budget <= 0:
-            break
         budget -= 1
-        img = amazon_page(d["asin"]).get("image")
-        LOG.append(f"사진 {d['asin']}: {'성공' if img else '실패'}")
-        if img:
-            d["image"] = img
-        time.sleep(0.5)
+        info = amazon_page(d["asin"])
+        if info.get("blocked"):
+            continue
+        d["checked"] = 1
+        d["rating"], d["reviews"] = info.get("rating"), info.get("reviews")
+        if not d.get("image") and info.get("image"):
+            d["image"] = info["image"]
+        got += 1
+        time.sleep(0.4)
+    LOG.append(f"별점 새로 확인: {got}개")
+
+    # 별점이 확인됐는데 4.0 미만이거나 리뷰가 너무 적으면 뺀다 (들어왔을 때 살 만한 것 위주)
+    deals = [d for d in deals if not d.get("rating") or (d["rating"] >= 4.0 and (d.get("reviews") or 0) >= 20)]
 
     picks = my_deals(old)
     pick_asins = {p["asin"] for p in picks}
