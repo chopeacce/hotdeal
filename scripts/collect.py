@@ -363,23 +363,43 @@ def amazon_page(asin):
     return info
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
 def resolve(url):
-    """amzn.to 같은 짧은 링크를 실제 주소로 펼친다."""
+    """amzn.to, a.co, link.amazon 같은 짧은 링크를 따라가서 실제 주소를 찾는다 (이동 주소만 읽고 아마존 페이지는 안 엶)."""
     if "amzn.to" not in url and "a.co/" not in url and "link.amazon" not in url:
         return url
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA}, method="HEAD")
-        with urllib.request.urlopen(req, timeout=20) as r:
-            return r.geturl()
-    except urllib.error.HTTPError as e:
-        return e.geturl() or url
-    except Exception:
+    seen = [url]
+    opener = urllib.request.build_opener(_NoRedirect)
+    cur = url
+    for _ in range(6):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": BROWSER_UA}), timeout=20) as r:
-                return r.geturl() + " " + r.read(300000).decode("utf-8", "ignore")
-        except Exception:
-            return url
-
+            r = opener.open(urllib.request.Request(cur, headers={"User-Agent": BROWSER_UA}), timeout=20)
+            body = r.read(200000).decode("utf-8", "ignore")
+            m = re.search(r'(?:url=|href=|location\.(?:href|replace)\(?\s*=?\s*)["\']?(https?://[^"\'<> ]+)', body, re.I)
+            if m and m.group(1) not in seen:
+                cur = html.unescape(m.group(1))
+                seen.append(cur)
+                continue
+            seen.append(body[:5000])
+            break
+        except urllib.error.HTTPError as e:
+            loc = e.headers.get("Location")
+            if loc and 300 <= e.code < 400:
+                cur = urllib.parse.urljoin(cur, loc)
+                seen.append(cur)
+                if find_asin(cur):
+                    break
+                continue
+            break
+        except Exception as e:
+            seen.append(f"error {e}")
+            break
+    LOG.append(f"짧은 링크 {url} → {seen[-1][:120]}")
+    return " ".join(seen)
 
 def my_deals(old):
     """data/my-deals.txt 에 적은 내 추천 딜(미쿡집 PICK)을 읽는다."""
@@ -393,7 +413,7 @@ def my_deals(old):
         parts = [p.strip() for p in line.split("|")]
         asin = find_asin(resolve(parts[0]))
         if not asin:
-            print(f"[PICK] 아마존 상품 링크를 못 찾음: {parts[0]}", file=sys.stderr)
+            LOG.append(f"[PICK] 아마존 상품 링크를 못 찾음: {parts[0]}")
             continue
         info = amazon_page(asin)
         prev = old.get(asin, {})
@@ -417,7 +437,7 @@ def my_deals(old):
             "url": f"https://www.amazon.com/dp/{asin}?tag={TAG}",
             "image": info.get("image") or prev.get("image"),
         })
-    print(f"[PICK] 내 추천 딜 {len(out)}개")
+    LOG.append(f"[PICK] 내 추천 딜 {len(out)}개")
     return out
 
 
