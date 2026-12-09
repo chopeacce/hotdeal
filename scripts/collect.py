@@ -51,6 +51,7 @@ CODE_DAYS = 7               # 할인코드 딜은 7일까지 보여준다 (가�
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "deals.json")
+BLOCK_FILE = os.path.join(os.path.dirname(__file__), "..", "data", "blocklist.txt")
 MY_DEALS = os.path.join(os.path.dirname(__file__), "..", "data", "my-deals.txt")
 BROWSER_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 UA = "Mozilla/5.0 (compatible; MikookzipHotdeal/1.0)"
@@ -77,7 +78,8 @@ def fetch(url):
 
 LOG = []
 MISSED = []
-RESOLVE_BUDGET = [250]   # 한 번 실행에 이동 링크를 따라가는 최대 횟수
+RESOLVE_BUDGET = [250]
+RUN_START = time.time()   # 한 번 실행에 이동 링크를 따라가는 최대 횟수
 RESOLVE_CACHE = {}
 
 
@@ -95,7 +97,7 @@ def follow(url):
         return f"amazon.com/dp/{LINK_ASIN[key]}" if LINK_ASIN[key] else ""
     if url in RESOLVE_CACHE:
         return RESOLVE_CACHE[url]
-    if RESOLVE_BUDGET[0] <= 0:
+    if RESOLVE_BUDGET[0] <= 0 or time.time() - RUN_START > 4 * 60:  # 링크 추적은 최대 4분
         return ""
     RESOLVE_BUDGET[0] -= 1
     final = ""
@@ -245,10 +247,11 @@ def amazon_page(asin):
     try:
         req = urllib.request.Request(f"https://www.amazon.com/dp/{asin}",
                                      headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9"})
-        with urllib.request.urlopen(req, timeout=25) as r:
+        with urllib.request.urlopen(req, timeout=20) as r:
             page = r.read().decode("utf-8", "ignore")
     except Exception as e:
-        print(f"[PICK] {asin} 페이지 읽기 실패: {e}", file=sys.stderr)
+        print(f"{asin} 페이지 읽기 실패: {e}", file=sys.stderr)
+        info["blocked"] = True
         return info
     m = re.search(r'id="productTitle"[^>]*>\s*([^<]+)', page)
     if m:
@@ -257,9 +260,23 @@ def amazon_page(asin):
         or re.search(r'<meta property="og:image" content="(https://[^"]+)"', page)
     if m:
         info["image"] = m.group(1)
-    m = re.search(r'class="a-offscreen">\$([\d,]+\.\d{2})<', page)
-    if m:
-        info["price"] = money(m.group(1))
+    def after(anchor, span=900):
+        i = page.find(anchor)
+        if i < 0:
+            return None
+        m = re.search(r'class="a-offscreen">\$([\d,]+\.\d{2})<', page[i:i + span])
+        return money(m.group(1)) if m else None
+    info["price"] = after("priceToPay") or after('id="corePrice_feature_div"', 3000) or after('id="corePriceDisplay_desktop_feature_div"', 3000)
+    if not info["price"]:
+        m = re.search(r'"priceAmount":([\d.]+)', page)
+        info["price"] = float(m.group(1)) if m else None
+    i = page.find("basisPrice")
+    if i >= 0:
+        info["list_price"] = after("basisPrice", 900)
+        ctx = page[max(0, i - 1500):i + 400]
+        info["list_kind"] = "typical" if "Typical price" in ctx or "Typical:" in ctx else "list"
+    if "Currently unavailable" in page and not info["price"]:
+        info["unavailable"] = True
     m = re.search(r'([0-5]\.\d) out of 5 stars', page)
     if m:
         info["rating"] = float(m.group(1))
@@ -315,6 +332,9 @@ def my_deals(old):
             "clip": False,
             "source": "미쿡집 PICK",
             "pick": True,
+            "ok": True,
+            "amz_price": info.get("price"),
+            "price_at": int(time.time()),
             "order": n,
             "posted": int(time.time()),
             "url": f"https://www.amazon.com/dp/{asin}?tag={TAG}",
@@ -324,7 +344,7 @@ def my_deals(old):
     return out
 
 
-GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-flash-latest"]
+GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 
 
 CATS = ["kbeauty", "food", "fashion", "living", "etc"]
@@ -352,7 +372,7 @@ def gemini(prompt):
         try:
             req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
                                                                    "x-goog-api-key": GEMINI_KEY})
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=45) as r:
                 out = json.loads(r.read())
             return json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
         except Exception as e:
@@ -361,7 +381,7 @@ def gemini(prompt):
     return None
 
 
-GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-flash-latest"]
+GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 
 
 def translate_titles(deals):
@@ -370,17 +390,21 @@ def translate_titles(deals):
         if not d.get("cat"):
             d["cat_guess"] = guess_cat(d["title"])
     todo = [d for d in deals if not d.get("title_ko") or not d.get("cat")]
+    todo.sort(key=lambda d: not d.get("ok"))  # 사이트에 보일 딜부터 번역
+    t0 = time.time()
     if not GEMINI_KEY:
         LOG.append("번역: GEMINI_API_KEY 없음")
         return
     done = 0
     for i in range(0, min(len(todo), 450), 30):
+        if time.time() - t0 > 3 * 60:  # 번역은 한 번에 최대 3분
+            break
         chunk = todo[i:i + 30]
         prompt = ("아마존 상품 딜 제목 목록이야. 각각에 대해 {\"ko\": 한국어 상품명, \"cat\": 카테고리} 객체를 만들어서 "
                   "입력과 같은 순서, 같은 개수의 JSON 배열로만 답해.\n"
                   "ko 규칙: 한국 쇼핑몰 상품명처럼 자연스럽고 짧게, 브랜드명은 영어 그대로, 수량과 용량은 숫자로 남겨.\n"
                   "cat은 다음 중 하나: kbeauty(스킨케어, 메이크업, 헤어, 바디, 향수 등 뷰티 전부), food(식품, 음료, 영양제), "
-                  "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식), etc(전자기기, 공구, 장난감, 책, 그 외).\n"
+                  "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
                   + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
         arr = gemini(prompt)
         if isinstance(arr, list) and len(arr) == len(chunk):
@@ -449,48 +473,109 @@ def main():
     # 이전 딜 중 아직 24시간 안 된 것은 유지 (PICK은 파일에서 매번 새로 읽음)
     def alive(d):
         age = now - d.get("posted", 0)
-        return age < MAX_AGE_HOURS * 3600 or (d.get("code") and age < CODE_DAYS * 86400)
+        return age < 2 * 86400 or (d.get("code") and age < CODE_DAYS * 86400)
 
     for asin, d in old.items():
         if asin not in found and not d.get("pick") and alive(d):
             found[asin] = d
 
     deals = [d for d in found.values() if alive(d)]
-    for d in deals:  # 24시간 지난 가격은 아마존 규정상 숨긴다
-        if now - d["posted"] >= MAX_AGE_HOURS * 3600:
-            d["price"] = d["original"] = None
     deals.sort(key=lambda d: d["posted"], reverse=True)
     deals = deals[:MAX_DEALS]
-    # 아마존 상품 페이지에서 별점, 리뷰 수, 사진을 가져온다 (상품마다 한 번만, 저장해 둠)
-    budget, got = 180, 0
+    # 빼기로 한 상품 (data/blocklist.txt)
+    try:
+        block = {find_asin("amazon.com/dp/" + l.strip()) or find_asin(l) for l in open(BLOCK_FILE, encoding="utf-8")
+                 if l.strip() and not l.startswith("#")}
+    except Exception:
+        block = set()
+    deals = [d for d in deals if d["asin"] not in block]
+
+    # 이전에 확인해 둔 정보 이어받기
     for d in deals:
         o = old.get(d["asin"], {})
-        for k in ("rating", "reviews", "checked", "cat", "title_ko"):
+        for k in ("rating", "reviews", "checked_at", "amz_price", "list_price", "list_kind", "amz_image", "cat",
+                  "title_ko", "feed_price", "feed_pct"):
             if o.get(k) is not None and d.get(k) is None and (k != "title_ko" or o.get("title") == d["title"]):
                 d[k] = o[k]
-        if not d.get("image") and o.get("image"):
-            d["image"] = o["image"]
-        if d.get("checked") or budget <= 0:
-            continue
-        budget -= 1
+        d.setdefault("feed_price", d.get("price"))
+        d.setdefault("feed_pct", d.get("discount"))
+
+    # 아마존 상품 페이지에서 지금 가격, 정가, 별점, 리뷰 수, 큰 사진을 확인한다 (하루에 한 번씩 다시 확인)
+    t0, got = time.time(), 0
+    todo = sorted([d for d in deals if now - (d.get("checked_at") or 0) > 20 * 3600],
+                  key=lambda d: (d.get("checked_at") or 0, -(d["posted"])))
+    for d in todo:
+        if time.time() - t0 > 6 * 60 or got >= 220:  # 한 번 실행에 최대 6분
+            break
         info = amazon_page(d["asin"])
         if info.get("blocked"):
             continue
-        d["checked"] = 1
-        d["rating"], d["reviews"] = info.get("rating"), info.get("reviews")
-        if not d.get("image") and info.get("image"):
-            d["image"] = info["image"]
         got += 1
-        time.sleep(0.4)
-    LOG.append(f"별점 새로 확인: {got}개")
+        d["checked_at"] = int(now)
+        d["rating"], d["reviews"] = info.get("rating"), info.get("reviews")
+        d["amz_price"], d["list_price"], d["list_kind"] = info.get("price"), info.get("list_price"), info.get("list_kind")
+        if info.get("image"):
+            d["amz_image"] = info["image"]
+        time.sleep(0.3)
+    LOG.append(f"아마존 확인: {got}개 ({int(time.time() - t0)}초), 남은 것 {max(0, len(todo) - got)}개")
 
-    # 별점이 확인됐는데 4.0 미만이거나 리뷰가 너무 적으면 뺀다 (들어왔을 때 살 만한 것 위주)
-    deals = [d for d in deals if not d.get("rating") or (d["rating"] >= 4.0 and (d.get("reviews") or 0) >= 20)]
+    # 가격 정하기: 정가(할인 전)와 할인 적용가를 둘 다 정확히 보여준다
+    for d in deals:
+        d["ok"], d["why"] = False, ""
+        if d.get("amz_image"):
+            d["image"] = d["amz_image"]
+        amz = d.get("amz_price")
+        if not d.get("checked_at"):
+            d["why"] = "아직 확인 전"
+            continue
+        if not amz:
+            d["why"] = "아마존 가격 없음"
+            continue
+        if d.get("code"):
+            orig = amz  # 코드는 지금 아마존 가격에 적용되니까 지금 가격이 할인 전 가격
+            fp, fpct = d.get("feed_price"), d.get("feed_pct")
+            if fp and fp < amz:
+                final = fp
+            elif fpct and 0 < fpct < 100:
+                final = round(amz * (1 - fpct / 100), 2)
+            else:
+                d["why"] = "코드 할인 금액 모름"
+                continue
+            d["kind"] = "code"
+        else:
+            orig = d.get("list_price")
+            final = amz
+            d["kind"] = d.get("list_kind") or "list"
+        if not orig or not final or final >= orig:
+            d["why"] = "할인 없음"
+            continue
+        pct = round((1 - final / orig) * 100)
+        d["price"], d["original"], d["discount"] = final, orig, pct
+        if pct < 10:
+            d["why"] = "할인 작음"
+            continue
+        if pct > 70:
+            d["why"] = "할인율 과장 의심 (70% 초과)"
+            continue
+        if not d.get("code") and d["kind"] == "list" and pct > 50 and (d.get("reviews") or 0) < 300:
+            d["why"] = "정가 부풀리기 의심"
+            continue
+        if not d.get("rating") or d["rating"] < 4.0 or (d.get("reviews") or 0) < 50:
+            d["why"] = "별점 4.0 미만 또는 리뷰 50개 미만"
+            continue
+        d["ok"] = True
+        d["price_at"] = d["checked_at"]
 
     picks = my_deals(old)
     pick_asins = {p["asin"] for p in picks}
     deals = picks + [d for d in deals if d["asin"] not in pick_asins]
     translate_titles(deals)
+    for d in deals:  # 공구, 책, 자동차 부품 같은 건 사이트에서 뺀다
+        if not d.get("pick") and (d.get("cat") or d.get("cat_guess")) not in ("kbeauty", "food", "fashion", "living"):
+            if d.get("ok"):
+                d["ok"], d["why"] = False, "카테고리 제외"
+    LOG.append("사이트에 보이는 딜: " + str(sum(1 for d in deals if d.get("ok"))))
+    LOG.append("빠진 이유: " + json.dumps(collections.Counter(d.get("why") for d in deals if not d.get("ok")), ensure_ascii=False))
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({"updated": int(now), "tag": TAG, "deals": deals}, open(OUT, "w", encoding="utf-8"),
