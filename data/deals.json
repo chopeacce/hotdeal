@@ -4,8 +4,8 @@
  "deals": [
   {
    "asin": "B09SZ5JX2Y",
-   "title": "Amazon B09SZ5JX2Y",
-   "title_ko": "아마존 상품 B09SZ5JX2Y",
+   "title": "달바 멀티밤",
+   "title_ko": "달바 멀티밤",
    "note": "",
    "price": null,
    "original": null,
@@ -22,13 +22,13 @@
    "url": "https://www.amazon.com/dp/B09SZ5JX2Y?tag=mikookzip-20",
    "image": null,
    "cat_guess": "etc",
-   "cat": "etc",
-   "good": false
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B00ICT8JRC",
-   "title": "Amazon B00ICT8JRC",
-   "title_ko": "아마존 상품 B00ICT8JRC",
+   "title": "NYX 버터 글로스",
+   "title_ko": "NYX 버터 글로스",
    "note": "",
    "price": null,
    "original": null,
@@ -45,8 +45,8 @@
    "url": "https://www.amazon.com/dp/B00ICT8JRC?tag=mikookzip-20",
    "image": null,
    "cat_guess": "etc",
-   "cat": "etc",
-   "good": false
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B0F1DRXXKR",

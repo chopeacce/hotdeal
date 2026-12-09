@@ -440,6 +440,7 @@ def my_deals(old):
         out.append({
             "asin": asin,
             "title": info.get("title") or (prev.get("title") if not (prev.get("title") or "").startswith("Amazon ") else None) or (parts[2] if len(parts) > 2 and parts[2] else f"Amazon {asin}"),
+            "cat": prev.get("cat") or ("beauty" if len(parts) > 2 and re.search(r"글로스|밤|립|크림|세럼|토너|선크림|파운데이션|프라이머", parts[2]) else None),
             "title_ko": (prev.get("title_ko") if prev.get("title") == info.get("title") else None) or (parts[2] if len(parts) > 2 and parts[2] else None),
             "note": parts[2] if len(parts) > 2 else "",
             "price": info.get("price"),
@@ -449,6 +450,7 @@ def my_deals(old):
             "clip": False,
             "source": "미쿡집 PICK",
             "pick": True,
+            "good": True,
             # 아마존에서 상품 정보를 아직 못 읽었고 이름도 안 적었으면 깨진 카드가 보이지 않게 숨긴다
             "ok": bool(info.get("title") or prev.get("title", "").strip() and not prev.get("title", "").startswith("Amazon ")
                        or (len(parts) > 2 and parts[2])),
@@ -607,7 +609,7 @@ def translate_titles(deals):
         if isinstance(arr, list) and len(arr) == len(chunk):
             for d, t in zip(chunk, arr):
                 if isinstance(t, dict):
-                    if t.get("ko"):
+                    if t.get("ko") and not d.get("pick"):
                         d["title_ko"] = str(t["ko"])[:160]
                     if t.get("cat") in CATS and (not d.get("cat") or d.get("cat") == "beauty_any"):
                         d["cat"] = t["cat"]
