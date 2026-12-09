@@ -485,7 +485,10 @@ def translate_titles(deals):
         if not d.get("cat"):
             d["cat_guess"] = guess_cat(d["title"])
     todo = [d for d in deals if not d.get("title_ko") or not d.get("cat") or "good" not in d or d.get("rejudge")]
-    todo.sort(key=lambda d: not d.get("ok"))  # 사이트에 보일 딜부터 번역
+    def _cand(d):  # 가격 정보가 있어서 실제로 사이트에 올라갈 수 있는 상품부터
+        has_price = bool(d.get("price")) or bool(d.get("feed_price") and (d.get("feed_orig") or d.get("feed_pct")))
+        return (not d.get("ok"), not has_price, d.get("cat_guess") == "etc")
+    todo.sort(key=_cand)
     t0 = time.time()
     if not GEMINI_KEY:
         LOG.append("번역: GEMINI_API_KEY 없음")
