@@ -150,6 +150,25 @@
   .gate b{display:block;font-size:17px;margin-bottom:6px}
   .gate p{margin:0 0 14px;color:var(--sub);font-size:14px;line-height:1.6}
   .gate button{border:0;background:#e0245e;color:#fff;font:inherit;font-weight:800;font-size:15px;height:46px;padding:0 26px;border-radius:12px}
+  .mcodes{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 16px}
+  @media(min-width:640px){.mcodes{grid-template-columns:1fr 1fr}}
+  .mcode{background:#fff;border:1px solid #ffd0dc;border-radius:14px;padding:14px;position:relative}
+  .mcode.old{opacity:.5}
+  .mcode .st{font-size:12px;font-weight:800;color:#e0245e;letter-spacing:.2px}
+  .mcode .ds{font-size:15px;font-weight:800;margin:3px 0 10px;line-height:1.4}
+  .mcode .row{display:flex;gap:8px}
+  .mcode .cp{flex:1;display:flex;align-items:center;justify-content:space-between;border:1.5px dashed #e0245e;background:#fff5f8;border-radius:10px;height:42px;padding:0 12px;font:inherit;font-weight:800;font-size:15px;color:#e0245e}
+  .mcode .cp small{font-size:11px;background:#e0245e;color:#fff;border-radius:6px;padding:3px 8px}
+  .mcode .go{flex:none;display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:13px;font-weight:700;color:var(--sub);text-decoration:none}
+  .mcode .ex{font-size:11.5px;color:var(--mute);margin-top:8px}
+  .mcode .adm{position:absolute;top:10px;right:10px;display:flex;gap:6px}
+  .mcode .adm button{border:0;background:var(--bg);border-radius:7px;font:inherit;font-size:11.5px;font-weight:700;color:var(--sub);padding:4px 8px}
+  .mhead{display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}
+  .mhead b{font-size:15px}
+  .mhead button{border:0;background:#e0245e;color:#fff;font:inherit;font-weight:800;font-size:13px;border-radius:9px;padding:7px 12px}
+  .fm label{display:block;font-size:12.5px;font-weight:700;color:var(--sub);margin:10px 0 4px}
+  .fm input{width:100%;box-sizing:border-box;height:42px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:16px}
+  .fm .gbtn{margin-top:16px;background:#e0245e;color:#fff;border:0}
   .grid.locked{filter:blur(7px);pointer-events:none;user-select:none;max-height:520px;overflow:hidden;opacity:.85}
   .bar .sp{flex:1}
   .bar select{border:0;background:none;font-family:inherit;font-size:16px;font-weight:700;color:var(--sub);padding:6px 2px;transform:scale(.85);transform-origin:right center}
@@ -261,7 +280,8 @@ const T = {
       empty:'조건에 맞는 딜이 아직 없어요. 15분마다 새로 채워져요.',
       foot1:'공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 표시된 시각 기준이며 언제든 바뀔 수 있어요.',
       foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.',
-      privacy:'개인정보 처리방침',gateT:n=>`미쿡집이 직접 고른 제품 ${n}개`,gateP:'인스타에 소개한 제품과 미쿡집 PICK을 회원만 한곳에서 모아 볼 수 있어요. 구글 계정으로 3초면 가입돼요.',gateB:'로그인하고 보기',mineHi:n=>`${n}님을 위한 미쿡집 PICK이에요. 지금 할인 중인 제품만 모았어요.`,noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
+      privacy:'개인정보 처리방침',mcT:'회원 전용 할인코드',mcAdd:'+ 코드 추가',mcGo:'사이트 가기',mcUntil:d=>`${d}까지`,mcCopied:'코드 복사 완료! 결제할 때 붙여넣으세요',mcNone:'아직 등록된 회원 전용 코드가 없어요. 곧 채워질 거예요!',
+      mcF:{store:'쇼핑몰 이름 (예: 울타리몰)',code:'할인코드',desc:'혜택 (예: 첫 주문 $10 할인)',url:'쇼핑몰 링크 (https://...)',until:'마감일 (없으면 비워두기)',save:'저장',edit:'수정',del:'삭제',delQ:'이 코드를 지울까요?',need:'쇼핑몰 이름과 코드는 꼭 넣어 주세요',saved:'저장했어요'},gateT:n=>`회원 전용 할인코드 + 미쿡집 PICK ${n}개`,gateP:'울타리몰·한품 같은 다른 쇼핑몰 회원 전용 할인코드와 인스타 소개템, 미쿡집 PICK을 회원만 볼 수 있어요. 구글 계정으로 3초면 가입돼요.',gateB:'로그인하고 보기',mineHi:n=>`${n}님을 위한 미쿡집 PICK이에요. 지금 할인 중인 제품만 모았어요.`,noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
       savedOn:n=>`찜한 상품 ${n}개가 지금 할인 중이에요!`,savedNew:n=>`찜한 상품 ${n}개가 새로 할인 중이에요! 눌러서 보기`,
       savedHint:'로그인하면 폰·컴퓨터 어디서든 찜 목록이 똑같이 보여요.',login:'로그인',
       lgT:'로그인하고 찜 목록 저장하기',lgP:'구글 계정으로 로그인하면 찜한 상품이 폰과 컴퓨터 어디서든 똑같이 보여요. 찜한 상품이 할인하면 사이트에 들어왔을 때 바로 알려드려요.',
@@ -280,7 +300,8 @@ const T = {
       empty:'No matching deals yet. New ones arrive every 15 minutes.',
       foot1:'We gather publicly posted deals. Prices and codes are as of the time shown and may change at any time.',
       foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.',
-      privacy:'Privacy policy',gateT:n=>`${n} products hand-picked by Mikookzip`,gateP:'Members can see every product featured on our Instagram and every Mikookzip PICK in one place. Sign up with Google in seconds.',gateB:'Sign in to see',mineHi:n=>`Your Mikookzip PICK${n?', '+n:''}. Only items on sale right now.`,noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
+      privacy:'Privacy policy',mcT:'Members-only promo codes',mcAdd:'+ Add code',mcGo:'Visit store',mcUntil:d=>`Until ${d}`,mcCopied:'Code copied! Paste it at checkout',mcNone:'No members-only codes yet. Coming soon!',
+      mcF:{store:'Store name',code:'Promo code',desc:'Benefit (e.g. $10 off first order)',url:'Store link (https://...)',until:'Expires (leave blank if none)',save:'Save',edit:'Edit',del:'Delete',delQ:'Delete this code?',need:'Store name and code are required',saved:'Saved'},gateT:n=>`Members-only codes + ${n} Mikookzip PICKs`,gateP:'Members get exclusive promo codes for other stores, plus every product featured on our Instagram and every Mikookzip PICK. Sign up with Google in seconds.',gateB:'Sign in to see',mineHi:n=>`Your Mikookzip PICK${n?', '+n:''}. Only items on sale right now.`,noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
       savedOn:n=>`${n} saved item${n>1?'s are':' is'} on sale now!`,savedNew:n=>`${n} saved item${n>1?'s are':' is'} newly on sale! Tap to see`,
       savedHint:'Sign in to see the same saved list on your phone and computer.',login:'Sign in',
       lgT:'Sign in to keep your saved items',lgP:'Sign in with Google to see your saved items on any device. When a saved item goes on sale, we show it as soon as you visit.',
@@ -513,6 +534,30 @@ function matchScore(d,Q){const h=hay(d);let worst=3;
     if(!s)return 0;worst=Math.min(worst,s);}
   return worst;}
 
+// ===== 회원 전용 할인코드 (Firestore memberCodes, 로그인한 사람만 읽기 가능) =====
+let MCODES=[];
+const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;};
+const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'';
+function codesHtml(t){const adm=window.MZ.isAdmin,td=today();
+  const list=MCODES.filter(c=>adm||!c.until||c.until>=td);
+  const cards=list.map(c=>{const u=safeUrl(c.url),old=c.until&&c.until<td;
+    return `<div class="mcode${old?' old':''}">${adm?`<div class="adm"><button data-mc-edit="${esc(c.id)}">${t.mcF.edit}</button><button data-mc-del="${esc(c.id)}">${t.mcF.del}</button></div>`:''}
+      <div class="st">${esc(c.store)}</div><div class="ds">${esc(c.desc||'')}</div>
+      <div class="row"><button class="cp" data-mcopy="${esc(c.code)}">${esc(c.code)}<small>${t.copy}</small></button>${u?`<a class="go" href="${esc(u)}" target="_blank" rel="noopener sponsored">${t.mcGo}</a>`:''}</div>
+      ${c.until?`<div class="ex">${t.mcUntil(esc(c.until))}</div>`:''}</div>`;}).join('');
+  return `<div class="mhead"><b>${t.mcT}</b>${adm?`<button data-mc-add>${t.mcAdd}</button>`:''}</div>`+(cards?`<div class="mcodes">${cards}</div>`:`<div class="savedbar">${t.mcNone}</div>`);}
+function codeForm(c){const t=T[lang],f=t.mcF;c=c||{};
+  openSheet(`<h3>${c.id?f.edit:t.mcAdd}</h3><div class="fm">
+    <label>${f.store}</label><input id="mcStore" value="${esc(c.store||'')}" maxlength="40">
+    <label>${f.code}</label><input id="mcCode" value="${esc(c.code||'')}" maxlength="40" autocapitalize="characters">
+    <label>${f.desc}</label><input id="mcDesc" value="${esc(c.desc||'')}" maxlength="80">
+    <label>${f.url}</label><input id="mcUrl" value="${esc(c.url||'')}" maxlength="300" inputmode="url">
+    <label>${f.until}</label><input id="mcUntil" type="date" value="${esc(c.until||'')}">
+    <button class="gbtn" id="mcSave">${f.save}</button></div>`);
+  $('#mcSave').onclick=async()=>{const v={store:$('#mcStore').value.trim(),code:$('#mcCode').value.trim(),desc:$('#mcDesc').value.trim(),url:$('#mcUrl').value.trim(),until:$('#mcUntil').value||''};
+    if(!v.store||!v.code){toast(f.need);return;}if(v.url&&!safeUrl(v.url))v.url='https://'+v.url.replace(/^\w+:\/\//,'');
+    $('#mcSave').disabled=true;try{await window.MZ.saveCode(c.id,v);closeSheet();toast(f.saved);}catch(e){toast(t.loginFail+' ('+(e.code||e.message)+')');$('#mcSave').disabled=false;}};}
+window.MZ.setCodes=list=>{MCODES=(list||[]).slice().sort((a,b)=>(a.order??0)-(b.order??0)||String(b.created||'').localeCompare(String(a.created||'')));render();};
 // 회원 전용: 로그인 기능이 켜져 있는데 로그인하지 않았으면 잠금
 function isLocked(){return !!(window.FIREBASE_CONFIG&&window.FIREBASE_CONFIG.apiKey)&&!window.MZ.user&&!window.MZ.authError;}
 function render(){
@@ -536,7 +581,7 @@ function render(){
     bar=(onSale?`<div class="savedbar">${t.savedOn(onSale)}</div>`:'')+(!window.MZ.user&&window.MZ.authReady?`<div class="savedbar">${t.savedHint} <button data-login>${t.login}</button></div>`:'');}
   const locked=tab==='mine'&&!savedOnly&&isLocked();
   if(tab==='mine'&&!savedOnly)bar=locked?`<div class="gate"><b>${t.gateT(list.length)}</b><p>${t.gateP}</p><button data-login>${t.gateB}</button></div>`
-    :(window.MZ.user?`<div class="savedbar">${t.mineHi((window.MZ.user.name||'').split(' ')[0])}</div>`:'');
+    :(window.MZ.user?codesHtml(t)+`<div class="savedbar">${t.mineHi((window.MZ.user.name||'').split(' ')[0])}</div>`:'');
   $('#grid').innerHTML=(locked?list.slice(0,4):list.slice(0,shown)).map(d=>card(d,t)).join('');
   $('#grid').classList.toggle('locked',locked);
   $('#mineLock').hidden=!isLocked();
@@ -605,6 +650,10 @@ document.addEventListener('click',e=>{
     else{if(saved.size>=MAX_SAVED){toast(`찜은 ${MAX_SAVED}개까지 할 수 있어요`);return;}const d=DATA.deals.find(x=>x.asin===a);saved.add(a);if(d)savedInfo[a]=snap(d);}
     persistSaved();render();return;}
   if(e.target.closest('[data-login]')){openLogin();return;}
+  const mc=e.target.closest('[data-mcopy]');if(mc){copy(mc.dataset.mcopy);return;}
+  if(e.target.closest('[data-mc-add]')){codeForm();return;}
+  const me=e.target.closest('[data-mc-edit]');if(me){codeForm(MCODES.find(c=>c.id===me.dataset.mcEdit));return;}
+  const md=e.target.closest('[data-mc-del]');if(md){if(confirm(T[lang].mcF.delQ))window.MZ.deleteCode(md.dataset.mcDel).catch(e=>toast(e.code||e.message));return;}
   if(e.target.closest('[data-close]')){closeSheet();return;}
   const cb=e.target.closest('[data-cat]');if(cb){savedOnly=false;setCat(cb.dataset.cat);return;}
   const tb=e.target.closest('[data-tab]');if(tb){setTab(tb.dataset.tab);return;}
@@ -638,6 +687,9 @@ window.FIREBASE_CONFIG = {
   messagingSenderId: "858486436681",
   appId: "1:858486436681:web:44520447c97e2bc49d2098"
 };
+// 회원 전용 할인코드를 관리할 수 있는 계정 (구글 로그인 이메일)
+window.MZ_ADMINS = [];
+
 </script>
 <script type="module">
 // ===== 구글 로그인 + 찜 목록 동기화 (Firebase) =====
@@ -648,7 +700,11 @@ if(cfg&&cfg.apiKey&&MZ){try{
   const [A,AU,FS]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-auth.js'),import(B+'firebase-firestore.js')]);
   const app=A.initializeApp(cfg),auth=AU.getAuth(app),db=FS.getFirestore(app);
   const provider=new AU.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});
-  let unsub=null,ref=null,writing=null;
+  let unsub=null,ref=null,writing=null,codesUnsub=null;
+  // 회원 전용 코드를 추가·수정할 수 있는 관리자 이메일 (Firestore 규칙에도 같은 이메일이 있어야 저장돼요)
+  const ADMINS=(window.MZ_ADMINS||[]).map(x=>x.toLowerCase());
+  MZ.saveCode=(id,v)=>id?FS.updateDoc(FS.doc(db,'memberCodes',id),v):FS.addDoc(FS.collection(db,'memberCodes'),{...v,created:new Date().toISOString()});
+  MZ.deleteCode=id=>FS.deleteDoc(FS.doc(db,'memberCodes',id));
   const push=()=>{if(!ref)return;clearTimeout(writing);writing=setTimeout(()=>{const {ids,info}=MZ.getLocal();
     const keep={};ids.forEach(a=>{if(info[a])keep[a]=info[a];});
     FS.setDoc(ref,{ids,info:keep,updated:FS.serverTimestamp()}).catch(e=>console.warn('save failed',e));},400);};
@@ -659,7 +715,10 @@ if(cfg&&cfg.apiKey&&MZ){try{
     catch(e){if(e.code==='auth/requires-recent-login'){await AU.reauthenticateWithPopup(u,provider);await AU.deleteUser(u);}else throw e;}};
   AU.onAuthStateChanged(auth,async u=>{
     if(unsub){unsub();unsub=null;}ref=null;MZ.onLocalChange=null;
+    if(codesUnsub){codesUnsub();codesUnsub=null;}MZ.setCodes([]);MZ.isAdmin=false;
     if(!u){MZ.setUser(null);return;}
+    MZ.isAdmin=!!(u.email&&ADMINS.includes(u.email.toLowerCase()));
+    codesUnsub=FS.onSnapshot(FS.collection(db,'memberCodes'),qs=>MZ.setCodes(qs.docs.map(d=>({id:d.id,...d.data()}))),e=>console.warn('codes',e));
     ref=FS.doc(db,'users',u.uid);
     // 처음 로그인하면 이 기기의 찜과 계정의 찜을 합쳐요
     try{const snap=await FS.getDoc(ref);const r=snap.exists()?snap.data():{ids:[],info:{}};const l=MZ.getLocal();
