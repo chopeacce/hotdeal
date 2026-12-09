@@ -437,7 +437,7 @@ def translate_titles(deals):
     for d in deals:
         if not d.get("cat"):
             d["cat_guess"] = guess_cat(d["title"])
-    todo = [d for d in deals if not d.get("title_ko") or not d.get("cat") or "good" not in d]
+    todo = [d for d in deals if not d.get("title_ko") or not d.get("cat") or "good" not in d or d.get("rejudge")]
     todo.sort(key=lambda d: not d.get("ok"))  # 사이트에 보일 딜부터 번역
     t0 = time.time()
     if not GEMINI_KEY:
@@ -471,6 +471,7 @@ def translate_titles(deals):
                         d["cat"] = t["cat"]
                     if isinstance(t.get("good"), bool):
                         d["good"] = t["good"]
+                        d.pop("rejudge", None)
             done += len(chunk)
         time.sleep(5)  # 무료 사용량 제한을 넘지 않게 천천히
     LOG.append(f"번역/분류: {done}개")
