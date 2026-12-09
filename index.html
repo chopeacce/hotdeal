@@ -559,7 +559,7 @@ function closeSheet(){$('#sheet').hidden=true;}
 function openLogin(){const t=T[lang];
   if(window.MZ.user)return openMe();
   openSheet(`<h3>${t.lgT}</h3><p>${t.lgP}</p>`+(INAPP?`<p style="color:var(--ink,#111)">${t.inapp}</p><button class="gbtn" id="cpUrl">${t.copyUrl}</button>`:`<button class="gbtn" id="gLogin">${gIcon}${t.lgG}</button>`)+`<div class="small">${t.lgS} <a href="privacy.html">${t.privacy}</a></div>`);
-  const g=$('#gLogin');if(g)g.onclick=async()=>{g.disabled=true;try{const r=await window.MZ.login();closeSheet();toast(t.welcome((r&&r.user&&r.user.displayName)||''));}catch(e){if(!/popup-closed|cancelled-popup/.test(e&&e.code||''))toast(t.loginFail);}g.disabled=false;};
+  const g=$('#gLogin');if(g)g.onclick=async()=>{g.disabled=true;try{const r=await window.MZ.login();closeSheet();toast(t.welcome((r&&r.user&&r.user.displayName)||''));}catch(e){if(!/popup-closed|cancelled-popup/.test(e&&e.code||''))toast(t.loginFail+' ('+((e&&(e.code||e.message))||'error')+')');}g.disabled=false;};
   const c=$('#cpUrl');if(c)c.onclick=async()=>{const u=location.href;try{await navigator.clipboard.writeText(u)}catch{const a=document.createElement('textarea');a.value=u;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(t.urlCopied);};}
 function openMe(){const t=T[lang],u=window.MZ.user;
   openSheet(`<h3>${t.me}</h3><div class="who"><span class="av">${avatar(u)}</span><div><b>${esc(u.name||'')}</b><div style="color:var(--mute);font-size:13px">${esc(u.email||'')}</div></div></div><p>${t.synced}</p><button class="sbtn" id="outBtn">${t.logout}</button><button class="sbtn danger" id="delBtn">${t.del}</button><div class="small"><a href="privacy.html">${t.privacy}</a></div>`);
@@ -610,7 +610,16 @@ applyLang();
 fetch('data/deals.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();savedAlert();}).catch(()=>render());
 }
 </script>
-<script src="firebase-config.js"></script>
+<script>
+window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyApdMlKQL1UFscdVebx06qo6qyIQS0fuMw",
+  authDomain: "mikookzip-hotdeal.firebaseapp.com",
+  projectId: "mikookzip-hotdeal",
+  storageBucket: "mikookzip-hotdeal.firebasestorage.app",
+  messagingSenderId: "858486436681",
+  appId: "1:858486436681:web:44520447c97e2bc49d2098"
+};
+</script>
 <script type="module">
 // ===== 구글 로그인 + 찜 목록 동기화 (Firebase) =====
 // firebase-config.js에 설정이 들어 있을 때만 켜져요. 비어 있으면 로그인 버튼이 안 보이고 찜은 이 기기에만 저장돼요.
@@ -645,7 +654,7 @@ if(cfg&&cfg.apiKey&&MZ){try{
     unsub=FS.onSnapshot(ref,s=>{if(s.metadata.hasPendingWrites||!s.exists())return;const d=s.data();MZ.applyRemote(d.ids||[],d.info||{});});
   });
   MZ.authReady=true;MZ.setUser(null);
-}catch(e){console.warn('login unavailable',e);}}
+}catch(e){console.warn('login unavailable',e);window.MZ.authError=String(e&&e.message||e);}}
 </script>
 </body>
 </html>
