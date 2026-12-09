@@ -307,7 +307,7 @@ def my_deals(old):
     return out
 
 
-GEMINI_MODELS = ["gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"]
+GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-flash-latest"]
 
 
 def translate_titles(deals):
@@ -340,6 +340,7 @@ def translate_titles(deals):
                 break
             except Exception as e:
                 LOG.append(f"번역 실패 ({model}): {str(e)[:120]}")
+                time.sleep(10)  # 구글 서버가 바쁠 때(503) 잠깐 쉬고 다시
         time.sleep(6)  # 무료 사용량 제한을 넘지 않게 천천히
     LOG.append(f"번역: {done}개 새로 번역")
 
