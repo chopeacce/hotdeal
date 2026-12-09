@@ -5,6 +5,7 @@
 ASIN을 뽑고, 내 어소시에이트 태그를 붙여 data/deals.json에 저장한다.
 GitHub Actions가 매시간 실행한다. 표준 라이브러리만 쓴다.
 """
+import collections
 import html
 import json
 import os
@@ -78,7 +79,17 @@ def follow(url):
         with urllib.request.urlopen(req, timeout=15) as r:
             final = r.geturl()
             if not find_asin(final):  # 중간 페이지면 본문에서 아마존 링크를 찾는다
-                final += " " + r.read(400000).decode("utf-8", "ignore")
+                body = r.read(2000000).decode("utf-8", "ignore")
+                final += " " + body
+                # 딜 사이트 글 페이지 안에 숨어 있는 아마존 상품번호(ASIN)를 찾는다
+                m = re.search(r"asin[\"'=:\s]{1,6}(B0[A-Z0-9]{8})", urllib.parse.unquote(body), re.I)
+                if not m:
+                    c = collections.Counter(re.findall(r"\b(B0[A-Z0-9]{8})\b", body))
+                    m = c.most_common(1)[0][0] if c else None
+                    if m:
+                        final += f" amazon.com/dp/{m}"
+                else:
+                    final += f" amazon.com/dp/{m.group(1).upper()}"
     except urllib.error.HTTPError as e:
         final = e.geturl() or ""
         LOG.append(f"링크추적 {e.code}: {url[:70]}")
@@ -94,8 +105,8 @@ def follow(url):
 
 def resolve_asin(link, desc_html):
     hrefs = re.findall(r'href=["\']([^"\']+)', html.unescape(desc_html or ""))
-    cands = [link] + [h for h in hrefs if re.search(r"click|/lw/|go\.|redirect|out", h, re.I)]
-    for h in cands[:3]:
+    cands = [link] + [h for h in hrefs if re.search(r"/lw/|go\.|redirect", h, re.I)]
+    for h in cands[:2]:
         if h.startswith("http"):
             a = find_asin(follow(h))
             if a:
