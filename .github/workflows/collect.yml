@@ -1,8 +1,8 @@
-name: 딜 수집 (매시간)
+name: 딜 수집 (15분마다)
 
 on:
   schedule:
-    - cron: "7 * * * *"   # 매시간 7분
+    - cron: "2,17,32,47 * * * *"   # 15분마다
   workflow_dispatch:       # Actions 탭에서 수동 실행 버튼
   push:                    # 내 추천 딜이나 수집기를 고치면 바로 실행
     branches: [main]
@@ -10,6 +10,10 @@ on:
       - data/my-deals.txt
       - scripts/**
       - .github/workflows/collect.yml
+
+concurrency:              # 수집이 겹치지 않게 하나씩만 실행
+  group: collect
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -33,4 +37,5 @@ jobs:
           git config user.email "hotdeal-bot@users.noreply.github.com"
           git add data/deals.json data/last-run.txt data/link-cache.json
           git diff --staged --quiet || git commit -m "딜 업데이트 $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q || true
           git push
