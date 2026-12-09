@@ -307,27 +307,41 @@ def my_deals(old):
     return out
 
 
+GEMINI_MODELS = ["gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"]
+
+
 def translate_titles(deals):
     """GEMINI_API_KEY가 있으면 제목을 한국어로 번역한다. 실패해도 영어 제목은 남는다."""
     todo = [d for d in deals if not d.get("title_ko")]
-    if not GEMINI_KEY or not todo:
+    if not GEMINI_KEY:
+        LOG.append("번역: GEMINI_API_KEY 없음")
         return
-    for i in range(0, len(todo), 40):
-        chunk = todo[i:i + 40]
-        prompt = ("다음 아마존 상품 딜 제목들을 자연스러운 한국어로 짧게 번역해줘. 브랜드명은 영어 그대로 둬. "
-                  "JSON 문자열 배열로만 답해.\n" + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
+    done = 0
+    for i in range(0, min(len(todo), 400), 50):
+        chunk = todo[i:i + 50]
+        prompt = ("다음 아마존 상품 딜 제목들을 한국 쇼핑몰 상품명처럼 자연스럽고 짧은 한국어로 번역해줘. "
+                  "브랜드명은 영어 그대로 두고, 수량과 용량은 숫자로 남겨. 입력과 같은 순서, 같은 개수의 JSON 문자열 배열로만 답해.\n"
+                  + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
         body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                            "generationConfig": {"responseMimeType": "application/json"}}).encode()
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={GEMINI_KEY}"
-        try:
-            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                out = json.loads(r.read())
-            arr = json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
-            for d, t in zip(chunk, arr):
-                d["title_ko"] = str(t)[:160]
-        except Exception as e:
-            print("번역 실패:", e, file=sys.stderr)
+        for model in GEMINI_MODELS:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            try:
+                req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
+                                                                       "x-goog-api-key": GEMINI_KEY})
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    out = json.loads(r.read())
+                arr = json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
+                if len(arr) != len(chunk):
+                    raise ValueError(f"개수 불일치 {len(arr)}/{len(chunk)}")
+                for d, t in zip(chunk, arr):
+                    d["title_ko"] = str(t)[:160]
+                done += len(chunk)
+                break
+            except Exception as e:
+                LOG.append(f"번역 실패 ({model}): {str(e)[:120]}")
+        time.sleep(6)  # 무료 사용량 제한을 넘지 않게 천천히
+    LOG.append(f"번역: {done}개 새로 번역")
 
 
 def main():
