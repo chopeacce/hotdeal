@@ -1,7 +1,72 @@
 {
- "updated": 1796800228,
+ "updated": 1796800408,
  "tag": "mikookzip-20",
  "deals": [
+  {
+   "asin": "B00J6U7KV2",
+   "title": "My True Love Gave to Me: Twelve Holiday Stories",
+   "price": 1.99,
+   "original": 9.99,
+   "discount": 80,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796800301,
+   "url": "https://www.amazon.com/dp/B00J6U7KV2?tag=mikookzip-20",
+   "image": "https://m.media-amazon.com/images/I/81ZfUK186oL._SL1500_.jpg"
+  },
+  {
+   "asin": "B00880Y4XS",
+   "title": "Westbrass ASB-2RB3-26 Sink Top...Raised Button, Polished Chrome",
+   "price": 45.43,
+   "original": 65.12,
+   "discount": 30,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796800278,
+   "url": "https://www.amazon.com/dp/B00880Y4XS?tag=mikookzip-20",
+   "image": "https://m.media-amazon.com/images/I/91UmMwMn1NL._AC_SL1500_.jpg"
+  },
+  {
+   "asin": "0801476682",
+   "title": "China's Water Warriors: Citize...cy Change (Cornell Paperbacks)",
+   "price": 14.34,
+   "original": 25.95,
+   "discount": 45,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796800276,
+   "url": "https://www.amazon.com/dp/0801476682?tag=mikookzip-20",
+   "image": "https://m.media-amazon.com/images/I/71F9psmUfCL._SL1200_.jpg"
+  },
+  {
+   "asin": "0801453232",
+   "title": "Roads: An Anthropology of Infr...and Technologies of Knowledge)",
+   "price": 53.9,
+   "original": 122.35,
+   "discount": 56,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796800270,
+   "url": "https://www.amazon.com/dp/0801453232?tag=mikookzip-20",
+   "image": "https://m.media-amazon.com/images/I/61Rk6YNGgvL._SL1139_.jpg"
+  },
+  {
+   "asin": "B00LUA91KO",
+   "title": "Elvex WELRX20010 RX-200 Clear ...iopter, Translucent Grey Frame",
+   "price": 4.55,
+   "original": 11.56,
+   "discount": 61,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796800266,
+   "url": "https://www.amazon.com/dp/B00LUA91KO?tag=mikookzip-20",
+   "image": "https://m.media-amazon.com/images/I/61hQ44apw0L._SL1500_.jpg"
+  },
   {
    "asin": "0815364458",
    "title": "Research for Educational Chang...utledge Research in Education)",
