@@ -152,7 +152,8 @@ function ago(ts){const t=T[lang],m=Math.max(0,Math.round((Date.now()/1000-ts)/60
 
 // 아마존 어소시에이트 공식 상품 이미지 링크 (SiteStripe 이미지와 같은 방식)
 const amzImg = a=>`https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(a)}&Format=_SL400_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=${encodeURIComponent(DATA.tag||'mikookzip-20')}`;
-function imgFail(el){const fb=el.dataset.fb; if(fb&&el.src!==fb){el.dataset.fb='';el.src=fb;return;} el.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'🛍'}));}
+const asinImg = a=>`https://images-na.ssl-images-amazon.com/images/P/${encodeURIComponent(a)}.01._SCLZZZZZZZ_SX500_.jpg`;
+function imgFail(el){const fb=el.dataset.fb; if(fb&&el.src!==fb){el.dataset.fb=el.dataset.fb2||'';el.dataset.fb2='';el.src=fb;return;} el.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'🛍'}));}
 function applyLang(){
   const t=T[lang]; document.documentElement.lang=lang;
   document.querySelectorAll('[data-i18n]').forEach(el=>el.innerHTML=t[el.dataset.i18n]);
@@ -175,7 +176,7 @@ function render(){
     return `<article class="card">
       <button class="save ${saved.has(d.asin)?'on':''}" data-save="${esc(d.asin)}" aria-label="save">♥</button>
       <a class="img" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">
-        <img src="${esc(d.image||amzImg(d.asin))}" data-fb="${d.image?amzImg(d.asin):''}" alt="" loading="lazy" onerror="imgFail(this)">
+        <img src="${esc(d.image||asinImg(d.asin))}" data-fb="${d.image?asinImg(d.asin):amzImg(d.asin)}" data-fb2="${amzImg(d.asin)}" alt="" loading="lazy" onerror="imgFail(this)" onload="if(this.naturalWidth<10)imgFail(this)">
         ${d.discount?`<span class="badge">-${d.discount}%</span>`:''}
       </a>
       <div class="top">${d.pick?`<span class="pick">미쿡집 PICK</span>`:`<span class="tag">${esc(d.source)}</span>`}</div>

@@ -28,7 +28,11 @@ FEEDS = [
     ("Slickdeals", "https://slickdeals.net/newsearch.php?q=amazon&searcharea=deals&searchin=first&rss=1"),
     ("DealNews", "https://www.dealnews.com/?rss=1"),
     ("camelcamelcamel", "https://camelcamelcamel.com/top_drops/feed"),
+    ("Reddit", "https://www.reddit.com/r/amazondeals/new/.rss"),
+    ("Reddit", "https://www.reddit.com/r/deals/new/.rss"),
+    ("Slickdeals", "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1"),
 ]
+ATOM = "{http://www.w3.org/2005/Atom}"
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "deals.json")
 MY_DEALS = os.path.join(os.path.dirname(__file__), "..", "data", "my-deals.txt")
@@ -55,6 +59,8 @@ def fetch(url):
         return r.read()
 
 
+LOG = []
+MISSED = []
 RESOLVE_BUDGET = [60]   # 한 번 실행에 이동 링크를 따라가는 최대 횟수
 RESOLVE_CACHE = {}
 
@@ -121,6 +127,8 @@ def parse_item(source, item):
     if not asin and ("amazon" in lower):
         asin = resolve_asin(link, desc_html)  # 딜 사이트의 이동 링크를 따라가서 아마존 상품번호를 찾는다
     if not asin:
+        if "amazon" in lower and len(MISSED) < 8:
+            MISSED.append(f"{source}: {title[:60]} | {link[:120]}")
         return None  # 아마존 상품이 아니면 버린다
 
     cm = re.match(r"^(.*?)\s+-\s+down\s+([\d.]+)%\s+\(\$[\d,.]+\)\s+to\s+\$([\d,.]+)\s+from\s+\$([\d,.]+)", title)
@@ -298,9 +306,24 @@ def main():
             root = ET.fromstring(fetch(url))
         except Exception as e:
             print(f"[{source}] 피드 실패: {e}", file=sys.stderr)
+            LOG.append(f"[{source}] 피드 실패: {e}")
             continue  # 피드 하나가 막혀도 나머지는 계속
         n = 0
-        for item in root.iter("item"):
+        items = list(root.iter("item"))
+        for e in root.iter(ATOM + "entry"):  # Reddit 같은 Atom 피드를 RSS 모양으로 바꾼다
+            it = ET.Element("item")
+            ET.SubElement(it, "title").text = e.findtext(ATOM + "title") or ""
+            l = e.find(ATOM + "link")
+            ET.SubElement(it, "link").text = l.get("href") if l is not None else ""
+            ET.SubElement(it, "description").text = e.findtext(ATOM + "content") or ""
+            up = e.findtext(ATOM + "updated") or ""
+            try:
+                ET.SubElement(it, "pubDate").text = datetime.fromisoformat(up).strftime("%a, %d %b %Y %H:%M:%S +0000")
+            except Exception:
+                pass
+            items.append(it)
+        LOG.append(f"[{source}] 글 {len(items)}개")
+        for item in items:
             d = parse_item(source, item)
             if not d:
                 continue
@@ -316,6 +339,7 @@ def main():
             found[d["asin"]] = d
             n += 1
         print(f"[{source}] 아마존 딜 {n}개")
+        LOG.append(f"[{source}] 아마존 딜 {n}개 ({url[:60]})")
 
     # 이전 딜 중 아직 24시간 안 된 것은 유지 (PICK은 파일에서 매번 새로 읽음)
     for asin, d in old.items():
@@ -337,6 +361,7 @@ def main():
             break
         budget -= 1
         img = amazon_page(d["asin"]).get("image")
+        LOG.append(f"사진 {d['asin']}: {'성공' if img else '실패'}")
         if img:
             d["image"] = img
         time.sleep(0.5)
@@ -349,6 +374,8 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({"updated": int(now), "tag": TAG, "deals": deals}, open(OUT, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
+    open(os.path.join(os.path.dirname(OUT), "last-run.txt"), "w", encoding="utf-8").write(
+        "\n".join(LOG[:80] + ["", "아마존 언급했지만 상품번호 못 찾은 글:"] + MISSED) + "\n")
     print(f"저장: 딜 {len(deals)}개 (코드 {sum(1 for d in deals if d['code'])}개)")
 
 
