@@ -5,7 +5,7 @@
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 3개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
@@ -110,61 +110,69 @@
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
-차트 빈 페이지 gp/new-releases/grocery (332460자)
-차트 빈 페이지 gp/new-releases/grocery (3781자)
-차트 빈 페이지 gp/new-releases/grocery (332418자)
-차트 gp/new-releases/grocery: 0개
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
-차트 gp/bestsellers/grocery/16322721: 50개
-차트 빈 페이지 gp/bestsellers/grocery/16310231 (3781자)
-차트 gp/bestsellers/grocery/16310231: 50개
-차트 빈 페이지 gp/bestsellers/fashion (3781자)
-차트 gp/bestsellers/fashion: 52개
-차트 빈 페이지 gp/movers-and-shakers/fashion (329526자)
-차트 빈 페이지 gp/movers-and-shakers/fashion (330205자)
-차트 gp/movers-and-shakers/fashion: 2개
-차트 gp/new-releases/fashion: 50개
-차트 gp/bestsellers/fashion/1040660: 50개
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
-차트 gp/movers-and-shakers/fashion/1040660: 0개
-차트 gp/bestsellers/fashion/679337011: 50개
-차트 gp/bestsellers/fashion/15743631: 50개
-차트로 감시 목록 추가: 306개 (전체 490개)
-검색엔진 응답 확인: 15229자 <!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
+나눠서 확인한 상품 페이지: 0개
+차트 빈 페이지 gp/bestsellers/home-garden (3781자)
+차트 gp/bestsellers/home-garden: 50개
+차트 gp/movers-and-shakers/home-garden: 2개
+차트 gp/new-releases/home-garden: 50개
+차트 gp/bestsellers/kitchen: 50개
+차트 빈 페이지 gp/movers-and-shakers/kitchen (332926자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (333072자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
+차트 gp/movers-and-shakers/kitchen: 0개
+차트 gp/bestsellers/home-garden/1063252: 50개
+차트 gp/bestsellers/appliances: 50개
+차트 gp/bestsellers/beauty?pg=2: 52개
+차트 gp/bestsellers/beauty/11060451?pg=2: 50개
+차트 gp/bestsellers/beauty/11058281?pg=2: 50개
+차트로 감시 목록 추가: 353개 (전체 843개)
+검색엔진 응답 확인: 15233자 <!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
 <!DOCTYPE html>
 <html lang="en">
 
 <hea
-검색엔진 응답 확인: 132409자 <!DOCTYPE html><html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="tex
-상품 찾기 'i'm from': 0개
-검색엔진 응답 확인: 15217자 <!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
+검색엔진 응답 확인: 132279자 <!DOCTYPE html><html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="tex
+상품 찾기 'etude': 0개
+검색엔진 응답 확인: 15241자 <!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
 <!DOCTYPE html>
 <html lang="en">
 
 <hea
-검색엔진 응답 확인: 135871자 <!DOCTYPE html><html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="tex
-상품 찾기 'goodal': 0개
-상품 찾기 'mediheal': 0개
-상품 찾기 'vt cosmetics': 0개
-상품 찾기 'celimax': 0개
-상품 찾기 'centellian24': 0개
-감시 목록 새로 추가: 0개 (전체 490개)
-아마존 확인: 64개 (22초), 남은 것 436개
+검색엔진 응답 확인: 131082자 <!DOCTYPE html><html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:Web="http://schemas.live.com/Web/"><script type="tex
+상품 찾기 'missha': 0개
+상품 찾기 'aprilskin': 0개
+상품 찾기 'dr.g': 0개
+상품 찾기 'kaine': 0개
+상품 찾기 'cos de baha': 0개
+감시 목록 새로 추가: 0개 (전체 843개)
+아마존 확인: 17개 (4초), 남은 것 1096개
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 503: Service Unavailable
 번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
 번역 실패 (gemini-flash-lite-latest): HTTP Error 503: Service Unavailable
-번역/분류: 0개
-사이트에 보이는 딜: 63
-빠진 이유: {"아직 확인 전": 305, "카테고리 제외": 93, "할인 없음": 38, "별점 4.0 미만 또는 리뷰 50개 미만": 56, "정가 부풀리기 의심": 9, "인기 생활템 아님": 19, "할인 작음": 11, "아마존 가격 없음": 5, "트렌디하지 않은 패션": 37, "할인율 과장 의심 (70% 초과)": 4}
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-lite-latest): HTTP Error 503: Service Unavailable
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역 실패 (gemini-flash-latest): HTTP Error 429: Too Many Requests
+번역/분류: 560개
+사이트에 보이는 딜: 61
+빠진 이유: {"아직 확인 전": 292, "별점 4.0 미만 또는 리뷰 50개 미만": 61, "할인율 과장 의심 (70% 초과)": 5, "할인 없음": 41, "카테고리 제외": 64, "정가 부풀리기 의심": 9, "구린 상품 (AI 판정)": 52, "인기 생활템 아님": 11, "할인 작음": 12, "아마존 가격 없음": 5, "트렌디하지 않은 패션": 27}
 
-링크추적 583842자, 아마존 85개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503143-brooks-women-s-glycerin-gt
-링크추적 905538자, 아마존 0개 []: https://www.dealnews.com/10-Foot-LED-Christmas-Ladder-Lights
+링크추적 905540자, 아마존 0개 []: https://www.dealnews.com/Swivel-Bike-Wall-Mount-for-21-free-
 
 아마존 언급했지만 상품번호 못 찾은 글:
-Slickdeals: 32" x 12" Honey-Can-Do Folding Tabletop Ironing Board w/ Iro | https://slickdeals.net/f/20496519-32-x-12-honey-can-do-folding-tabletop-ironing-board-w-iron-rest-blue-4-99-free-shippin
 Slickdeals: Amazon Basics USB-C Wired In-Ear Earbuds w/ Microphone $4.99 | https://slickdeals.net/f/20502978-amazon-basics-usb-c-wired-in-ear-earbuds-w-microphone-4-99-free-shipping-w-prime-or-6-
+DealNews: Swivel Bike Wall Mount for $21 + free shipping w/ Prime | https://www.dealnews.com/Swivel-Bike-Wall-Mount-for-21-free-shipping-w-Prime/22481151.html?iref=rss
 DealNews: 10-Foot LED Christmas Ladder Lights for $15 + free shipping  | https://www.dealnews.com/10-Foot-LED-Christmas-Ladder-Lights-for-15-free-shipping-w-Prime/22481150.html?iref=rss
 DealNews: Softa Mikor King Japanese Joinery Solid Wood Bed Frame for $ | https://www.dealnews.com/Softa-Mikor-King-Japanese-Joinery-Solid-Wood-Bed-Frame-for-340-free-shipping/22481149.html?iref
 DealNews: Ordora 8-Tier Adjustable Pots and Pans Organizer for $21 + f | https://www.dealnews.com/Ordora-8-Tier-Adjustable-Pots-and-Pans-Organizer-for-21-free-shipping-w-Prime/22481146.html?ire
