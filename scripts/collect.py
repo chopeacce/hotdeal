@@ -1,0 +1,291 @@
+#!/usr/bin/env python3
+"""미쿡집핫딜 딜 수집기.
+
+공개 RSS 피드(Slickdeals, DealNews, camelcamelcamel)에서 아마존 딜만 골라
+ASIN을 뽑고, 내 어소시에이트 태그를 붙여 data/deals.json에 저장한다.
+GitHub Actions가 매시간 실행한다. 표준 라이브러리만 쓴다.
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+
+# ---------------- 설정 ----------------
+TAG = os.environ.get("AMAZON_TAG", "mikookzip-20")
+MAX_AGE_HOURS = 24          # 아마존 규정: 가격 정보는 24시간 넘게 두지 않는다
+MAX_DEALS = 150
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")  # 있으면 제목을 한국어로 번역
+
+FEEDS = [
+    ("Slickdeals", "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1"),
+    ("Slickdeals", "https://slickdeals.net/newsearch.php?q=amazon&searcharea=deals&searchin=first&rss=1"),
+    ("DealNews", "https://www.dealnews.com/?rss=1"),
+    ("camelcamelcamel", "https://camelcamelcamel.com/top_drops/feed"),
+]
+
+OUT = os.path.join(os.path.dirname(__file__), "..", "data", "deals.json")
+MY_DEALS = os.path.join(os.path.dirname(__file__), "..", "data", "my-deals.txt")
+BROWSER_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+UA = "Mozilla/5.0 (compatible; MikookzipHotdeal/1.0)"
+
+# ---------------- 파싱 도구 ----------------
+ASIN_PATTERNS = [
+    re.compile(r"amazon\.com/(?:[^\s\"'<>]*?/)?(?:dp|gp/product|gp/aw/d|exec/obidos/ASIN)/([A-Z0-9]{10})", re.I),
+    re.compile(r"camelcamelcamel\.com/product/([A-Z0-9]{10})", re.I),
+]
+CODE_RE = re.compile(
+    r"(?i:promo\s*code|coupon\s*code|discount\s*code|use\s*code|apply\s*code|w/\s*code|with\s*code|code)\s*[:\-]?\s*[\"“']?([A-Z0-9]{4,16})\b"
+)
+CLIP_RE = re.compile(r"clip(?:pable)?\s+(?:the\s+)?(?:\$?\d+%?\s*(?:off\s*)?)?coupon|coupon\s+on\s+(?:product\s+)?page", re.I)
+PRICE_RE = re.compile(r"\$\s?(\d{1,5}(?:,\d{3})*(?:\.\d{2})?)")
+ORIG_RE = re.compile(r"(?:reg\.?|list|was|orig(?:inal)?\.?|retail)\s*:?\s*\$\s?(\d{1,5}(?:,\d{3})*(?:\.\d{2})?)", re.I)
+NOT_CODES = {"AMAZON", "PRIME", "FREE", "SHIPPING", "COUPON", "PROMO", "CODE", "CLIP", "OFF", "SAVE", "DEAL"}
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return r.read()
+
+
+def find_asin(text):
+    text = urllib.parse.unquote(urllib.parse.unquote(text))
+    for p in ASIN_PATTERNS:
+        m = p.search(text)
+        if m:
+            return m.group(1).upper()
+    return None
+
+
+def money(s):
+    return float(s.replace(",", ""))
+
+
+def strip_tags(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def parse_item(source, item):
+    get = lambda tag: (item.findtext(tag) or "")
+    title = strip_tags(get("title"))
+    link = get("link")
+    desc_html = get("description") + get("{http://purl.org/rss/1.0/modules/content/}encoded")
+    blob = " ".join([link, desc_html, title])
+    lower = strip_tags(desc_html).lower() + " " + title.lower()
+
+    asin = find_asin(blob)
+    if not asin:
+        return None  # 아마존 상품이 아니면 버린다
+    if "amazon" not in lower and source != "camelcamelcamel" and "amazon.com" not in urllib.parse.unquote(blob).lower():
+        return None
+
+    text = title + " " + strip_tags(desc_html)
+    code = None
+    for m in CODE_RE.finditer(text):
+        c = m.group(1)
+        if c.isupper() and c not in NOT_CODES and (any(ch.isdigit() for ch in c) or len(c) >= 6):
+            code = c
+            break
+    clip = bool(CLIP_RE.search(text))
+
+    prices = [money(p) for p in PRICE_RE.findall(title)]
+    price = prices[0] if prices else None
+    orig_m = ORIG_RE.search(text)
+    orig = money(orig_m.group(1)) if orig_m else (max(prices) if len(prices) > 1 and max(prices) > (price or 0) else None)
+    pct = round((1 - price / orig) * 100) if price and orig and orig > price else None
+    pct_m = re.search(r"(\d{1,2})%\s*off", text, re.I)
+    if pct is None and pct_m:
+        pct = int(pct_m.group(1))
+
+    # 피드에 들어 있는 상품 사진 (아마존 이미지가 안 뜰 때 대체용)
+    image = None
+    for tag in ("{http://search.yahoo.com/mrss/}content", "{http://search.yahoo.com/mrss/}thumbnail", "enclosure"):
+        el = item.find(tag)
+        if el is not None and el.get("url", "").startswith("http"):
+            image = el.get("url")
+            break
+    if not image:
+        m = re.search(r"<img[^>]+src=[\"']([^\"']+)", html.unescape(desc_html))
+        if m and m.group(1).startswith("http"):
+            image = m.group(1)
+
+    pub = get("pubDate")
+    try:
+        ts = parsedate_to_datetime(pub).astimezone(timezone.utc).timestamp()
+    except Exception:
+        ts = time.time()
+
+    return {
+        "asin": asin,
+        "title": re.sub(r"\s*\$\s?[\d,.]+\s*$", "", re.sub(r"\s*(?:at|@)\s*Amazon.*$", "", title, flags=re.I))[:160],
+        "price": price,
+        "original": orig,
+        "discount": pct,
+        "code": code,
+        "clip": clip,
+        "source": source,
+        "posted": int(ts),
+        "url": f"https://www.amazon.com/dp/{asin}?tag={TAG}",
+        "image": image,
+    }
+
+
+def amazon_page(asin):
+    """아마존 상품 페이지에서 제목, 사진, 가격을 읽어 본다. 막히면 빈 값."""
+    info = {}
+    try:
+        req = urllib.request.Request(f"https://www.amazon.com/dp/{asin}",
+                                     headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            page = r.read().decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"[PICK] {asin} 페이지 읽기 실패: {e}", file=sys.stderr)
+        return info
+    m = re.search(r'id="productTitle"[^>]*>\s*([^<]+)', page)
+    if m:
+        info["title"] = html.unescape(m.group(1)).strip()[:160]
+    m = re.search(r'"hiRes":"(https://[^"]+)"', page) or re.search(r'id="landingImage"[^>]+src="(https://[^"]+)"', page) \
+        or re.search(r'<meta property="og:image" content="(https://[^"]+)"', page)
+    if m:
+        info["image"] = m.group(1)
+    m = re.search(r'class="a-offscreen">\$([\d,]+\.\d{2})<', page)
+    if m:
+        info["price"] = money(m.group(1))
+    return info
+
+
+def resolve(url):
+    """amzn.to 같은 짧은 링크를 실제 주소로 펼친다."""
+    if "amzn.to" not in url and "a.co/" not in url:
+        return url
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA}, method="HEAD")
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.geturl()
+    except Exception:
+        return url
+
+
+def my_deals(old):
+    """data/my-deals.txt 에 적은 내 추천 딜(미쿡집 PICK)을 읽는다."""
+    out = []
+    if not os.path.exists(MY_DEALS):
+        return out
+    for n, line in enumerate(open(MY_DEALS, encoding="utf-8")):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = [p.strip() for p in line.split("|")]
+        asin = find_asin(resolve(parts[0]))
+        if not asin:
+            print(f"[PICK] 아마존 상품 링크를 못 찾음: {parts[0]}", file=sys.stderr)
+            continue
+        info = amazon_page(asin)
+        prev = old.get(asin, {})
+        out.append({
+            "asin": asin,
+            "title": info.get("title") or prev.get("title") or (parts[2] if len(parts) > 2 and parts[2] else f"Amazon {asin}"),
+            "title_ko": prev.get("title_ko") if prev.get("title") == info.get("title") else None,
+            "note": parts[2] if len(parts) > 2 else "",
+            "price": info.get("price"),
+            "original": None,
+            "discount": None,
+            "code": parts[1] if len(parts) > 1 and parts[1] else None,
+            "clip": False,
+            "source": "미쿡집 PICK",
+            "pick": True,
+            "order": n,
+            "posted": int(time.time()),
+            "url": f"https://www.amazon.com/dp/{asin}?tag={TAG}",
+            "image": info.get("image") or prev.get("image"),
+        })
+    print(f"[PICK] 내 추천 딜 {len(out)}개")
+    return out
+
+
+def translate_titles(deals):
+    """GEMINI_API_KEY가 있으면 제목을 한국어로 번역한다. 실패해도 영어 제목은 남는다."""
+    todo = [d for d in deals if not d.get("title_ko")]
+    if not GEMINI_KEY or not todo:
+        return
+    for i in range(0, len(todo), 40):
+        chunk = todo[i:i + 40]
+        prompt = ("다음 아마존 상품 딜 제목들을 자연스러운 한국어로 짧게 번역해줘. 브랜드명은 영어 그대로 둬. "
+                  "JSON 문자열 배열로만 답해.\n" + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
+        body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                           "generationConfig": {"responseMimeType": "application/json"}}).encode()
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={GEMINI_KEY}"
+        try:
+            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                out = json.loads(r.read())
+            arr = json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
+            for d, t in zip(chunk, arr):
+                d["title_ko"] = str(t)[:160]
+        except Exception as e:
+            print("번역 실패:", e, file=sys.stderr)
+
+
+def main():
+    now = time.time()
+    old = {}
+    if os.path.exists(OUT):
+        try:
+            for d in json.load(open(OUT, encoding="utf-8")).get("deals", []):
+                old[d["asin"]] = d
+        except Exception:
+            pass
+
+    found = {}
+    for source, url in FEEDS:
+        try:
+            root = ET.fromstring(fetch(url))
+        except Exception as e:
+            print(f"[{source}] 피드 실패: {e}", file=sys.stderr)
+            continue  # 피드 하나가 막혀도 나머지는 계속
+        n = 0
+        for item in root.iter("item"):
+            d = parse_item(source, item)
+            if not d:
+                continue
+            prev = found.get(d["asin"])
+            if prev:  # 같은 ASIN은 카드 하나로 합친다
+                prev["code"] = prev["code"] or d["code"]
+                prev["clip"] = prev["clip"] or d["clip"]
+                prev["discount"] = prev["discount"] or d["discount"]
+                prev["image"] = prev.get("image") or d["image"]
+                continue
+            if d["asin"] in old and old[d["asin"]].get("title_ko") and old[d["asin"]]["title"] == d["title"]:
+                d["title_ko"] = old[d["asin"]]["title_ko"]
+            found[d["asin"]] = d
+            n += 1
+        print(f"[{source}] 아마존 딜 {n}개")
+
+    # 이전 딜 중 아직 24시간 안 된 것은 유지 (PICK은 파일에서 매번 새로 읽음)
+    for asin, d in old.items():
+        if asin not in found and not d.get("pick") and now - d.get("posted", 0) < MAX_AGE_HOURS * 3600:
+            found[asin] = d
+
+    deals = [d for d in found.values() if now - d["posted"] < MAX_AGE_HOURS * 3600]
+    deals.sort(key=lambda d: d["posted"], reverse=True)
+    deals = deals[:MAX_DEALS]
+    picks = my_deals(old)
+    pick_asins = {p["asin"] for p in picks}
+    deals = picks + [d for d in deals if d["asin"] not in pick_asins]
+    translate_titles(deals)
+
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    json.dump({"updated": int(now), "tag": TAG, "deals": deals}, open(OUT, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print(f"저장: 딜 {len(deals)}개 (코드 {sum(1 for d in deals if d['code'])}개)")
+
+
+if __name__ == "__main__":
+    main()
