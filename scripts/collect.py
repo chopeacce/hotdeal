@@ -836,7 +836,7 @@ def main():
             fp, fo = d.get("feed_price"), d.get("feed_orig")
             if fp and not fo and d.get("feed_pct") and 5 <= d["feed_pct"] <= 70:
                 fo = round(fp / (1 - d["feed_pct"] / 100), 2)  # "40% off" 처럼 할인율만 적힌 글은 정가를 거꾸로 계산
-            if fp and not fo and d.get("sns") is False and not d.get("code"):
+            if False and fp and not fo and d.get("sns") is False and not d.get("code"):  # 딜 가격 표시는 끔 (할인 확인된 것만)
                 # 원래 가격은 안 적혀 있지만 딜로 올라온 가격 (정기배송 할인은 제외) → "딜 가격"으로 표시
                 if d.get("rating") is not None and (d["rating"] < 4.0 or (d.get("reviews") or 0) < 50):
                     d["why"] = "별점 4.0 미만 또는 리뷰 50개 미만"
