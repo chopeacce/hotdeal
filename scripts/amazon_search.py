@@ -165,7 +165,7 @@ def run(state, log, max_queries=18, max_seconds=240):
 ASIN_IN_URL = re.compile(r"amazon\.com/(?:[^\s\"'<>]*?/)?(?:dp|gp/product)/([A-Z0-9]{10})", re.I)
 
 
-def discover(state, log, max_queries=24, max_seconds=150):
+def discover(state, log, max_queries=6, max_seconds=60):
     """검색엔진에서 'site:amazon.com 검색어'로 아마존 상품번호(ASIN)를 찾아 감시 목록에 넣는다."""
     t0 = time.time()
     watch = state.setdefault("watch", {})
@@ -180,8 +180,12 @@ def discover(state, log, max_queries=24, max_seconds=150):
         found = set()
         for eng in engines:
             try:
-                page = urllib.parse.unquote(urllib.parse.unquote(fetch(eng(q))))
-                found |= {a.upper() for a in ASIN_IN_URL.findall(page)}
+                raw = fetch(eng(q))
+                page = urllib.parse.unquote(urllib.parse.unquote(raw))
+                got = {a.upper() for a in ASIN_IN_URL.findall(page)}
+                if not got and done < 2:
+                    log.append(f"검색엔진 응답 확인: {len(raw)}자 {re.sub(r'\\s+', ' ', raw[:150])}")
+                found |= got
             except Exception as e:
                 fails += 1
                 log.append(f"상품 찾기 실패 '{q}': {str(e)[:60]}")
@@ -197,3 +201,51 @@ def discover(state, log, max_queries=24, max_seconds=150):
         done += 1
     state["disc_pos"] = pos
     log.append(f"감시 목록 새로 추가: {added}개 (전체 {len(watch)}개)")
+
+
+# 아마존 베스트셀러, 급상승(Movers & Shakers), 신상품 페이지에서 인기 상품을 모은다
+CHART_PAGES = [
+    ("beauty_any", "gp/bestsellers/beauty"), ("beauty_any", "gp/movers-and-shakers/beauty"),
+    ("beauty_any", "gp/new-releases/beauty"), ("beauty_any", "gp/bestsellers/beauty/11060451"),
+    ("beauty_any", "gp/movers-and-shakers/beauty/11060451"), ("beauty_any", "gp/bestsellers/beauty/11058281"),
+    ("beauty_any", "gp/bestsellers/beauty/11057241"), ("beauty_any", "gp/bestsellers/beauty/11062741"),
+    ("food", "gp/bestsellers/grocery"), ("food", "gp/movers-and-shakers/grocery"), ("food", "gp/new-releases/grocery"),
+    ("food", "gp/bestsellers/grocery/16322721"), ("food", "gp/bestsellers/grocery/16310231"),
+    ("fashion", "gp/bestsellers/fashion"), ("fashion", "gp/movers-and-shakers/fashion"),
+    ("fashion", "gp/new-releases/fashion"), ("fashion", "gp/bestsellers/fashion/1040660"),
+    ("fashion", "gp/movers-and-shakers/fashion/1040660"), ("fashion", "gp/bestsellers/fashion/679337011"),
+    ("fashion", "gp/bestsellers/fashion/15743631"), ("living", "gp/bestsellers/home-garden"),
+    ("living", "gp/movers-and-shakers/home-garden"), ("living", "gp/new-releases/home-garden"),
+    ("living", "gp/bestsellers/kitchen"), ("living", "gp/movers-and-shakers/kitchen"),
+    ("living", "gp/bestsellers/home-garden/1063252"), ("living", "gp/bestsellers/appliances"),
+]
+
+
+def discover_charts(state, log, max_pages=10, max_seconds=120):
+    t0 = time.time()
+    watch = state.setdefault("watch", {})
+    pos = state.get("chart_pos", 0) % len(CHART_PAGES)
+    added, done = 0, 0
+    while done < max_pages and time.time() - t0 < max_seconds:
+        cat, path = CHART_PAGES[pos]
+        found = set()
+        for attempt in range(3):
+            try:
+                page = fetch("https://www.amazon.com/" + path)
+                found = set(re.findall(r'/dp/([A-Z0-9]{10})', page)) | \
+                    set(re.findall(r'"id":"([A-Z0-9]{10})"', page)) | set(re.findall(r'data-asin="([A-Z0-9]{10})"', page))
+                if found:
+                    break
+                log.append(f"차트 빈 페이지 {path} ({len(page)}자)")
+            except Exception as e:
+                log.append(f"차트 실패 {path}: {str(e)[:50]}")
+            time.sleep(3)
+        for a in found:
+            if a not in watch:
+                watch[a] = {"cat": cat, "q": path, "checked": 0}
+                added += 1
+        log.append(f"차트 {path}: {len(found)}개")
+        pos = (pos + 1) % len(CHART_PAGES)
+        done += 1
+    state["chart_pos"] = pos
+    log.append(f"차트로 감시 목록 추가: {added}개 (전체 {len(watch)}개)")

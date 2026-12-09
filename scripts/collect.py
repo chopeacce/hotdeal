@@ -279,6 +279,8 @@ def amazon_page(asin):
         info["list_price"] = after("basisPrice", 900)
         ctx = page[max(0, i - 1500):i + 400]
         info["list_kind"] = "typical" if "Typical price" in ctx or "Typical:" in ctx else "list"
+    if re.search(r"Korea, Republic of|Made in Korea|Country of Origin[^<]{0,80}Korea|K-?Beauty", page, re.I):
+        info["korea"] = True
     if "Currently unavailable" in page and not info["price"]:
         info["unavailable"] = True
     m = re.search(r'([0-5]\.\d) out of 5 stars', page)
@@ -492,6 +494,7 @@ def main():
         state = json.load(open(STATE_FILE, encoding="utf-8"))
     except Exception:
         state = {}
+    amazon_search.discover_charts(state, LOG)
     amazon_search.discover(state, LOG)
     json.dump(state, open(STATE_FILE, "w", encoding="utf-8"))
 
@@ -543,6 +546,9 @@ def main():
         d["amz_price"], d["list_price"], d["list_kind"] = info.get("price"), info.get("list_price"), info.get("list_kind")
         if info.get("image"):
             d["amz_image"] = info["image"]
+        if d.get("cat") == "beauty_any":  # 뷰티 차트 상품은 한국 브랜드일 때만 K뷰티로
+            kbx = re.compile(KEYWORDS["kbeauty"], re.I)
+            d["cat"] = "kbeauty" if info.get("korea") or kbx.search(info.get("title") or "") else "beauty"
     LOG.append(f"아마존 확인: {got}개 ({int(time.time() - t0)}초), 남은 것 {max(0, len(todo) - got)}개")
 
     # 가격 정하기: 정가(할인 전)와 할인 적용가를 둘 다 정확히 보여준다
