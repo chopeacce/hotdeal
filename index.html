@@ -264,18 +264,189 @@ function card(d,t){
     </div>
   </article>`;
 }
+/* ===== 비슷한 말·오타까지 찾아주는 검색 ===== */
+// 같은 말(양방향): 한국어·영어·줄임말·브랜드 표기
+const SYN=[
+['가방','bag','bags'],['핸드백','handbag'],['토트백','토트','tote'],['백팩','backpack'],['크로스백','crossbody'],['숄더백','shoulder bag'],['클러치','clutch'],['파우치','pouch'],['에코백','canvas bag'],
+['지갑','wallet','카드지갑','card holder'],
+['신발','슈즈','shoes','shoe'],['운동화','스니커즈','sneaker','sneakers','러닝화','running shoe','running shoes'],['부츠','boots','boot'],['슬리퍼','slipper','slippers'],['샌들','sandal','sandals'],['로퍼','loafer','loafers'],
+['옷','의류','clothing','apparel'],['티셔츠','tee','t-shirt','tshirt'],['셔츠','shirt'],['상의','top','tops'],['블라우스','blouse'],
+['바지','pants','trousers','슬랙스'],['청바지','jeans','데님','denim'],['레깅스','leggings'],['조거','jogger','joggers'],['반바지','shorts'],
+['후드','후드티','hoodie','hoodies'],['맨투맨','sweatshirt','스웨트셔츠'],['스웨터','sweater','니트','knit'],['가디건','cardigan'],
+['자켓','재킷','jacket'],['코트','coat'],['패딩','puffer','down jacket'],['바람막이','windbreaker'],['플리스','fleece'],['조끼','베스트','vest'],
+['원피스','dress','드레스'],['치마','skirt','스커트'],['양말','socks','sock'],['속옷','underwear'],['브라','bra','bralette'],['잠옷','pajama','pajamas','파자마','sleepwear'],
+['모자','hat','hats'],['볼캡','cap','baseball cap','캡모자'],['비니','beanie'],['목도리','머플러','scarf'],['장갑','gloves','glove'],
+['선글라스','sunglasses'],['안경','glasses'],['쥬얼리','주얼리','jewelry'],['목걸이','necklace'],['귀걸이','earrings','earring'],['반지','ring'],['팔찌','bracelet'],
+['텀블러','tumbler','tumblers'],['물병','water bottle','보틀','bottle'],['머그','mug','머그컵'],['컵','cup','cups'],['퀜처','quencher'],
+['립','lip','lips'],['립밤','lip balm','립버터','lip butter','립마스크','lip mask','lip treatment'],['립스틱','lipstick'],['립글로스','lip gloss','글로스','gloss'],['틴트','lip tint','립틴트'],['립오일','lip oil'],['립라이너','lip liner'],
+['선크림','썬크림','선블록','sunscreen','sunblock','자외선차단제'],['선스틱','sun stick','sunscreen stick'],
+['세럼','serum'],['앰플','ampoule','ampule'],['에센스','essence'],['크림','cream'],['보습','moisturizer','모이스처라이저','moisturizing','hydrating'],['로션','lotion'],
+['클렌저','cleanser','세안제','face wash'],['폼클렌징','foam cleanser','클렌징폼'],['클렌징오일','cleansing oil'],['클렌징밤','cleansing balm'],
+['토너','toner','스킨'],['토너패드','toner pad','toner pads','패드'],['마스크팩','시트마스크','sheet mask','sheet masks','face mask'],['슬리핑마스크','sleeping mask'],
+['샴푸','shampoo'],['컨디셔너','conditioner','린스'],['트리트먼트','hair treatment','hair mask','헤어팩'],['헤어오일','hair oil'],['헤어','hair'],
+['향수','perfume','fragrance','eau de parfum'],['바디미스트','body mist','body spray'],['미스트','mist','face mist'],
+['바디워시','body wash','샤워젤','shower gel'],['바디로션','body lotion'],['바디스크럽','body scrub'],['배스솔트','bath salt','epsom','엡솜'],
+['화장품','cosmetics'],['메이크업','makeup','make up'],['파운데이션','foundation'],['쿠션','cushion'],['컨실러','concealer'],['파우더','powder'],['블러셔','블러쉬','blush'],['하이라이터','highlighter'],['브론저','bronzer'],
+['마스카라','mascara'],['아이라이너','eyeliner'],['아이섀도','아이섀도우','eyeshadow'],['팔레트','palette'],['눈썹','brow','eyebrow','브로우'],
+['네일','nail','nails'],['매니큐어','nail polish'],['젤네일','gel nail','gel nails'],['네일팁','press on','press-on','press on nails'],
+['간식','스낵','snack','snacks'],['과자','chips','칩'],['감자칩','potato chips'],['쿠키','cookie','cookies'],['크래커','cracker','crackers'],['프레첼','pretzel','pretzels'],['팝콘','popcorn'],
+['사탕','캔디','candy'],['젤리','구미','gummy','gummies'],['초콜릿','초콜렛','초코','chocolate'],['마시멜로','marshmallow','marshmallows'],
+['육포','jerky','beef jerky','비프저키'],['고기','meat'],
+['커피','coffee'],['원두','coffee beans','whole bean'],['캡슐커피','k-cup','kcup','k cup','coffee pods'],['라떼','latte'],
+['차','tea'],['녹차','green tea'],['말차','matcha'],['음료','drink','drinks','beverage'],['주스','juice'],['탄산','soda'],['에너지드링크','energy drink'],['전해질','electrolyte','electrolytes'],
+['라면','ramen'],['국수','noodle','noodles'],['파스타','pasta'],['시리얼','cereal'],['그래놀라','granola'],['오트밀','oatmeal'],
+['견과류','견과','nuts','mixed nuts'],['아몬드','almond','almonds'],['땅콩','peanut','peanuts'],['캐슈','cashew','cashews'],
+['단백질','프로틴','protein'],['쉐이크','shake','shakes'],['단백질바','프로틴바','protein bar','protein bars'],
+['비타민','vitamin','vitamins'],['영양제','supplement','supplements'],['유산균','probiotic','probiotics'],['멜라토닌','melatonin'],['콜라겐','collagen'],
+['이어폰','earbuds','earphones'],['헤드폰','headphones','headphone'],['헤드셋','headset'],
+['충전기','charger','chargers'],['케이블','cable','cables'],['보조배터리','power bank','portable charger'],['어댑터','adapter'],['맥세이프','magsafe'],
+['노트북','laptop'],['맥북','macbook'],['태블릿','tablet'],['아이패드','ipad'],['킨들','kindle'],['전자책','e-reader','ereader'],
+['워치','watch'],['스마트워치','smartwatch'],['애플워치','apple watch'],['핏빗','fitbit'],
+['스피커','speaker','speakers'],['블루투스','bluetooth'],['사운드바','soundbar'],
+['카메라','camera'],['홈캠','security camera','보안카메라'],['초인종','doorbell','video doorbell'],
+['티비','tv','텔레비전','television'],['파이어스틱','fire stick','firestick','fire tv'],['로쿠','roku'],
+['게임','game','games','gaming'],['닌텐도','nintendo'],['스위치','switch'],['플스','playstation','ps5'],['엑스박스','xbox'],['컨트롤러','controller'],
+['에어태그','airtag','airtags'],['트래커','tracker'],
+['세제','detergent'],['세탁','laundry'],['섬유유연제','fabric softener','softener'],['건조기시트','dryer sheets'],['주방세제','dish soap'],['식기세척기','dishwasher'],
+['청소','cleaning'],['클리너','cleaner'],['물티슈','wipes'],['청소기','vacuum'],['로봇청소기','robot vacuum'],['걸레','대걸레','mop'],
+['수건','towel','towels','타월'],['이불','duvet','comforter'],['담요','blanket','blankets'],['침구','bedding'],['시트','sheets','bed sheets'],['베개','pillow','pillows'],['매트리스','mattress'],['토퍼','topper','mattress topper'],
+['주방','kitchen'],['냄비','pot','pots'],['프라이팬','frying pan','skillet','팬','pan'],['칼','knife','knives'],['도마','cutting board'],
+['에어프라이어','air fryer','airfryer'],['전자레인지','microwave'],['블렌더','blender','믹서기'],['커피머신','coffee maker','커피메이커'],['에스프레소','espresso'],
+['밀폐용기','보관용기','food storage','container','containers'],['지퍼백','zip bags','ziploc'],
+['수납','정리','storage'],['정리함','organizer','organizers'],['바구니','basket','baskets'],['선반','shelf','shelves'],
+['휴지','화장지','toilet paper'],['티슈','tissue','tissues'],['키친타월','paper towel','paper towels'],
+['칫솔','toothbrush'],['전동칫솔','electric toothbrush'],['치약','toothpaste'],['미백','whitening'],['치실','floss'],['워터픽','waterpik','water flosser'],
+['면도기','razor','razors'],['면도','shave','shaving'],
+['드라이기','헤어드라이어','hair dryer','blow dryer'],['고데기','curling iron','flat iron','straightener'],['에어랩','airwrap'],
+['캔들','향초','candle','candles'],['디퓨저','diffuser'],['방향제','air freshener'],
+['강아지','반려견','dog','dogs','puppy'],['고양이','cat','cats','kitten'],['반려동물','pet','pets'],['사료','pet food','dog food','cat food'],
+['장난감','toy','toys'],['레고','lego'],['인형','doll','plush','봉제인형'],['스퀴시멜로','squishmallow','squishmallows'],
+['아기','baby'],['어린이','키즈','kids'],['기저귀','diaper','diapers'],
+['운동','fitness','workout'],['요가','yoga'],['요가매트','yoga mat'],['덤벨','dumbbell','dumbbells'],
+['여행','travel'],['캐리어','luggage','suitcase'],
+['크리스마스','christmas'],['홀리데이','holiday'],['겨울','winter'],['한정','limited','limited edition'],['어드벤트','advent calendar','어드벤트캘린더'],['선물','gift','gifts','기프트'],['선물세트','gift set'],
+/* 브랜드 */
+['메디큐브','medicube'],['아비브','abib'],['달바','dalba',"d'alba"],['코스알엑스','cosrx'],['라네즈','laneige'],
+['조선미녀','beauty of joseon'],['아누아','anua'],['토리든','torriden'],['스킨1004','skin1004'],['이니스프리','innisfree'],
+['라운드랩','round lab'],['닥터지','dr.g','dr g'],['마녀공장','manyo'],['넘버즈인','numbuzin'],['구달','goodal'],['에스트라','aestura'],
+['바이오던스','biodance'],['티르티르','tirtir'],['롬앤','romand',"rom&nd"],['페리페라','peripera'],['클리오','clio'],['미샤','missha'],['설화수','sulwhasoo'],
+['엘프','e.l.f.','elf'],['로레알','loreal',"l'oreal"],['닉스','nyx'],['로드','rhode'],['메이블린','maybelline'],['세라비','cerave'],
+['라로슈포제','la roche-posay','la roche posay'],['뉴트로지나','neutrogena'],['바세린','vaseline'],['도브','dove'],['아베노','aveeno'],
+['올레이','olay'],['디오디너리','더오디너리','the ordinary'],['드렁크엘리펀트','drunk elephant'],['글로시에','glossier'],['샬롯틸버리','charlotte tilbury'],
+['솔드자네이로','sol de janeiro'],['배스앤바디웍스','bath & body works','bath and body works'],['닥터틸스','dr teal',"dr. teal's",'dr teals'],['에센스','essence'],
+['리바이스','levis',"levi's",'levi'],['갭','gap'],['어그','ugg'],['나이키','nike'],['아디다스','adidas'],['룰루레몬','lululemon'],['알로','alo','alo yoga'],
+['뉴발란스','new balance'],['컨버스','converse'],['반스','vans'],['크록스','crocs'],['캘빈클라인','calvin klein'],['타미힐피거','tommy hilfiger'],['헤인즈','hanes'],
+['챔피언','champion'],['노스페이스','north face','the north face'],['콜롬비아','컬럼비아','columbia'],['코치','coach'],['마이클코어스','michael kors'],['케이트스페이드','kate spade'],
+['스탠리','stanley'],['오왈라','owala'],['예티','yeti'],['하이드로플라스크','hydro flask','hydroflask'],
+['애플','apple'],['삼성','samsung'],['소니','sony'],['보스','bose'],['앤커','anker'],['비츠','beats'],['다이슨','dyson'],['에코','echo'],['알렉사','alexa'],['에어팟','airpods','airpod'],['갤럭시버즈','galaxy buds'],
+['골드피쉬','goldfish'],['칙필레','chick-fil-a','chick fil a','chickfila'],['트레이더조','trader joe',"trader joe's"],['너즈','nerds'],['트롤리','trolli'],
+['리츠','ritz'],['오레오','oreo'],['프링글스','pringles'],['도리토스','doritos'],['치토스','cheetos'],['허쉬','hershey',"hershey's"],['리세스','reese',"reese's"],
+['엠앤엠','엠엔엠','m&m',"m&m's"],['스키틀즈','skittles'],['트루프루','trufru'],['나우앤레이터','now and later','now & later'],['잭링크스','jack link',"jack link's"],
+['바이탈프로틴','vital proteins'],['스타벅스','starbucks'],['던킨','dunkin'],['큐리그','keurig'],['네스프레소','nespresso'],['킨더','kinder'],['하리보','haribo'],['키친에이드','kitchenaid'],
+['베드슈어','bedsure'],['클로락스','clorox'],['라이솔','lysol'],['차민','charmin'],['바운티','bounty'],['크레스트','crest'],['오랄비','oral-b','oral b'],['타이드','tide'],['옥시크린','oxiclean'],
+];
+// 넓은 말(한쪽 방향): 큰 분류를 치면 그 안의 물건까지 함께 보여준다
+const BROAD={
+'가방':['핸드백','토트백','백팩','크로스백','숄더백','클러치','에코백','backpack','crossbody','tote','handbag','purse'],
+'신발':['운동화','부츠','슬리퍼','샌들','로퍼','sneaker','boots','slipper','sandal','loafer','러닝화'],
+'옷':['티셔츠','셔츠','바지','청바지','레깅스','후드','맨투맨','스웨터','가디건','자켓','코트','패딩','원피스','치마','양말','속옷','잠옷','top','pants','jeans','leggings','hoodie','sweater','jacket','coat','dress','skirt'],
+'아우터':['자켓','코트','패딩','바람막이','플리스','jacket','coat','puffer','fleece'],
+'모자':['볼캡','비니','cap','beanie'],'쥬얼리':['목걸이','귀걸이','반지','팔찌','necklace','earring','bracelet'],
+'텀블러':['물병','퀜처','스탠리','오왈라','예티','하이드로플라스크','water bottle','quencher','stanley','owala','yeti','hydro flask'],
+'물병':['텀블러','tumbler','owala','stanley'],
+'립':['립밤','립스틱','립글로스','틴트','립오일','립라이너','lip balm','lipstick','lip gloss','lip oil','lip liner'],
+'선크림':['선스틱','spf'],
+'스킨케어':['세럼','앰플','에센스','크림','토너','클렌저','마스크팩','선크림','serum','ampoule','essence','cream','toner','cleanser','sunscreen','moisturizer'],
+'클렌저':['폼클렌징','클렌징오일','클렌징밤','cleansing'],'마스크팩':['슬리핑마스크','mask'],
+'헤어':['샴푸','컨디셔너','트리트먼트','헤어오일','shampoo','conditioner'],
+'바디':['바디워시','바디로션','바디스크럽','바디미스트','배스솔트','body'],
+'메이크업':['파운데이션','쿠션','컨실러','파우더','블러셔','하이라이터','마스카라','아이라이너','아이섀도','팔레트','립스틱','foundation','concealer','blush','mascara','eyeliner','eyeshadow','palette','lipstick'],
+'화장품':['메이크업','스킨케어','파운데이션','쿠션','마스카라','립스틱','세럼','크림','makeup','skincare','foundation','mascara','lipstick','serum','cream'],
+'눈화장':['마스카라','아이라이너','아이섀도','팔레트','눈썹','mascara','eyeliner','eyeshadow','brow'],
+'네일':['매니큐어','젤네일','네일팁','nail polish','press on'],
+'간식':['과자','쿠키','크래커','프레첼','팝콘','사탕','젤리','초콜릿','육포','견과류','단백질바','chips','cookie','cracker','pretzel','popcorn','candy','gummy','chocolate','jerky','nuts','protein bar','snack'],
+'과자':['감자칩','쿠키','크래커','프레첼','팝콘','cookie','cracker','pretzel','popcorn','goldfish','ritz','pringles','doritos','cheetos'],
+'사탕':['젤리','gummy','gummies','lollipop','nerds','trolli','skittles','now and later'],'젤리':['gummy','trolli','haribo'],
+'음료':['커피','차','주스','탄산','에너지드링크','전해질','coffee','tea','juice','soda','energy drink'],
+'커피':['원두','캡슐커피','라떼','coffee beans','k-cup','nespresso','starbucks','dunkin'],
+'영양제':['비타민','유산균','멜라토닌','콜라겐','단백질','vitamin','probiotic','melatonin','collagen','protein'],
+'이어폰':['에어팟','갤럭시버즈','airpods','galaxy buds','earbuds','soundcore'],'에어팟':['airpods'],
+'디지털':['이어폰','헤드폰','충전기','노트북','태블릿','킨들','워치','스피커','카메라','airpods','headphones','charger','laptop','ipad','kindle','watch','speaker'],
+'충전기':['케이블','보조배터리','어댑터','맥세이프','cable','power bank','magsafe'],
+'세제':['세탁','섬유유연제','주방세제','detergent','laundry','softener','dish soap','laundry pods','tide','oxiclean'],
+'청소':['클리너','물티슈','청소기','걸레','cleaner','wipes','vacuum','mop','clorox','lysol'],
+'침구':['이불','담요','시트','베개','매트리스','토퍼','duvet','comforter','blanket','sheets','pillow','mattress'],
+'주방':['냄비','프라이팬','칼','도마','에어프라이어','블렌더','밀폐용기','pot','pan','skillet','knife','cutting board','air fryer','blender','food storage'],
+'수납':['정리함','바구니','선반','organizer','basket','shelf'],
+'생활':['세제','청소','수건','침구','주방','수납','휴지','칫솔','캔들','detergent','cleaning','towel','bedding','kitchen','storage'],
+'반려동물':['강아지','고양이','사료','dog','cat','pet food'],
+'장난감':['레고','인형','스퀴시멜로','lego','plush','squishmallow'],
+'크리스마스':['홀리데이','어드벤트','christmas','holiday','advent','seasonal','winter'],'홀리데이':['christmas','holiday','seasonal','limited'],
+'선물':['선물세트','gift set','advent'],
+};
+const nrm=s=>(s||'').normalize('NFC').toLowerCase().replace(/[’'`´.]/g,'').replace(/[^0-9a-z가-힣&]+/g,' ').trim();
+const nsp=s=>s.replace(/\s+/g,'');
+const isLatin=s=>/^[0-9a-z& ]+$/.test(s);
+// 한글을 자모로 쪼개서 오타(한 글자 받침·모음 실수)를 잡는다
+const CHO='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ',JUNG='ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',JONG=' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ';
+const jamo=s=>{let o='';for(const ch of s){const c=ch.charCodeAt(0)-0xac00;if(c>=0&&c<11172){o+=CHO[Math.floor(c/588)]+JUNG[Math.floor(c%588/28)]+(c%28?JONG[c%28]:'');}else o+=ch;}return o;};
+function lev(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let p=[...Array(b.length+1).keys()];
+  for(let i=1;i<=a.length;i++){const c=[i];let m=i;for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(c[j]<m)m=c[j];}if(m>max)return max+1;p=c;}return p[b.length];}
+const SYN_N=SYN.map(g=>g.map(nrm).filter(Boolean));
+const BROAD_N={};for(const [k,v] of Object.entries(BROAD)){const ks=new Set([nsp(nrm(k))]);for(const g of SYN_N)if(g.some(x=>nsp(x)===nsp(nrm(k))))g.forEach(x=>ks.add(nsp(x)));for(const kk of ks)BROAD_N[kk]=(BROAD_N[kk]||[]).concat(v.map(nrm));}
+const allowed=t=>{const k=!isLatin(t);const L=k?jamo(t).length:t.length;return k?(L>=6?1:0):(L>=8?2:L>=4?1:0);};
+// 비교용 형태: 한글은 자모, 영어는 그대로
+const form=t=>isLatin(t)?t:jamo(t);
+function fuzzyEq(a,b){const m=allowed(a);if(!m)return false;if(isLatin(a)!==isLatin(b))return false;return lev(form(a),form(b),m)<=m;}
+// 검색어 한 조각 → 같은 뜻으로 볼 단어 목록
+function expand(tok){const out=new Set([tok]);let fuzzy=false;const t=nsp(tok);
+  const add=w=>{for(const g of SYN_N)if(g.some(x=>nsp(x)===nsp(w)))g.forEach(x=>out.add(x));out.add(w);};
+  add(tok);
+  if(out.size===1){for(const g of SYN_N){if(g.some(w=>nsp(w).length>=2&&fuzzyEq(t,nsp(w)))){g.forEach(w=>out.add(w));fuzzy=true;}}}
+  for(const w of [...out]){const b=BROAD_N[nsp(w)];if(b)b.forEach(add);}
+  return {terms:[...out],fuzzy};}
+function hasTerm(h,term,strict){ // h = {sp:'단어 단어', ns:'단어단어', words:[...]}
+  if(isLatin(term)){const e=term.replace(/[&]/g,'\\&');
+    // 영어는 단어 첫머리부터 맞아야 함 (tide가 peptides에 걸리지 않게)
+    return new RegExp('(^| )'+e+(nsp(term).length<=3?'(s|es)?( |$)':'')).test(h.sp)||(term.includes(' ')&&h.ns.includes(nsp(term)));}
+  // 같은 뜻으로 넓힌 한국어는 단어 첫머리부터 (타이드가 펩타이드에 걸리지 않게)
+  if(strict)return (' '+h.sp).includes(' '+term);
+  return h.sp.includes(term)||h.ns.includes(nsp(term));}
+function fuzzyHit(h,tok){const m=allowed(tok);if(!m)return false;
+  if(isLatin(tok)){return h.words.some(w=>isLatin(w)&&(lev(tok,w,m)<=m||(w.length>tok.length&&lev(tok,w.slice(0,tok.length),m)<=m)));}
+  const q=jamo(nsp(tok)),hj=h.jm,L=q.length;
+  for(let i=0;i+L-1<=hj.length;i++)for(const d of [-1,0,1]){const s=hj.substr(i,L+d);if(s.length>=L-1&&lev(q,s,m)<=m)return true;}
+  return false;}
+function makeQuery(raw){const q=nrm(raw);if(!q)return null;
+  // 전체가 사전 단어(예: water bottle)면 한 덩어리로
+  const whole=SYN_N.some(g=>g.some(w=>nsp(w)===nsp(q)));
+  const toks=whole?[q]:q.split(' ').filter(Boolean);
+  return toks.map(t=>({tok:t,...expand(t)}));}
+const hayCache=new WeakMap();
+function hay(d){let h=hayCache.get(d);if(h)return h;
+  const sp=nrm([d.title,d.title_ko,d.ko,d.brand,d.code].filter(Boolean).join(' '));
+  h={sp,ns:nsp(sp),words:sp.split(' '),jm:jamo(nsp(sp))};hayCache.set(d,h);return h;}
+// 0 = 안 맞음, 3 = 그대로 일치, 2 = 같은 뜻 단어, 1 = 오타 허용
+function matchScore(d,Q){const h=hay(d);let worst=3;
+  for(const p of Q){let s=0;
+    if(hasTerm(h,p.tok))s=3;
+    else if(p.terms.some(t=>t!==p.tok&&hasTerm(h,t,true)))s=p.fuzzy?1:2;
+    else if(fuzzyHit(h,p.tok))s=1;
+    if(!s)return 0;worst=Math.min(worst,s);}
+  return worst;}
+
 function render(){
-  const t=T[lang],q=$('#q').value.trim().toLowerCase();
+  const t=T[lang],Q=makeQuery($('#q').value),rel=new Map();
   const live=DATA.deals.filter(d=>d.ok!==false);
   let list=live.filter(d=>{
     if(savedOnly&&!saved.has(d.asin))return false;
     if(cat!=='all'){const c=d.cat||d.cat_guess;const cc=(c==='kbeauty'||c==='beauty_any')?'beauty':c;if(cc!==cat)return false;}
     if(tab==='code'&&!d.code)return false;
-    if(q&&!(d.title+' '+(d.title_ko||'')).toLowerCase().includes(q))return false;
+    if(Q){const r=matchScore(d,Q);if(!r)return false;rel.set(d,r);}
     return true;});
   const s=$('#sort').value;
   const score=d=>(d.pick?1000:0)+((d.rating||4.2)-3.5)*Math.log10((d.reviews||30)+10)*3+(d.discount||0)/15+(d.code?2:0);
-  list.sort((a,b)=>s==='best'?score(b)-score(a):s==='pct'?(b.discount||0)-(a.discount||0):s==='low'?(a.price??1e9)-(b.price??1e9):(b.price_at||b.posted)-(a.price_at||a.posted));
+  list.sort((a,b)=>(Q?(rel.get(b)-rel.get(a)):0)||(s==='best'?score(b)-score(a):s==='pct'?(b.discount||0)-(a.discount||0):s==='low'?(a.price??1e9)-(b.price??1e9):(b.price_at||b.posted)-(a.price_at||a.posted)));
   $('#grid').innerHTML=list.slice(0,shown).map(d=>card(d,t)).join('');
   $('#more').hidden=list.length<=shown; $('#more').textContent=`${t.more} (${list.length-shown})`;
   $('#empty').hidden=list.length>0; $('#empty').textContent=t.empty;
