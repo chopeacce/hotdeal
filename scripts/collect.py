@@ -46,6 +46,16 @@ for _q in ["skincare", "korean skincare", "cosrx", "sunscreen", "serum", "makeup
            "kitchen", "home", "storage", "bedding", "cleaning"]:
     FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q + " amazon")
                   + "&searcharea=deals&searchin=first&sort=newest&rss=1&page=1"))
+CORE_FEEDS = len(FEEDS)
+ROTATE_FEEDS = []
+for _cat_q in (amazon_search.KBEAUTY_QUERIES + amazon_search.FASHION_QUERIES
+               + amazon_search.LIVING_QUERIES + amazon_search.FOOD_QUERIES):
+    ROTATE_FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_cat_q)
+                         + "&searcharea=deals&searchin=first&sort=newest&rss=1"))
+for _q in ["amazon", "promo code", "code", "coupon code"]:
+    for _p in range(4, 11):
+        ROTATE_FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
+                             + f"&searcharea=deals&searchin=first&sort=newest&rss=1&page={_p}"))
 for _q in ["promo code", "code"]:
     for _p in (1, 2):
         FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
@@ -82,7 +92,7 @@ def fetch(url):
 
 LOG = []
 MISSED = []
-RESOLVE_BUDGET = [250]
+RESOLVE_BUDGET = [400]
 RUN_START = time.time()   # 한 번 실행에 이동 링크를 따라가는 최대 횟수
 RESOLVE_CACHE = {}
 
@@ -101,7 +111,7 @@ def follow(url):
         return f"amazon.com/dp/{LINK_ASIN[key]}" if LINK_ASIN[key] else ""
     if url in RESOLVE_CACHE:
         return RESOLVE_CACHE[url]
-    if RESOLVE_BUDGET[0] <= 0 or time.time() - RUN_START > 4 * 60:  # 링크 추적은 최대 4분
+    if RESOLVE_BUDGET[0] <= 0 or time.time() - RUN_START > 5 * 60:  # 링크 추적은 최대 5분
         return ""
     RESOLVE_BUDGET[0] -= 1
     final = ""
@@ -463,8 +473,16 @@ def main():
         except Exception:
             pass
 
+    try:
+        st0 = json.load(open(STATE_FILE, encoding="utf-8"))
+    except Exception:
+        st0 = {}
+    rp = st0.get("feed_pos", 0) % max(1, len(ROTATE_FEEDS))
+    pick = [ROTATE_FEEDS[(rp + i) % len(ROTATE_FEEDS)] for i in range(min(45, len(ROTATE_FEEDS)))]
+    st0["feed_pos"] = (rp + len(pick)) % max(1, len(ROTATE_FEEDS))
+    json.dump(st0, open(STATE_FILE, "w", encoding="utf-8"))
     found = {}
-    for source, url in FEEDS:
+    for source, url in FEEDS + pick:
         try:
             root = ET.fromstring(fetch(url))
         except Exception as e:
@@ -538,11 +556,12 @@ def main():
     for d in deals:
         o = old.get(d["asin"], {})
         for k in ("rating", "reviews", "checked_at", "amz_price", "list_price", "list_kind", "amz_image", "cat",
-                  "title_ko", "feed_price", "feed_pct", "brand", "good"):
+                  "title_ko", "feed_price", "feed_pct", "feed_orig", "brand", "good"):
             if o.get(k) is not None and d.get(k) is None and (k != "title_ko" or o.get("title") == d["title"]):
                 d[k] = o[k]
         d.setdefault("feed_price", d.get("price"))
         d.setdefault("feed_pct", d.get("discount"))
+        d.setdefault("feed_orig", d.get("original"))
 
     # 아마존 상품 페이지에서 지금 가격, 정가, 별점, 리뷰 수, 큰 사진을 확인한다 (하루에 한 번씩 다시 확인)
     t0, got = time.time(), 0
@@ -593,16 +612,26 @@ def main():
     # 가격 정하기: 정가(할인 전)와 할인 적용가를 둘 다 정확히 보여준다
     for d in deals:
         d["ok"], d["why"] = False, ""
+        d.pop("price_basis", None)
         if d.get("amz_image"):
             d["image"] = d["amz_image"]
         amz = d.get("amz_price")
-        if not d.get("checked_at"):
+        if (not d.get("checked_at") or not amz) and not d.get("watch"):
+            # 아마존 확인 전이면 딜 글에 적힌 가격(정가, 할인가)을 그대로 쓴다. 글 올라온 시각 기준.
+            fp, fo = d.get("feed_price"), d.get("feed_orig")
+            if not fp or not fo or fp >= fo:
+                d["why"] = "딜 글에 정가/할인가 없음"
+                continue
+            orig, final = fo, fp
+            d["kind"] = "list"
+            d["price_basis"] = "post"
+        elif not d.get("checked_at"):
             d["why"] = "아직 확인 전"
             continue
-        if not amz:
+        elif not amz:
             d["why"] = "아마존 가격 없음"
             continue
-        if d.get("code"):
+        elif d.get("code"):
             orig = amz  # 코드는 지금 아마존 가격에 적용되니까 지금 가격이 할인 전 가격
             fp, fpct = d.get("feed_price"), d.get("feed_pct")
             if fp and fp < amz:
@@ -631,11 +660,11 @@ def main():
         if not d.get("code") and d["kind"] == "list" and pct > 50 and (d.get("reviews") or 0) < 300:
             d["why"] = "정가 부풀리기 의심"
             continue
-        if not d.get("rating") or d["rating"] < 4.0 or (d.get("reviews") or 0) < 50:
+        if d.get("rating") is not None and (d["rating"] < 4.0 or (d.get("reviews") or 0) < 50):
             d["why"] = "별점 4.0 미만 또는 리뷰 50개 미만"
             continue
         d["ok"] = True
-        d["price_at"] = d["checked_at"]
+        d["price_at"] = d["posted"] if d.get("price_basis") == "post" else d["checked_at"]
         if d.get("watch"):
             d["posted"] = d["checked_at"]
     deals = [d for d in deals if not d.get("watch") or (d.get("ok") and d.get("title"))]
