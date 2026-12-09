@@ -463,7 +463,7 @@ def insta_deals(old):
             continue
         prev = dict(old.get(asin, {}))
         info = {}
-        if now - (prev.get("checked_at") or 0) > 8 * 3600:
+        if now - (prev.get("checked_at") or 0) > 4 * 3600:
             info = amazon_page(asin)
             if not info.get("blocked"):
                 prev.update({"checked_at": int(now), "amz_price": info.get("price"), "list_price": info.get("list_price"),
@@ -480,7 +480,7 @@ def insta_deals(old):
             "cat": prev.get("cat"), "good": True, "price": price if pct else None, "original": orig if pct else None,
             "discount": pct or None, "kind": prev.get("list_kind") or "list", "code": None, "clip": False,
             "source": "미쿡집 인스타템", "pick": True, "insta": True, "order": 100 + n, "ok": pct >= 5,
-            "why": "" if pct >= 5 else "지금은 할인 아님", "checked_at": prev.get("checked_at"), "price_at": prev.get("checked_at"),
+            "why": "" if pct >= 5 else ("지금은 할인 아님" if prev.get("checked_at") else "인스타템 확인 대기"), "checked_at": prev.get("checked_at"), "price_at": prev.get("checked_at"),
             "posted": int(now), "image": prev.get("image"), "rating": prev.get("rating"), "reviews": prev.get("reviews"),
             "amz_price": prev.get("amz_price"), "list_price": prev.get("list_price"), "list_kind": prev.get("list_kind"),
             "url": f"https://www.amazon.com/dp/{asin}?tag={TAG}",
@@ -703,8 +703,13 @@ def main():
                  "cat": w.get("cat"), "posted": int(now), "url": f"https://www.amazon.com/dp/{a}?tag={TAG}"}
             deals.append(d)
             by_asin[a] = d
-    todo = sorted([d for d in deals if now - (d.get("checked_at") or 0) > (8 if d.get("watch") else 20) * 3600],
-                  key=lambda d: (d["asin"] not in PREFETCH, bool(d.get("watch")), d.get("cat") not in ("beauty_any", "kbeauty"), d.get("checked_at") or 0))[:2500]
+    def _due(d):  # 사이트에 보이는 딜은 2시간마다 가격을 다시 확인해서 바뀐 가격을 반영한다
+        age = now - (d.get("checked_at") or 0)
+        if d.get("ok"):
+            return age > 2 * 3600
+        return age > (8 if d.get("watch") else 20) * 3600
+    todo = sorted([d for d in deals if _due(d)],
+                  key=lambda d: (not d.get("ok"), d["asin"] not in PREFETCH, bool(d.get("watch")), d.get("cat") not in ("beauty_any", "kbeauty"), d.get("checked_at") or 0))[:2500]
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=6) as ex:  # 여러 상품을 동시에 확인해서 빨리 끝낸다
         pre = [d for d in todo if d["asin"] in PREFETCH]
