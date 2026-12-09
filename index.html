@@ -235,9 +235,10 @@ const saved=new Set(store.get('saved',[]));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>n==null?'':'$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const amzImg=a=>`https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(a)}&Format=_SL500_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=mikookzip-20`;
 const asinImg=a=>`https://images-na.ssl-images-amazon.com/images/P/${encodeURIComponent(a)}.01._SCLZZZZZZZ_SX500_.jpg`;
 const ph='<span class="ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span>';
-window.imgFail=el=>{const fb=el.dataset.fb;if(fb){el.dataset.fb='';el.src=fb;return;}el.outerHTML=ph;};
+window.imgFail=el=>{const fb=el.dataset.fb;if(fb){el.dataset.fb=el.dataset.fb2||'';el.dataset.fb2='';el.src=fb;return;}el.outerHTML=ph;};
 const star='<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>';
 const heartSvg='<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
 
@@ -247,7 +248,7 @@ function card(d,t){
   const origLabel=d.kind==='code'?t.cur:d.kind==='typical'?t.typ:t.list;
   return `<article class="card">
     <a class="thumb" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">
-      <img src="${esc(d.image||asinImg(d.asin))}" data-fb="${d.image?asinImg(d.asin):''}" alt="" loading="lazy" onerror="imgFail(this)" onload="if(this.naturalWidth<10)imgFail(this)">
+      <img src="${esc(d.image||asinImg(d.asin))}" data-fb="${d.image?asinImg(d.asin):amzImg(d.asin)}" data-fb2="${d.image?amzImg(d.asin):''}" alt="" loading="lazy" onerror="imgFail(this)" onload="if(this.naturalWidth<10)imgFail(this)">
     </a>
     <div class="badges">${d.insta?`<span class="bdg pick">${lang==='ko'?'인스타 소개템':'As seen on IG'}</span>`:d.pick?'<span class="bdg pick">PICK</span>':''}${d.code?`<span class="bdg">${lang==='ko'?'코드':'CODE'}</span>`:''}</div>
     <button class="heart ${saved.has(d.asin)?'on':''}" data-save="${esc(d.asin)}" aria-label="찜">${heartSvg}</button>
