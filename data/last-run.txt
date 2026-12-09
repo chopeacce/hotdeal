@@ -1,17 +1,32 @@
 [Slickdeals] 글 25개
-링크추적 709041자, 아마존 23개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20501724-magic-the-gathering-secret
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+링크추적 633999자, 아마존 29개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20494107-6-5-oz-betty-crocker-pizza
+링크추적 673195자, 아마존 9개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20494380-lego-minifigures-100-piece
+링크추적 570769자, 아마존 26개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20459859-19-99-thermalright-tl-m12q
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
-링크추적 547826자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502969-fellowes-breyta-xl-mousepa
-[Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+링크추적 552180자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503050-18-x-12-vusign-magnetic-dr
+링크추적 556176자, 아마존 24개 ['amazon.com/dp/B072L77...gToDp&amp;th=1', 'amazon.com/dp/B072L77...gToDp&amp;th=1']: https://slickdeals.net/f/20503029-club-snack-stacks-crackers
+링크추적 568519자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503014-5-tneltueb-artificial-drac
+링크추적 545132자, 아마존 19개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503011-40-oz-stanley-quencher-h2-
+링크추적 559962자, 아마존 39개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503008-samsung-galaxy-watch9-seri
+링크추적 562681자, 아마존 41개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503002-select-prime-accounts-800-
+링크추적 552407자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502984-educational-insights-geosa
+링크추적 547861자, 아마존 20개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502981-girl-in-red-beginnings-red
+링크추적 551571자, 아마존 0개 []: https://slickdeals.net/f/20502978-amazon-basics-usb-c-wired-
+링크추적 567952자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502975-mounting-dream-full-motion
+[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
+링크추적 실패 RemoteDisconnected: https://www.dealnews.com/products/Lavazza/Lavazza-Gran-Riserva-Filtro-
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 3개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 1개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+링크추적 624410자, 아마존 82개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502285-4-piece-neutrogena-hydro-b
+링크추적 568383자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20501835-prime-12-in-1-workpro-adju
+링크추적 613116자, 아마존 49개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20501325-6-port-wavlink-usb-c-hub-f
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -43,7 +58,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
@@ -57,34 +72,19 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
-[Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
-[Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
-[Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
-사진 B000J5DE2M: 성공
-사진 B008RNLIYY: 성공
-사진 B07NY32N38: 성공
-사진 0874845882: 실패
-사진 0815364458: 실패
-번역 실패 (gemini-flash-latest): HTTP Error 503: Service Unavailable
-번역 실패 (gemini-flash-lite-latest): HTTP Error 503: Service Unavailable
-번역 실패 (gemini-flash-latest): The read operation timed out
-번역 실패 (gemini-flash-latest): HTTP Error 503: Service Unavailable
-번역: 106개 새로 번역
+링크추적 564823자, 아마존 43개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502081-3-count-laneige-water-bank
+링크추적 721781자, 아마존 41개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20485800-sns-ac-4-88-or-4-18-8-oz-n
 
 아마존 언급했지만 상품번호 못 찾은 글:
+Slickdeals: Amazon Basics USB-C Wired In-Ear Earbuds w/ Microphone $4.99 | https://slickdeals.net/f/20502978-amazon-basics-usb-c-wired-in-ear-earbuds-w-microphone-4-99-free-shipping-w-prime-or-6-
+DealNews: Lavazza Gran Riserva Filtro Whole Bean Coffee Dark Roast 2-l | https://www.dealnews.com/products/Lavazza/Lavazza-Gran-Riserva-Filtro-Whole-Bean-Coffee-Dark-Roast-2-2-LB-Bag/259451.htm
+DealNews: Timekettle LiveTalk AI Real-Time Translation Open-Ear Earbud | https://www.dealnews.com/products/Timekettle/Timekettle-Live-Talk-AI-Real-Time-Translation-Open-Ear-Earbuds/569555.html?
 DealNews: Jonathan Adler Cheval Coaster Set for $60 + free shipping w/ | https://www.dealnews.com/Jonathan-Adler-Cheval-Coaster-Set-for-60-free-shipping-w-Prime/22478040.html?iref=rss
 DealNews: Hygge Games I Should Have Known That Trivia Game for $10 + f | https://www.dealnews.com/Hygge-Games-I-Should-Have-Known-That-Trivia-Game-for-10-free-shipping-w-Prime/22477940.html?ire
 DealNews: Nespresso Vertuo Pop+ Coffee & Espresso Maker by Breville fo | https://www.dealnews.com/Nespresso-Vertuo-Pop-Coffee-Espresso-Maker-by-Breville-for-99-free-shipping-w-Prime/22477923.ht
-DealNews: Timekettle LiveTalk AI Real-Time Translation Open-Ear Earbud | https://www.dealnews.com/products/Timekettle/Timekettle-Live-Talk-AI-Real-Time-Translation-Open-Ear-Earbuds/569555.html?
 Slickdeals: $7.99: Amazon Basics 65W Fast Charging USB-C Nano GaN Wall C | https://slickdeals.net/f/20502570-7-99-amazon-basics-65w-fast-charging-usb-c-nano-gan-wall-charger-white-at-woot?utm_sou
 Slickdeals: Levoit Superior Nook Evaporative Humidifier, Mist-Free, Tap- | https://slickdeals.net/f/20484249-levoit-superior-nook-evaporative-humidifier-mist-free-tap-water-friendly-3l-30h-runtim
-Slickdeals: $194.99: [NEW] Philips Baristina Espresso Machine+Milk Froth | https://slickdeals.net/f/20502678-194-99-new-philips-baristina-espresso-machine-milk-frother-bundle-black-bar303-60-at-w
-Slickdeals: $499.99: [NEW] PHILIPS 4400 Series Fully Automatic Espresso  | https://slickdeals.net/f/20502645-499-99-new-philips-4400-series-fully-automatic-espresso-machine-ep4444-90-at-woot?utm_
