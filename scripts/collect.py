@@ -460,8 +460,15 @@ def my_deals(old):
             "order": n,
             "posted": int(time.time()),
             "url": f"https://www.amazon.com/dp/{asin}?tag={TAG}",
-            "image": info.get("image") or prev.get("image"),
+            "image": info.get("image") or (parts[4] if len(parts) > 4 and parts[4].startswith("http") else None) or prev.get("image"),
         })
+        # 직접 적은 가격(정가/할인가)과 사진 주소가 있으면 그걸 쓴다: 링크 | 코드 | 이름 | 정가/할인가 | 사진주소
+        if len(parts) > 3 and parts[3]:
+            nums = [money(x) for x in re.findall(r"[\d,]+(?:\.\d+)?", parts[3])]
+            if len(nums) >= 2 and nums[1] < nums[0]:
+                out[-1].update({"original": nums[0], "price": nums[1], "discount": round((1 - nums[1] / nums[0]) * 100), "kind": "list"})
+            elif nums:
+                out[-1]["price"] = nums[0]
     LOG.append(f"[PICK] 내 추천 딜 {len(out)}개")
     return out
 
