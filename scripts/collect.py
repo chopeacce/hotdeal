@@ -60,7 +60,7 @@ for _q in ["promo code", "code"]:
     for _p in (1, 2):
         FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
                       + f"&forumchoice%5B%5D=9&searchin=first&sort=newest&rss=1&page={_p}"))
-CODE_DAYS = 7               # 할인코드 딜은 7일까지 보여준다 (가격은 24시간 지나면 숨김)
+CODE_DAYS = 3               # 할인코드 딜은 7일까지 보여준다 (가격은 24시간 지나면 숨김)
 # 미국 인기 딜 블로그들 (유명 브랜드 아마존 딜과 할인코드가 많음)
 BLOG_FEEDS = [
     ("Hip2Save", "https://hip2save.com/feed/"),
@@ -420,7 +420,7 @@ def my_deals(old):
         out.append({
             "asin": asin,
             "title": info.get("title") or prev.get("title") or (parts[2] if len(parts) > 2 and parts[2] else f"Amazon {asin}"),
-            "title_ko": prev.get("title_ko") if prev.get("title") == info.get("title") else None,
+            "title_ko": (prev.get("title_ko") if prev.get("title") == info.get("title") else None) or (parts[2] if len(parts) > 2 and parts[2] else None),
             "note": parts[2] if len(parts) > 2 else "",
             "price": info.get("price"),
             "original": None,
@@ -440,6 +440,53 @@ def my_deals(old):
     LOG.append(f"[PICK] 내 추천 딜 {len(out)}개")
     return out
 
+
+
+INSTA_FILE = os.path.join(os.path.dirname(__file__), "..", "data", "insta-items.txt")
+
+
+def insta_deals(old):
+    """인스타에 소개한 상품 중 지금 아마존에서 할인 중인 것만 맨 위에 올린다."""
+    out = []
+    if not os.path.exists(INSTA_FILE):
+        return out
+    now = time.time()
+    for n, line in enumerate(open(INSTA_FILE, encoding="utf-8")):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = [p.strip() for p in line.split("|")]
+        key = "short:" + parts[0]
+        asin = LINK_ASIN.get(key) or find_asin(resolve(parts[0]))
+        LINK_ASIN[key] = asin or ""
+        if not asin:
+            continue
+        prev = dict(old.get(asin, {}))
+        info = {}
+        if now - (prev.get("checked_at") or 0) > 8 * 3600:
+            info = amazon_page(asin)
+            if not info.get("blocked"):
+                prev.update({"checked_at": int(now), "amz_price": info.get("price"), "list_price": info.get("list_price"),
+                             "list_kind": info.get("list_kind"), "rating": info.get("rating"), "reviews": info.get("reviews")})
+                if info.get("title"):
+                    prev["title"] = info["title"]
+                if info.get("image"):
+                    prev["image"] = info["image"]
+        price, orig = prev.get("amz_price"), prev.get("list_price")
+        pct = round((1 - price / orig) * 100) if price and orig and orig > price else 0
+        name = parts[1] if len(parts) > 1 and parts[1] else ""
+        out.append({
+            "asin": asin, "title": prev.get("title") or name or f"Amazon {asin}", "title_ko": name or prev.get("title_ko"),
+            "cat": prev.get("cat"), "good": True, "price": price if pct else None, "original": orig if pct else None,
+            "discount": pct or None, "kind": prev.get("list_kind") or "list", "code": None, "clip": False,
+            "source": "미쿡집 인스타템", "pick": True, "insta": True, "order": 100 + n, "ok": pct >= 5,
+            "why": "" if pct >= 5 else "지금은 할인 아님", "checked_at": prev.get("checked_at"), "price_at": prev.get("checked_at"),
+            "posted": int(now), "image": prev.get("image"), "rating": prev.get("rating"), "reviews": prev.get("reviews"),
+            "amz_price": prev.get("amz_price"), "list_price": prev.get("list_price"), "list_kind": prev.get("list_kind"),
+            "url": f"https://www.amazon.com/dp/{asin}?tag={TAG}",
+        })
+    LOG.append(f"[인스타템] {len(out)}개 중 지금 할인 중 {sum(1 for d in out if d['ok'])}개")
+    return out
 
 GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 
@@ -756,6 +803,7 @@ def main():
     json.dump(state, open(STATE_FILE, "w", encoding="utf-8"))
 
     picks = my_deals(old)
+    picks += [d for d in insta_deals(old) if d["asin"] not in {p["asin"] for p in picks}]
     pick_asins = {p["asin"] for p in picks}
     deals = picks + [d for d in deals if d["asin"] not in pick_asins]
     translate_titles(deals)
@@ -780,6 +828,28 @@ def main():
             d["ok"], d["why"] = False, "트렌디하지 않은 패션"
         elif c == "living" and d.get("source") != "Amazon" and (d.get("reviews") or 0) < 500:
             d["ok"], d["why"] = False, "인기 생활템 아님"
+    # 같은 상품이 용량·색상만 다르게 여러 번 올라오면 하나만 남긴다
+    def _key(d):
+        t = re.sub(r"[^a-z ]", " ", (d.get("title") or "").lower())
+        words = [w for w in t.split() if len(w) > 2 and w not in {"pack", "count", "with", "for", "and", "the", "size", "new", "set", "women", "men"}]
+        return " ".join(words[:4])
+    best = {}
+    for d in deals:
+        if not d.get("ok") or d.get("pick"):
+            continue
+        k = _key(d)
+        if not k:
+            continue
+        sc = (bool(d.get("code")), d.get("discount") or 0, d.get("reviews") or 0)
+        if k in best:
+            o = best[k]
+            if sc > (bool(o.get("code")), o.get("discount") or 0, o.get("reviews") or 0):
+                o["ok"], o["why"] = False, "중복"
+                best[k] = d
+            else:
+                d["ok"], d["why"] = False, "중복"
+        else:
+            best[k] = d
     LOG.append("사이트에 보이는 딜: " + str(sum(1 for d in deals if d.get("ok"))))
     LOG.append("빠진 이유: " + json.dumps(collections.Counter(d.get("why") for d in deals if not d.get("ok")), ensure_ascii=False))
 

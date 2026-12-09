@@ -249,7 +249,7 @@ function card(d,t){
     <a class="thumb" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">
       <img src="${esc(d.image||asinImg(d.asin))}" data-fb="${d.image?asinImg(d.asin):''}" alt="" loading="lazy" onerror="imgFail(this)" onload="if(this.naturalWidth<10)imgFail(this)">
     </a>
-    <div class="badges">${d.pick?'<span class="bdg pick">PICK</span>':''}${d.code?`<span class="bdg">${lang==='ko'?'코드':'CODE'}</span>`:''}</div>
+    <div class="badges">${d.insta?`<span class="bdg pick">${lang==='ko'?'인스타 소개템':'As seen on IG'}</span>`:d.pick?'<span class="bdg pick">PICK</span>':''}${d.code?`<span class="bdg">${lang==='ko'?'코드':'CODE'}</span>`:''}</div>
     <button class="heart ${saved.has(d.asin)?'on':''}" data-save="${esc(d.asin)}" aria-label="찜">${heartSvg}</button>
     <div class="body">
       <a class="name" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener" title="${esc(d.title)}">${esc(name)}</a>

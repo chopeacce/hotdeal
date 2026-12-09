@@ -1,0 +1,40 @@
+# 인스타에 소개한 상품 목록이에요. 아마존에서 지금 할인 중일 때만 사이트 맨 위에 "인스타 소개템"으로 떠요.
+# 형식: 아마존 링크 | 상품 이름(한국어)
+https://link.amazon/B02B0boxU | 기능성 커피 파우더 (고카페인)
+https://link.amazon/B0fGzy7Zf | 기능성 커피 파우더 (마일드)
+https://link.amazon/B0azc01wT | 바닐라 맛 프로틴 커피 파우더
+https://link.amazon/B0fRua6xF | 페퍼민트 모카 프로틴 커피
+https://link.amazon/B04fImd8H | 콜라겐 펩타이드 파우더
+https://link.amazon/B06xoW9V1 | 문어 괄사
+https://link.amazon/B0ix1kGOn | Dove 바디 스크럽
+https://link.amazon/B00o2tS57 | Goshi 때수건
+https://link.amazon/B04qCXV49 | Dr. Teal's 버블배스
+https://link.amazon/B0ds2SsF6 | Dr. Teal's 엡솜 배스솔트
+https://link.amazon/B07akLGzd | 아비브 클레이 팩
+https://link.amazon/B0iJOLMWA | 스와플
+https://link.amazon/B06J5Cxff | NYX 버터 글로스 (05 크림브륄레)
+https://link.amazon/B0hTnoK5K | Lansinoh 립밤
+https://link.amazon/B09YiBYwe | Maybelline 화잘먹 세럼
+https://link.amazon/B08uJxYv4 | PanOxyl 여드름 클렌저
+https://link.amazon/B08a9fm43 | Clairol 뿌리 염색약
+https://link.amazon/B07301T76 | Ritz 초코 퍼지
+https://a.co/d/0eBm2uQF | 칙필레 감자칩
+https://link.amazon/B07ZgNm4J | Old Trapper 육포 (후추맛)
+https://link.amazon/B0edBNiQO | Old Trapper 육포 (매운맛)
+https://link.amazon/B0085BWan | Tru Fru 동결건조 초콜릿
+https://link.amazon/B0j7zoAow | 프로틴 저당 도넛
+https://link.amazon/B0e4thgZo | Skittles 사워 와일드베리
+https://link.amazon/B0h5mO956 | Wiley Wallaby 감초젤리
+https://link.amazon/B09YXElqO | 동결건조 M&M
+https://link.amazon/B00VF9DJQ | 로레알 글로션
+https://link.amazon/B096uNe22 | 로레알 립 틴트
+https://link.amazon/B056DWIzO | NYX 버터 글로스 (버터스카치)
+https://link.amazon/B067Q67QJ | Airspun 파우더
+https://link.amazon/B0f1sHo8K | 골드피쉬 핫버팔로
+https://link.amazon/B0aapYwx8 | Tony's 초코볼 초콜릿
+https://link.amazon/B089thev2 | Trolli 매운 젤리
+https://link.amazon/B06knDcLy | Cheez-It 버라이어티 팩
+https://link.amazon/B07ccwFsz | Slim Jim 미트 스낵 스틱
+https://link.amazon/B0dAPGElA | 에센스 파운데이션
+https://link.amazon/B05orS5q2 | 화잘먹 깐달걀 프라이머
+https://link.amazon/B0fETmlV6 | 리퀴드 브론저 쉐딩
