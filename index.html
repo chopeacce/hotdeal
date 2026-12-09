@@ -31,6 +31,7 @@
   .sp{flex:1}
   .ibtn{width:36px;height:38px;border:0;background:none;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;color:var(--sub);position:relative}
   .ibtn:hover{background:var(--bg)}
+  .ibtn[hidden]{display:none}
   .ibtn.on{color:var(--red)}
   .ibtn .cnt{position:absolute;top:3px;right:2px;min-width:16px;height:16px;border-radius:8px;background:var(--red);color:#fff;font-size:10px;font-weight:700;line-height:16px;padding:0 4px}
   .ibtn .cnt:empty,.ibtn .cnt[data-n="0"]{display:none}
@@ -47,6 +48,9 @@
     <div class="top">
       <a class="logo" href="./">미쿡집핫딜<small>US Amazon</small></a>
       <div class="sp"></div>
+      <button class="ibtn acct" id="acctBtn" aria-label="로그인" hidden>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"/></svg>
+      </button>
       <button class="ibtn" id="savedBtn" aria-label="찜한 딜">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
         <span class="cnt" id="savedCount"></span>
@@ -184,15 +188,40 @@
       <option value="low" data-i18n="oLow"></option>
     </select>
   </div>
+  <div id="savedBar"></div>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" hidden></div>
   <button class="more" id="more" hidden></button>
 </main>
 
 <style>
+  .ibtn.acct .av{width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .ibtn.acct .av img{width:100%;height:100%;object-fit:cover}
+  .sheet{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+  .sheet[hidden]{display:none}
+  .sheet-bg{position:absolute;inset:0;background:rgba(15,23,42,.45)}
+  .sheet-box{position:relative;background:#fff;width:100%;max-width:480px;border-radius:18px 18px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(0,0,0,.12)}
+  @media(min-width:600px){.sheet{align-items:center}.sheet-box{border-radius:18px}}
+  .sheet-box h3{margin:0 0 6px;font-size:18px}
+  .sheet-box p{margin:0 0 14px;color:var(--sub);font-size:14px;line-height:1.6}
+  .sheet-box .x{position:absolute;top:12px;right:12px;border:0;background:none;font-size:22px;color:var(--mute);width:36px;height:36px}
+  .gbtn{width:100%;height:48px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--ink,#111)}
+  .gbtn:hover{background:var(--bg)}
+  .sbtn{width:100%;height:44px;border:0;border-radius:12px;background:var(--bg);font:inherit;font-size:14px;font-weight:700;color:var(--sub);margin-top:8px}
+  .sbtn.danger{color:var(--red);background:none}
+  .sheet-box .small{font-size:12px;color:var(--mute);margin-top:12px;line-height:1.6}
+  .sheet-box .small a{color:var(--mute)}
+  .who{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .who .av{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .who .av img{width:100%;height:100%;object-fit:cover}
+  .card.ended .thumb img{opacity:.55;filter:grayscale(.4)}
+  .ended-note{font-size:12.5px;color:var(--mute);background:var(--bg);border-radius:8px;padding:7px 9px;margin:6px 0 8px;line-height:1.5}
+  .savedbar{background:#eef7ff;border:1px solid #cfe6ff;color:#0a5fa8;border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.55;margin:0 0 12px}
+  .savedbar button{border:0;background:none;color:var(--blue);font:inherit;font-weight:800;padding:0;text-decoration:underline}
   footer{background:#fff;border-top:1px solid var(--line);padding:22px 0 36px;color:var(--mute);font-size:12px;line-height:1.7}
   footer b{color:var(--sub)}
-  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:rgba(27,29,33,.94);color:#fff;padding:11px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;white-space:nowrap}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:rgba(27,29,33,.94);color:#fff;padding:11px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;max-width:92vw;white-space:normal;text-align:center}
+  .toast.tap{pointer-events:auto;cursor:pointer}
   .toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
 <footer>
@@ -201,9 +230,11 @@
     <div data-i18n="foot1"></div>
     <div>As an Amazon Associate I earn from qualifying purchases.</div>
     <div data-i18n="foot2"></div>
+    <div><a href="privacy.html" style="color:inherit" data-i18n="privacy"></a></div>
   </div>
 </footer>
 <div class="toast" id="toast"></div>
+<div class="sheet" id="sheet" hidden><div class="sheet-bg" data-close></div><div class="sheet-box"><button class="x" data-close aria-label="닫기">×</button><div id="sheetBody"></div></div></div>
 
 <script>
 {
@@ -218,7 +249,15 @@ const T = {
       cur:'현재가',list:'정가',typ:'평소가',withCode:'코드 적용가',dealP:'딜 가격',asOf:'기준',upd:'업데이트',more:'더 보기',
       empty:'조건에 맞는 딜이 아직 없어요. 15분마다 새로 채워져요.',
       foot1:'공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 표시된 시각 기준이며 언제든 바뀔 수 있어요.',
-      foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.'},
+      foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.',
+      privacy:'개인정보 처리방침',noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
+      savedOn:n=>`찜한 상품 ${n}개가 지금 할인 중이에요!`,savedNew:n=>`찜한 상품 ${n}개가 새로 할인 중이에요! 눌러서 보기`,
+      savedHint:'로그인하면 폰·컴퓨터 어디서든 찜 목록이 똑같이 보여요.',login:'로그인',
+      lgT:'로그인하고 찜 목록 저장하기',lgP:'구글 계정으로 로그인하면 찜한 상품이 폰과 컴퓨터 어디서든 똑같이 보여요. 찜한 상품이 할인하면 사이트에 들어왔을 때 바로 알려드려요.',
+      lgG:'Google로 계속하기',lgS:'로그인하면 개인정보 처리방침에 동의하는 것으로 봐요. 이름·이메일·찜 목록만 저장해요.',
+      inapp:'인스타그램·스레드·카톡 같은 앱 안에서는 구글이 로그인을 막아 두었어요. 오른쪽 위 ⋯ 를 눌러 "외부 브라우저로 열기"(Safari·Chrome)를 선택한 뒤 로그인해 주세요.',copyUrl:'주소 복사하기',urlCopied:'주소를 복사했어요. Safari나 Chrome에 붙여넣어 주세요',
+      me:'내 계정',synced:'찜 목록이 이 계정에 저장되고 있어요.',logout:'로그아웃',del:'계정과 찜 목록 삭제',delQ:'계정과 저장된 찜 목록을 모두 지울까요? 되돌릴 수 없어요.',deleted:'계정을 삭제했어요',
+      loginFail:'로그인하지 못했어요. 잠시 뒤 다시 해 주세요.',welcome:n=>`${n}님, 환영해요! 찜 목록이 저장돼요`},
   en:{q:'Search for a product',b1a:'Amazon promo codes you can use now',b1b:' promo codes',b1c:'Tap a code to copy it',
       b2a:'K-beauty to US favorites',b2b:'Beauty deals',b2c:'Skincare, makeup and hair',
       b3a:'Verified deals only',b3b:'4.0+ stars, 50+ reviews',b3c:'Inflated discounts are filtered out',
@@ -229,11 +268,28 @@ const T = {
       cur:'Now',list:'List',typ:'Typical',withCode:'with code',dealP:'deal price',asOf:'as of',upd:'Updated',more:'Show more',
       empty:'No matching deals yet. New ones arrive every 15 minutes.',
       foot1:'We gather publicly posted deals. Prices and codes are as of the time shown and may change at any time.',
-      foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.'}
+      foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.',
+      privacy:'Privacy policy',noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
+      savedOn:n=>`${n} saved item${n>1?'s are':' is'} on sale now!`,savedNew:n=>`${n} saved item${n>1?'s are':' is'} newly on sale! Tap to see`,
+      savedHint:'Sign in to see the same saved list on your phone and computer.',login:'Sign in',
+      lgT:'Sign in to keep your saved items',lgP:'Sign in with Google to see your saved items on any device. When a saved item goes on sale, we show it as soon as you visit.',
+      lgG:'Continue with Google',lgS:'By signing in you agree to the privacy policy. We store only your name, email and saved items.',
+      inapp:'Google blocks sign-in inside apps like Instagram, Threads and KakaoTalk. Tap ⋯ at the top right, choose "Open in browser" (Safari or Chrome), then sign in.',copyUrl:'Copy link',urlCopied:'Link copied. Paste it into Safari or Chrome',
+      me:'My account',synced:'Your saved items are stored in this account.',logout:'Sign out',del:'Delete account and saved items',delQ:'Delete your account and all saved items? This cannot be undone.',deleted:'Account deleted',
+      loginFail:'Sign-in failed. Please try again shortly.',welcome:n=>`Welcome, ${n}! Your saved items are synced`}
 };
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 let lang=store.get('lang','ko'),tab='all',cat='all',savedOnly=false,shown=40,DATA={deals:[],updated:0};
 const saved=new Set(store.get('saved',[]));
+// 찜한 상품의 이름·사진·링크를 따로 기억해서, 할인이 끝나 목록에서 빠져도 찜 목록에는 남게
+let savedInfo=store.get('savedInfo',{})||{};
+const MAX_SAVED=500;
+function snap(d){return {t:d.title,k:d.title_ko||'',i:d.image||'',u:d.url,c:d.cat||d.cat_guess||'',a:Date.now()};}
+function persistSaved(fromRemote){store.set('saved',[...saved]);store.set('savedInfo',savedInfo);if(!fromRemote&&window.MZ.onLocalChange)window.MZ.onLocalChange();}
+window.MZ={user:null,onLocalChange:null,
+  getLocal:()=>({ids:[...saved],info:savedInfo}),
+  applyRemote(ids,info){saved.clear();(ids||[]).slice(0,MAX_SAVED).forEach(a=>saved.add(a));savedInfo=info||{};persistSaved(true);render();},
+  setUser(u){this.user=u;drawAcct();}};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>n==null?'':'$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -248,6 +304,17 @@ function stamp(ts){const d=new Date(ts*1000),p=n=>String(n).padStart(2,'0');retu
 function card(d,t){
   const name=lang==='ko'&&d.title_ko?d.title_ko:d.title;
   const origLabel=d.kind==='code'?t.cur:d.kind==='typical'?t.typ:t.list;
+  if(d.ended)return `<article class="card ended">
+    <a class="thumb" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">
+      <img src="${esc(d.image||asinImg(d.asin))}" data-fb="${d.image?asinImg(d.asin):amzImg(d.asin)}" data-fb2="${d.image?amzImg(d.asin):''}" alt="" loading="lazy" onerror="imgFail(this)" onload="if(this.naturalWidth<10)imgFail(this)">
+    </a>
+    <button class="heart on" data-save="${esc(d.asin)}" aria-label="찜">${heartSvg}</button>
+    <div class="body">
+      <a class="name" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener" title="${esc(d.title)}">${esc(name)}</a>
+      <div class="ended-note">${t.ended}</div>
+      <a class="buy" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">${t.view}</a>
+    </div>
+  </article>`;
   return `<article class="card">
     <a class="thumb" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">
       <img src="${esc(d.image||asinImg(d.asin))}" data-fb="${d.image?asinImg(d.asin):amzImg(d.asin)}" data-fb2="${d.image?amzImg(d.asin):''}" alt="" loading="lazy" onerror="imgFail(this)" onload="if(this.naturalWidth<10)imgFail(this)">
@@ -440,16 +507,23 @@ function render(){
   const live=DATA.deals.filter(d=>d.ok!==false);
   let list=live.filter(d=>{
     if(savedOnly&&!saved.has(d.asin))return false;
-    if(cat!=='all'){const c=d.cat||d.cat_guess;const cc=(c==='kbeauty'||c==='beauty_any')?'beauty':c;if(cc!==cat)return false;}
+    if(!savedOnly&&cat!=='all'){const c=d.cat||d.cat_guess;const cc=(c==='kbeauty'||c==='beauty_any')?'beauty':c;if(cc!==cat)return false;}
     if(tab==='code'&&!d.code)return false;
     if(Q){const r=matchScore(d,Q);if(!r)return false;rel.set(d,r);}
     return true;});
   const s=$('#sort').value;
   const score=d=>(d.pick?1000:0)+((d.rating||4.2)-3.5)*Math.log10((d.reviews||30)+10)*3+(d.discount||0)/15+(d.code?2:0);
   list.sort((a,b)=>(Q?(rel.get(b)-rel.get(a)):0)||(s==='best'?score(b)-score(a):s==='pct'?(b.discount||0)-(a.discount||0):s==='low'?(a.price??1e9)-(b.price??1e9):(b.price_at||b.posted)-(a.price_at||a.posted)));
+  let bar='';
+  if(savedOnly){const liveIds=new Set(list.map(d=>d.asin));const onSale=list.length;
+    const ended=[...saved].filter(a=>!liveIds.has(a)&&!live.some(d=>d.asin===a)&&savedInfo[a]).map(a=>{const x=savedInfo[a];return {asin:a,title:x.t,title_ko:x.k,image:x.i,url:x.u||`https://www.amazon.com/dp/${a}?tag=mikookzip-20`,cat:x.c,ended:true};})
+      .filter(d=>!Q||matchScore(d,Q));
+    list=list.concat(ended);
+    bar=(onSale?`<div class="savedbar">${t.savedOn(onSale)}</div>`:'')+(!window.MZ.user&&window.MZ.authReady?`<div class="savedbar">${t.savedHint} <button data-login>${t.login}</button></div>`:'');}
   $('#grid').innerHTML=list.slice(0,shown).map(d=>card(d,t)).join('');
+  $('#savedBar').innerHTML=bar;
   $('#more').hidden=list.length<=shown; $('#more').textContent=`${t.more} (${list.length-shown})`;
-  $('#empty').hidden=list.length>0; $('#empty').textContent=t.empty;
+  $('#empty').hidden=list.length>0; $('#empty').textContent=savedOnly&&!saved.size?t.noSaved:t.empty;
   $('#listTitle').innerHTML=t.lt[savedOnly?'saved':cat]+` <span style="color:var(--mute);font-size:14px;font-weight:600">${list.length}</span>`;
   $('#bCodes').textContent=live.filter(d=>d.code).length;
   $('#updated').textContent=DATA.updated?`${t.upd} ${stamp(DATA.updated)}`:'';
@@ -460,7 +534,7 @@ function applyLang(){
   document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t[el.dataset.i18n]);
   $('#q').placeholder=t.q;$('#langBtn').textContent=lang==='ko'?'EN':'한국어';render();
 }
-function toast(m){const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),1800);}
+function toast(m){const el=$('#toast');el.onclick=null;el.classList.remove('tap');el.textContent=m;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),1800);}
 async function copy(x){try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement('textarea');a.value=x;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(T[lang].copied);}
 const CATS=['all','beauty','food','fashion','living','digital'];
 // 지금 보고 있는 카테고리·탭·정렬을 주소(#beauty 등)와 브라우저에 기억해서 새로고침해도 그대로 보이게
@@ -476,11 +550,43 @@ function loadView(){const v=store.get('view',{})||{};const parts=(location.hash|
   document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));
   document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));}
 window.addEventListener('hashchange',()=>{loadView();render();});
+// ===== 로그인·계정 =====
+const INAPP=/Instagram|FBAN|FBAV|Threads|Barcelona|KAKAOTALK|Line\/|NAVER\(inapp|everytimeApp/i.test(navigator.userAgent);
+const gIcon='<svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+const avatar=u=>u.photo?`<img src="${esc(u.photo)}" alt="" referrerpolicy="no-referrer">`:esc((u.name||u.email||'?').trim()[0].toUpperCase());
+function openSheet(html){$('#sheetBody').innerHTML=html;$('#sheet').hidden=false;}
+function closeSheet(){$('#sheet').hidden=true;}
+function openLogin(){const t=T[lang];
+  if(window.MZ.user)return openMe();
+  openSheet(`<h3>${t.lgT}</h3><p>${t.lgP}</p>`+(INAPP?`<p style="color:var(--ink,#111)">${t.inapp}</p><button class="gbtn" id="cpUrl">${t.copyUrl}</button>`:`<button class="gbtn" id="gLogin">${gIcon}${t.lgG}</button>`)+`<div class="small">${t.lgS} <a href="privacy.html">${t.privacy}</a></div>`);
+  const g=$('#gLogin');if(g)g.onclick=async()=>{g.disabled=true;try{const r=await window.MZ.login();closeSheet();toast(t.welcome((r&&r.user&&r.user.displayName)||''));}catch(e){if(!/popup-closed|cancelled-popup/.test(e&&e.code||''))toast(t.loginFail);}g.disabled=false;};
+  const c=$('#cpUrl');if(c)c.onclick=async()=>{const u=location.href;try{await navigator.clipboard.writeText(u)}catch{const a=document.createElement('textarea');a.value=u;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(t.urlCopied);};}
+function openMe(){const t=T[lang],u=window.MZ.user;
+  openSheet(`<h3>${t.me}</h3><div class="who"><span class="av">${avatar(u)}</span><div><b>${esc(u.name||'')}</b><div style="color:var(--mute);font-size:13px">${esc(u.email||'')}</div></div></div><p>${t.synced}</p><button class="sbtn" id="outBtn">${t.logout}</button><button class="sbtn danger" id="delBtn">${t.del}</button><div class="small"><a href="privacy.html">${t.privacy}</a></div>`);
+  $('#outBtn').onclick=async()=>{await window.MZ.logout();closeSheet();};
+  $('#delBtn').onclick=async()=>{if(!confirm(t.delQ))return;try{await window.MZ.remove();closeSheet();toast(t.deleted);}catch(e){toast(t.loginFail);}};}
+function drawAcct(){const b=$('#acctBtn');if(!window.MZ.authReady)return;b.hidden=false;const u=window.MZ.user;
+  b.setAttribute('aria-label',u?T[lang].me:T[lang].login);
+  b.innerHTML=u?`<span class="av">${avatar(u)}</span>`:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"/></svg>';render();}
+$('#acctBtn').onclick=openLogin;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
+// 찜한 상품이 새로 할인을 시작했으면 들어왔을 때 알려주기
+function savedAlert(){const seen=store.get('savedSeen',{})||{};const now={};let fresh=0;
+  for(const d of DATA.deals){if(d.ok===false||!saved.has(d.asin))continue;now[d.asin]=d.price??0;
+    if(!(d.asin in seen)||(d.price!=null&&seen[d.asin]!=null&&d.price<seen[d.asin]-0.005))fresh++;
+    if(!savedInfo[d.asin]){savedInfo[d.asin]=snap(d);}}
+  store.set('savedSeen',now);store.set('savedInfo',savedInfo);
+  if(fresh&&!savedOnly){const el=$('#toast');toast(T[lang].savedNew(fresh));el.classList.add('tap');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),5000);el.onclick=()=>{el.classList.remove('show');savedOnly=true;render();toList();};}}
 function toList(){$('#listTitle').scrollIntoView({behavior:'smooth',block:'start'});}
 
 document.addEventListener('click',e=>{
   const c=e.target.closest('[data-code]');if(c){copy(c.dataset.code);return;}
-  const h=e.target.closest('[data-save]');if(h){const a=h.dataset.save;saved.has(a)?saved.delete(a):saved.add(a);store.set('saved',[...saved]);render();return;}
+  const h=e.target.closest('[data-save]');if(h){const a=h.dataset.save;
+    if(saved.has(a)){saved.delete(a);delete savedInfo[a];}
+    else{if(saved.size>=MAX_SAVED){toast(`찜은 ${MAX_SAVED}개까지 할 수 있어요`);return;}const d=DATA.deals.find(x=>x.asin===a);saved.add(a);if(d)savedInfo[a]=snap(d);}
+    persistSaved();render();return;}
+  if(e.target.closest('[data-login]')){openLogin();return;}
+  if(e.target.closest('[data-close]')){closeSheet();return;}
   const cb=e.target.closest('[data-cat]');if(cb){savedOnly=false;setCat(cb.dataset.cat);return;}
   const tb=e.target.closest('[data-tab]');if(tb){setTab(tb.dataset.tab);return;}
   const g=e.target.closest('[data-go]');if(g){e.preventDefault();savedOnly=false;const v=g.dataset.go;
@@ -501,8 +607,45 @@ track.addEventListener('pointerdown',()=>clearInterval(auto),{once:true});
 
 loadView();
 applyLang();
-fetch('data/deals.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();}).catch(()=>render());
+fetch('data/deals.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();savedAlert();}).catch(()=>render());
 }
+</script>
+<script src="firebase-config.js"></script>
+<script type="module">
+// ===== 구글 로그인 + 찜 목록 동기화 (Firebase) =====
+// firebase-config.js에 설정이 들어 있을 때만 켜져요. 비어 있으면 로그인 버튼이 안 보이고 찜은 이 기기에만 저장돼요.
+const cfg=window.FIREBASE_CONFIG,MZ=window.MZ;
+if(cfg&&cfg.apiKey&&MZ){try{
+  const B='https://www.gstatic.com/firebasejs/11.10.0/';
+  const [A,AU,FS]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-auth.js'),import(B+'firebase-firestore.js')]);
+  const app=A.initializeApp(cfg),auth=AU.getAuth(app),db=FS.getFirestore(app);
+  const provider=new AU.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});
+  let unsub=null,ref=null,writing=null;
+  const push=()=>{if(!ref)return;clearTimeout(writing);writing=setTimeout(()=>{const {ids,info}=MZ.getLocal();
+    const keep={};ids.forEach(a=>{if(info[a])keep[a]=info[a];});
+    FS.setDoc(ref,{ids,info:keep,updated:FS.serverTimestamp()}).catch(e=>console.warn('save failed',e));},400);};
+  MZ.login=()=>AU.signInWithPopup(auth,provider);
+  MZ.logout=()=>AU.signOut(auth);
+  MZ.remove=async()=>{const u=auth.currentUser;if(!u)return;
+    try{await FS.deleteDoc(FS.doc(db,'users',u.uid));await AU.deleteUser(u);}
+    catch(e){if(e.code==='auth/requires-recent-login'){await AU.reauthenticateWithPopup(u,provider);await AU.deleteUser(u);}else throw e;}};
+  AU.onAuthStateChanged(auth,async u=>{
+    if(unsub){unsub();unsub=null;}ref=null;MZ.onLocalChange=null;
+    if(!u){MZ.setUser(null);return;}
+    ref=FS.doc(db,'users',u.uid);
+    // 처음 로그인하면 이 기기의 찜과 계정의 찜을 합쳐요
+    try{const snap=await FS.getDoc(ref);const r=snap.exists()?snap.data():{ids:[],info:{}};const l=MZ.getLocal();
+      const ids=[...new Set([...(r.ids||[]),...l.ids])].slice(0,500);const info={...(r.info||{}),...l.info};
+      MZ.applyRemote(ids,info);
+      if(!snap.exists()||ids.length!==(r.ids||[]).length)push();
+    }catch(e){console.warn('load failed',e);}
+    MZ.setUser({uid:u.uid,name:u.displayName,email:u.email,photo:u.photoURL});
+    MZ.onLocalChange=push;
+    // 다른 기기에서 찜을 바꾸면 여기도 바로 반영
+    unsub=FS.onSnapshot(ref,s=>{if(s.metadata.hasPendingWrites||!s.exists())return;const d=s.data();MZ.applyRemote(d.ids||[],d.info||{});});
+  });
+  MZ.authReady=true;MZ.setUser(null);
+}catch(e){console.warn('login unavailable',e);}}
 </script>
 </body>
 </html>

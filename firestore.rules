@@ -1,0 +1,17 @@
+rules_version = '2';
+// 미쿡집핫딜 찜 목록: 로그인한 본인만 자기 문서를 읽고 쓸 수 있어요.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['ids', 'info', 'updated'])
+        && request.resource.data.ids is list
+        && request.resource.data.ids.size() <= 500
+        && request.resource.data.info is map;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
