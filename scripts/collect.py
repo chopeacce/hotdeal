@@ -503,11 +503,11 @@ def main():
     # 아마존 상품 페이지에서 지금 가격, 정가, 별점, 리뷰 수, 큰 사진을 확인한다 (하루에 한 번씩 다시 확인)
     t0, got = time.time(), 0
     todo = sorted([d for d in deals if now - (d.get("checked_at") or 0) > 20 * 3600],
-                  key=lambda d: (d.get("checked_at") or 0, -(d["posted"])))
-    for d in todo:
-        if time.time() - t0 > 6 * 60 or got >= 220:  # 한 번 실행에 최대 6분
-            break
-        info = amazon_page(d["asin"])
+                  key=lambda d: (d.get("checked_at") or 0, -(d["posted"])))[:450]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=6) as ex:  # 여러 상품을 동시에 확인해서 빨리 끝낸다
+        results = list(ex.map(lambda d: (d, amazon_page(d["asin"])), todo))
+    for d, info in results:
         if info.get("blocked"):
             continue
         got += 1
@@ -516,7 +516,6 @@ def main():
         d["amz_price"], d["list_price"], d["list_kind"] = info.get("price"), info.get("list_price"), info.get("list_kind")
         if info.get("image"):
             d["amz_image"] = info["image"]
-        time.sleep(0.3)
     LOG.append(f"아마존 확인: {got}개 ({int(time.time() - t0)}초), 남은 것 {max(0, len(todo) - got)}개")
 
     # 가격 정하기: 정가(할인 전)와 할인 적용가를 둘 다 정확히 보여준다
@@ -585,7 +584,7 @@ def main():
             del LINK_ASIN[k]
     json.dump(LINK_ASIN, open(LINK_CACHE_FILE, "w", encoding="utf-8"))
     open(os.path.join(os.path.dirname(OUT), "last-run.txt"), "w", encoding="utf-8").write(
-        "\n".join(LOG[:80] + ["", "아마존 언급했지만 상품번호 못 찾은 글:"] + MISSED) + "\n")
+        "\n".join([l for l in LOG if not l.startswith("링크추적")] + [""] + [l for l in LOG if l.startswith("링크추적")][:40] + ["", "아마존 언급했지만 상품번호 못 찾은 글:"] + MISSED) + "\n")
     print(f"저장: 딜 {len(deals)}개 (코드 {sum(1 for d in deals if d['code'])}개)")
 
 
