@@ -13,7 +13,7 @@ on:
       - .github/workflows/collect.yml
 
 concurrency:              # 수집이 겹치지 않게 하나씩만 실행
-  group: collect
+  group: collect-v2
   cancel-in-progress: false
 
 permissions:
