@@ -55,6 +55,43 @@ def fetch(url):
         return r.read()
 
 
+RESOLVE_BUDGET = [60]   # 한 번 실행에 이동 링크를 따라가는 최대 횟수
+RESOLVE_CACHE = {}
+
+
+def follow(url):
+    """리다이렉트를 따라가서 최종 주소를 돌려준다."""
+    if url in RESOLVE_CACHE:
+        return RESOLVE_CACHE[url]
+    if RESOLVE_BUDGET[0] <= 0:
+        return ""
+    RESOLVE_BUDGET[0] -= 1
+    final = ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            final = r.geturl()
+            if not find_asin(final):  # 중간 페이지면 본문에서 아마존 링크를 찾는다
+                final += " " + r.read(400000).decode("utf-8", "ignore")
+    except urllib.error.HTTPError as e:
+        final = e.geturl() or ""
+    except Exception:
+        pass
+    RESOLVE_CACHE[url] = final
+    return final
+
+
+def resolve_asin(link, desc_html):
+    hrefs = re.findall(r'href=["\']([^"\']+)', html.unescape(desc_html or ""))
+    cands = [h for h in hrefs if re.search(r"click|/lw/|go\.|redirect|out", h, re.I)] + [link]
+    for h in cands[:3]:
+        if h.startswith("http"):
+            a = find_asin(follow(h))
+            if a:
+                return a
+    return None
+
+
 def find_asin(text):
     text = urllib.parse.unquote(urllib.parse.unquote(text))
     for p in ASIN_PATTERNS:
@@ -81,8 +118,17 @@ def parse_item(source, item):
     lower = strip_tags(desc_html).lower() + " " + title.lower()
 
     asin = find_asin(blob)
+    if not asin and ("amazon" in lower):
+        asin = resolve_asin(link, desc_html)  # 딜 사이트의 이동 링크를 따라가서 아마존 상품번호를 찾는다
     if not asin:
         return None  # 아마존 상품이 아니면 버린다
+
+    cm = re.match(r"^(.*?)\s+-\s+down\s+([\d.]+)%\s+\(\$[\d,.]+\)\s+to\s+\$([\d,.]+)\s+from\s+\$([\d,.]+)", title)
+    if cm:  # camelcamelcamel: "제목 - down 30% ($12) to $28 from $40"
+        pct = round(float(cm.group(2)))
+        if pct < 20:
+            return None
+        return base_deal(source, item, asin, cm.group(1), money(cm.group(3)), money(cm.group(4)), pct, None, False, None)
     if "amazon" not in lower and source != "camelcamelcamel" and "amazon.com" not in urllib.parse.unquote(blob).lower():
         return None
 
@@ -116,15 +162,18 @@ def parse_item(source, item):
         if m and m.group(1).startswith("http"):
             image = m.group(1)
 
-    pub = get("pubDate")
+    clean = re.sub(r"\s*\$\s?[\d,.]+(?:\s*\+\s*Free S&H)?\s*$", "", re.sub(r"\s*(?:at|@)\s*Amazon.*$", "", title, flags=re.I))
+    return base_deal(source, item, asin, clean, price, orig, pct, code, clip, image)
+
+
+def base_deal(source, item, asin, title, price, orig, pct, code, clip, image):
     try:
-        ts = parsedate_to_datetime(pub).astimezone(timezone.utc).timestamp()
+        ts = parsedate_to_datetime(item.findtext("pubDate") or "").astimezone(timezone.utc).timestamp()
     except Exception:
         ts = time.time()
-
     return {
         "asin": asin,
-        "title": re.sub(r"\s*\$\s?[\d,.]+\s*$", "", re.sub(r"\s*(?:at|@)\s*Amazon.*$", "", title, flags=re.I))[:160],
+        "title": title.strip()[:160],
         "price": price,
         "original": orig,
         "discount": pct,
@@ -276,6 +325,22 @@ def main():
     deals = [d for d in found.values() if now - d["posted"] < MAX_AGE_HOURS * 3600]
     deals.sort(key=lambda d: d["posted"], reverse=True)
     deals = deals[:MAX_DEALS]
+    # 사진이 없는 딜은 아마존 상품 페이지에서 사진을 가져온다 (한 번 가져오면 저장해 둠)
+    budget = 40
+    for d in deals:
+        if d.get("image"):
+            continue
+        if old.get(d["asin"], {}).get("image"):
+            d["image"] = old[d["asin"]]["image"]
+            continue
+        if budget <= 0:
+            break
+        budget -= 1
+        img = amazon_page(d["asin"]).get("image")
+        if img:
+            d["image"] = img
+        time.sleep(0.5)
+
     picks = my_deals(old)
     pick_asins = {p["asin"] for p in picks}
     deals = picks + [d for d in deals if d["asin"] not in pick_asins]
