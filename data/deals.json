@@ -1,7 +1,126 @@
 {
- "updated": 1796810657,
+ "updated": 1796811391,
  "tag": "mikookzip-20",
  "deals": [
+  {
+   "asin": "B0FMYVF9NB",
+   "title": "LEGO Star Wars SMART Play: Throne Room Duel & A-Wing",
+   "price": 111.99,
+   "original": null,
+   "discount": null,
+   "code": null,
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796811360,
+   "url": "https://www.amazon.com/dp/B0FMYVF9NB?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22855575.thumb",
+   "feed_price": 111.99,
+   "feed_pct": null,
+   "feed_orig": null,
+   "ok": false,
+   "why": "딜 글에 정가/할인가 없음",
+   "cat_guess": "etc",
+   "title_ko": "LEGO 스타워즈 황제의 알현실 결투 & A-윙 세트",
+   "cat": "etc",
+   "good": true
+  },
+  {
+   "asin": "1529365902",
+   "title": "Spooked: The Secret Rise of Private Spies",
+   "price": 17.57,
+   "original": 35.17,
+   "discount": 50,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796811336,
+   "url": "https://www.amazon.com/dp/1529365902?tag=mikookzip-20",
+   "image": null,
+   "feed_price": 17.57,
+   "feed_pct": 50,
+   "feed_orig": 35.17,
+   "ok": false,
+   "why": "카테고리 제외",
+   "kind": "list",
+   "price_basis": "post",
+   "price_at": 1796811336,
+   "cat_guess": "etc",
+   "title_ko": "Spooked: The Secret Rise of Private Spies 도서",
+   "cat": "etc",
+   "good": false
+  },
+  {
+   "asin": "B0DK5FYRFS",
+   "title": "GEPOW Sconces Wall Lighting, M... Living Room, Kitchen, Hallway",
+   "price": 9.04,
+   "original": 12.05,
+   "discount": 25,
+   "code": null,
+   "clip": false,
+   "source": "camelcamelcamel",
+   "posted": 1796811336,
+   "url": "https://www.amazon.com/dp/B0DK5FYRFS?tag=mikookzip-20",
+   "image": null,
+   "feed_price": 9.04,
+   "feed_pct": 25,
+   "feed_orig": 12.05,
+   "ok": false,
+   "why": "구린 상품 (AI 판정)",
+   "kind": "list",
+   "price_basis": "post",
+   "price_at": 1796811336,
+   "cat_guess": "living",
+   "title_ko": "GEPOW 모던 벽 조명",
+   "cat": "living",
+   "good": false
+  },
+  {
+   "asin": "B0G2T4CF1H",
+   "title": "310-Piece LEGO Sonic the Hedgehog Tails' Tornado-1 77119 | Building Toy",
+   "price": 23.95,
+   "original": 35.0,
+   "discount": 32,
+   "code": null,
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796811304,
+   "url": "https://www.amazon.com/dp/B0G2T4CF1H?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22855557.thumb",
+   "feed_price": 23.95,
+   "feed_pct": 32,
+   "feed_orig": 35.0,
+   "ok": false,
+   "why": "카테고리 제외",
+   "kind": "list",
+   "price_basis": "post",
+   "price_at": 1796811304,
+   "cat_guess": "etc",
+   "title_ko": "LEGO 소닉 더 헤지혹 테일즈의 토네이도-1 77119",
+   "cat": "etc",
+   "good": false
+  },
+  {
+   "asin": "B0CM7X424T",
+   "title": "Kindle Paperwhite/Colorsoft Fabric Protective Case (various colors)",
+   "price": 20.0,
+   "original": null,
+   "discount": null,
+   "code": null,
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796810915,
+   "url": "https://www.amazon.com/dp/B0CM7X424T?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/8/6/6/3/0/300x300/22855545.thumb",
+   "feed_price": 20.0,
+   "feed_pct": null,
+   "feed_orig": null,
+   "ok": false,
+   "why": "딜 글에 정가/할인가 없음",
+   "cat_guess": "etc",
+   "title_ko": "Kindle 페이퍼화이트/컬러소프트 패브릭 보호 케이스",
+   "cat": "etc",
+   "good": false
+  },
   {
    "asin": "B0DQF3547D",
    "title": "GAME 7 Men's Standard x NBA Of...T-Shirt, Heather Grey, X-Large",
@@ -18,11 +137,14 @@
    "feed_pct": 36,
    "feed_orig": 28.0,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796810616,
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "price_basis": "post",
+   "title_ko": "GAME 7 x NBA 티셔츠",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0DQF89SKX",
@@ -40,11 +162,14 @@
    "feed_pct": 22,
    "feed_orig": 42.57,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796810613,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "price_basis": "post",
+   "title_ko": "Game 7 x NBA 뉴욕 닉스 오피셜 티셔츠",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "1582085757",
@@ -62,11 +187,19 @@
    "feed_pct": 21,
    "feed_orig": 21.95,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796810596,
-   "cat_guess": "kbeauty"
+   "cat_guess": "kbeauty",
+   "checked_at": 1796811391,
+   "rating": 5.0,
+   "reviews": 3,
+   "amz_price": 17.34,
+   "list_price": 21.95,
+   "list_kind": "list",
+   "title_ko": "2024-25 NFHS 고등학교 소프트볼 심판 매뉴얼",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0DR38ZCT6",
@@ -84,11 +217,14 @@
    "feed_pct": 20,
    "feed_orig": 11.49,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796810596,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "price_basis": "post",
+   "title_ko": "Hallmark 킵세이크 미키 마우스 오너먼트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0DT4R4BS1",
@@ -108,9 +244,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796810595,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "price_basis": "post",
+   "title_ko": "2025 미시간 마스터 전기기사 시험 대비서",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "1585189464",
@@ -130,30 +269,42 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
+   "cat_guess": "etc",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "title_ko": "Pitching from the Ground Up 도서",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0DR2FM273",
    "title": "Spoontiques Peanuts Halloween ...ting Fragrance (New Car Scent)",
    "price": 7.99,
-   "original": 10.96,
-   "discount": 27,
+   "original": 11.25,
+   "discount": 29,
    "code": null,
    "clip": false,
    "source": "camelcamelcamel",
    "posted": 1796810585,
    "url": "https://www.amazon.com/dp/B0DR2FM273?tag=mikookzip-20",
-   "image": null,
+   "image": "https://m.media-amazon.com/images/I/71I4smstdmL._AC_SL1500_.jpg",
    "feed_price": 7.99,
    "feed_pct": 27,
    "feed_orig": 10.96,
    "ok": false,
-   "why": "AI 판정 대기",
-   "kind": "list",
-   "price_basis": "post",
-   "price_at": 1796810585,
-   "cat_guess": "beauty"
+   "why": "구린 상품 (AI 판정)",
+   "kind": "typical",
+   "price_at": 1796811391,
+   "cat_guess": "beauty",
+   "checked_at": 1796811391,
+   "rating": 4.7,
+   "reviews": 190,
+   "amz_price": 7.99,
+   "list_price": 11.25,
+   "list_kind": "typical",
+   "amz_image": "https://m.media-amazon.com/images/I/71I4smstdmL._AC_SL1500_.jpg",
+   "title_ko": "Spoontiques 스누피 피너츠 할로윈 차량용 방향제",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0CX5P1WTL",
@@ -174,7 +325,10 @@
    "why": "할인 작음",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Purina Pro Plan 수의사 처방 JM 관절 케어 반려견 사료 11.3kg",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0DS6Q6TDV",
@@ -192,11 +346,14 @@
    "feed_pct": 43,
    "feed_orig": 38.57,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "카테고리 제외",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796810511,
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "price_basis": "post",
+   "title_ko": "Moleskine 리미티드 에디션 피너츠 핀 세트",
+   "cat": "etc",
+   "good": true
   },
   {
    "asin": "B09FFSY5C1",
@@ -216,9 +373,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796810501,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "price_basis": "post",
+   "title_ko": "SHIFTIN 자동차 기어 시프트 노브",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0FDXLTZ69",
@@ -236,11 +396,14 @@
    "feed_pct": 36,
    "feed_orig": 26.76,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796810428,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "OxiClean 오도어 블라스터 화이트 리바이브 세탁세제",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B0CQVWW5QK",
@@ -258,11 +421,14 @@
    "feed_pct": 31,
    "feed_orig": 35.0,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796810356,
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "title_ko": "HydroJug 트래블러 40oz 보온보냉 텀블러",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B0G2XV2DZH",
@@ -284,7 +450,10 @@
    "kind": "list",
    "price_at": 1796810127,
    "cat_guess": "etc",
-   "price_basis": "post"
+   "price_basis": "post",
+   "title_ko": "포켓몬 봉제 인형",
+   "cat": "etc",
+   "good": true
   },
   {
    "asin": "B0DZZCSXM8",
@@ -306,7 +475,10 @@
    "kind": "list",
    "price_at": 1796809916,
    "cat_guess": "etc",
-   "price_basis": "post"
+   "price_basis": "post",
+   "title_ko": "2026 DC 코믹스 일일 박스 캘린더",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0DP7DFBK7",
@@ -325,7 +497,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Funko POP! 보더랜드 4 라파 엑소 솔저 피규어",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0BKR6VRM9",
@@ -347,7 +522,10 @@
    "kind": "list",
    "price_at": 1796809872,
    "cat_guess": "etc",
-   "price_basis": "post"
+   "price_basis": "post",
+   "title_ko": "WEN 56455i 저소음 4500W 인버터 발전기",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0F242FSQT",
@@ -374,7 +552,10 @@
    "ok": false,
    "why": "할인 없음",
    "kind": "list",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "원형 변기 시트 17인치 플라스틱 교체용",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0057OOO3I",
@@ -400,7 +581,10 @@
    "ok": false,
    "why": "할인 없음",
    "kind": "list",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "McCormick Grill Mates 메스키트 마리네이드 믹스 30g 12팩",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B0FHW28D6L",
@@ -425,10 +609,13 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_at": 1796810223,
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "SANSI 45W 실내 식물 성장등",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0HCYXFSN4",
@@ -447,26 +634,40 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Mangoin 대형 전기 온열 매트 124x40cm (그레이)",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0FGXR7CM1",
    "title": "UAG Pathfinder Case for Google Pixel 10 (Pathfinder Clear - Ash/Black)",
    "price": 14.95,
-   "original": null,
-   "discount": null,
+   "original": 59.95,
+   "discount": 75,
    "code": null,
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796809178,
    "url": "https://www.amazon.com/dp/B0FGXR7CM1?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22855407.thumb",
+   "image": "https://m.media-amazon.com/images/I/71m8aeQ4izL._AC_SL1500_.jpg",
    "feed_price": 14.95,
    "feed_pct": null,
    "feed_orig": null,
+   "checked_at": 1796811391,
+   "rating": 4.4,
+   "reviews": 163,
+   "amz_price": 14.95,
+   "list_price": 59.95,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/71m8aeQ4izL._AC_SL1500_.jpg",
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "why": "할인율 과장 의심 (70% 초과)",
+   "kind": "list",
+   "cat_guess": "etc",
+   "title_ko": "UAG 패스파인더 구글 픽셀 10 케이스 (애쉬/블랙)",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "1416524460",
@@ -493,7 +694,10 @@
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "kind": "list",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Onward, Christian Soldiers 도서",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0002A5VWA",
@@ -514,7 +718,10 @@
    "why": "할인 작음",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Seachem 포스가드 수조용 인산염 제거제 250ml",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B07CPC56P1",
@@ -535,7 +742,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Silver Buffalo 마블 어벤져스 미니 글라스 4개 세트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "1419794108",
@@ -553,11 +763,14 @@
    "feed_pct": 32,
    "feed_orig": 35.99,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "카테고리 제외",
    "kind": "list",
    "price_at": 1796809121,
    "cat_guess": "living",
-   "price_basis": "post"
+   "price_basis": "post",
+   "title_ko": "The Lightlark Saga 4권 컬렉터스 에디션 하드커버",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0FJPFJ6Y5",
@@ -585,7 +798,10 @@
    "amz_price": 18.48,
    "list_price": null,
    "list_kind": "list",
-   "amz_image": "https://m.media-amazon.com/images/I/51WsWXnxD9L._AC_SL1200_.jpg"
+   "amz_image": "https://m.media-amazon.com/images/I/51WsWXnxD9L._AC_SL1200_.jpg",
+   "title_ko": "Tilly Ramsay 샐러드 접시 21cm 4개 세트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0FDJS8J4L",
@@ -606,7 +822,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "cat_guess": "etc",
-   "price_basis": "post"
+   "price_basis": "post",
+   "title_ko": "A Latte Like Love 영문 서적",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0BY7M3MF9",
@@ -619,16 +838,25 @@
    "source": "camelcamelcamel",
    "posted": 1796809021,
    "url": "https://www.amazon.com/dp/B0BY7M3MF9?tag=mikookzip-20",
-   "image": null,
+   "image": "https://m.media-amazon.com/images/I/71yDf7EnHUL._AC_SL1500_.jpg",
    "feed_price": 53.36,
    "feed_pct": 20,
    "feed_orig": 67.04,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "할인 없음",
    "kind": "list",
    "price_at": 1796809021,
    "cat_guess": "living",
-   "price_basis": "post"
+   "checked_at": 1796811391,
+   "rating": 4.4,
+   "reviews": 1966,
+   "amz_price": 24.99,
+   "list_price": null,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/71yDf7EnHUL._AC_SL1500_.jpg",
+   "title_ko": "GOSEDER 반려동물 털 제거 카펫 레이크 브러쉬",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0FG24R7L6",
@@ -641,16 +869,25 @@
    "source": "camelcamelcamel",
    "posted": 1796808819,
    "url": "https://www.amazon.com/dp/B0FG24R7L6?tag=mikookzip-20",
-   "image": null,
+   "image": "https://m.media-amazon.com/images/I/61bWrDn8amL._AC_SL1500_.jpg",
    "feed_price": 4.34,
    "feed_pct": 28,
    "feed_orig": 6.0,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "kind": "list",
    "price_at": 1796808819,
    "cat_guess": "etc",
-   "price_basis": "post"
+   "checked_at": 1796811391,
+   "rating": 3.5,
+   "reviews": 38,
+   "amz_price": 4.34,
+   "list_price": 6.0,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/61bWrDn8amL._AC_SL1500_.jpg",
+   "title_ko": "Unstable Games 트위스티드 크립티드 보드게임",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "1441787089",
@@ -672,7 +909,10 @@
    "kind": "list",
    "price_at": 1796808705,
    "cat_guess": "etc",
-   "price_basis": "post"
+   "price_basis": "post",
+   "title_ko": "해저 2만리 영문 도서",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B008I2IKI6",
@@ -696,11 +936,14 @@
    "feed_price": 8.06,
    "feed_pct": null,
    "feed_orig": null,
-   "ok": false,
-   "why": "카테고리 제외",
+   "ok": true,
+   "why": "",
    "kind": "list",
    "price_at": 1796810223,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Oral-B 3D 화이트 액션 전동칫솔",
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B0FG372WL2",
@@ -728,7 +971,10 @@
    "amz_price": 117.21,
    "list_price": 199.99,
    "list_kind": "list",
-   "amz_image": "https://m.media-amazon.com/images/I/81hU6WKW69L._AC_SL1500_.jpg"
+   "amz_image": "https://m.media-amazon.com/images/I/81hU6WKW69L._AC_SL1500_.jpg",
+   "title_ko": "Juicy Couture 도보나 침구 트윈 XL 이불 세트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B085KWD3CM",
@@ -753,10 +999,13 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "typical",
    "price_at": 1796810223,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "TempPro TempSync 무선 고기 온도계",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B09PC5X6FV",
@@ -775,7 +1024,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "Klipsch Reference R-40M 북쉘프 스피커 페어",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0FWDVVC5G",
@@ -794,7 +1046,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "LEGO 보태니컬 다이컷 직소 퍼즐 996피스",
+   "cat": "etc",
+   "good": true
   },
   {
    "asin": "B0FHJ7HN7P",
@@ -822,7 +1077,10 @@
    "why": "카테고리 제외",
    "kind": "typical",
    "price_at": 1796810223,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "나이트메어 7개 시리즈 컬렉션 4K UHD + 디지털",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B07964SFW4",
@@ -847,10 +1105,13 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_at": 1796809208,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Baby Trend 릴 스누즈 디럭스 II 아기 침대",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0GMQ48M4D",
@@ -872,7 +1133,10 @@
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796807846,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "ErGear 프리스탠딩 듀얼 모니터 거치대 13-27인치",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0F17RSDHR",
@@ -897,10 +1161,13 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "typical",
    "price_at": 1796809208,
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "FUNCOO PLUS 키즈 스노우 부츠",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B08PD56C5J",
@@ -926,7 +1193,10 @@
    "ok": false,
    "why": "할인 없음",
    "kind": "list",
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "title_ko": "365 by Whole Foods Market 유기농 저당 사과주스 64oz",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B08GY2KHD8",
@@ -952,7 +1222,10 @@
    "ok": false,
    "why": "할인 없음",
    "kind": "list",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "WORKPRO 접이식 유틸리티 나이프",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0F6MY9CZB",
@@ -977,10 +1250,13 @@
    "feed_pct": 43,
    "feed_orig": 35.0,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_at": 1796808884,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Favoto 성인용 산악 자전거 헬멧",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0CYTZYF8H",
@@ -1001,7 +1277,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "title_ko": "Ferrero Rocher 밀크 초콜릿 헤이즐넛 선물세트 24개입 10.6oz",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0GVFDNYDG",
@@ -1020,13 +1299,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "삼성 갤럭시 버즈4 프로 이어셋",
+   "title_ko": "Samsung 갤럭시 버즈3 프로 블루투스 이어폰 SM-R640",
    "cat": "etc",
    "feed_orig": 249.99,
    "kind": "list",
    "price_at": 1796807267,
    "good": true,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -1046,13 +1324,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "카메라 ND 필터 세트",
+   "title_ko": "NEEWER ND 필터 세트 마그네틱 백플레이트 포함",
    "cat": "etc",
    "feed_orig": 109.76,
    "kind": "list",
    "price_at": 1796807264,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -1080,11 +1357,10 @@
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "kind": "list",
    "cat_guess": "food",
-   "title_ko": "너트 밀크 메이커 35oz",
+   "title_ko": "식물성 너트 밀크 메이커 35oz",
    "cat": "living",
    "feed_orig": 59.99,
-   "good": true,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0GN1GZTXC",
@@ -1097,20 +1373,25 @@
    "source": "camelcamelcamel",
    "posted": 1796807248,
    "url": "https://www.amazon.com/dp/B0GN1GZTXC?tag=mikookzip-20",
-   "image": null,
+   "image": "https://m.media-amazon.com/images/I/81mFongdE-L._AC_SL1500_.jpg",
    "feed_price": 79.99,
    "feed_pct": 27,
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "cat_guess": "etc",
-   "title_ko": "특대형 폴딩 비치 웨건 카트",
+   "title_ko": "대형 접이식 비치 왜건 카트 51인치",
    "cat": "living",
    "feed_orig": 109.99,
    "kind": "list",
-   "price_at": 1796807248,
+   "price_at": 1796811391,
    "good": false,
-   "rejudge": true,
-   "price_basis": "post"
+   "checked_at": 1796811391,
+   "rating": 4.4,
+   "reviews": 473,
+   "amz_price": 79.99,
+   "list_price": 109.99,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/81mFongdE-L._AC_SL1500_.jpg"
   },
   {
    "asin": "B0BJYCRS51",
@@ -1139,10 +1420,9 @@
    "price_at": 1796807004,
    "feed_price": 9.99,
    "feed_pct": 41,
-   "title_ko": "바디레스토어 샤워 스티머 아로마테라피 6개입",
+   "title_ko": "Body Restore 아로마 샤워 스티머 6개입",
    "feed_orig": 16.99,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B014E2D6BY",
@@ -1171,10 +1451,9 @@
    "price_at": 1796807004,
    "feed_price": 20.35,
    "feed_pct": 27,
-   "title_ko": "그레이스앤스텔라 골드 아이패치 24쌍",
+   "title_ko": "grace & stella 비건 골드 아이패치 24쌍",
    "feed_orig": 27.95,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0DMZT3JT2",
@@ -1203,10 +1482,9 @@
    "price_at": 1796807004,
    "feed_price": 8.99,
    "feed_pct": 47,
-   "title_ko": "웻브러시 오리지널 디탱글러 헤어 브러시",
+   "title_ko": "Wet Brush 오리지널 디탱글러 헤어 브러쉬",
    "feed_orig": 16.89,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B09GYRBHBP",
@@ -1235,10 +1513,9 @@
    "price_at": 1796807004,
    "feed_price": 5.99,
    "feed_pct": 25,
-   "title_ko": "키치 헤어 타이 12개입",
+   "title_ko": "Kitsch 노데미지 탄성 헤어 타이 12개입",
    "feed_orig": 7.99,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0787GLBMV",
@@ -1267,10 +1544,9 @@
    "price_at": 1796807004,
    "feed_price": 4.09,
    "feed_pct": 45,
-   "title_ko": "쉬크 하이드로 실크 터치업 페이스 레이저 3개입",
+   "title_ko": "Schick 하이드로 실크 페이스 면도기 3개입",
    "feed_orig": 7.49,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0FXMQF78S",
@@ -1319,13 +1595,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "living",
-   "title_ko": "LED 안개등 전구 교체용 2팩",
+   "title_ko": "Torchbeam H10 LED 안개등 전구 2개입",
    "cat": "etc",
    "feed_orig": 25.59,
    "kind": "list",
    "price_at": 1796806900,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -1355,10 +1630,9 @@
    "price_at": 1796806798,
    "feed_price": 10.11,
    "feed_pct": 28,
-   "title_ko": "네이티브 알루미늄 프리 데오도란트 코코넛 & 바닐라 75g",
+   "title_ko": "Native 알루미늄 프리 데오도란트 코코넛 바닐라 2.65oz",
    "feed_orig": 13.99,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0GHMZXX8Y",
@@ -1387,42 +1661,9 @@
    "price_at": 1796806798,
    "feed_price": 13.1,
    "feed_pct": 34,
-   "title_ko": "메디큐브 멀티 밤 스틱 PDRN 콜라겐",
+   "title_ko": "medicube 멀티밤 스틱 PDRN 콜라겐 볼륨",
    "feed_orig": 20.0,
-   "good": true,
-   "rejudge": true
-  },
-  {
-   "asin": "B0054LHI5A",
-   "title": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax)",
-   "code": null,
-   "clip": false,
-   "source": "Amazon",
-   "watch": true,
-   "cat": "beauty",
-   "posted": 1796806798,
-   "url": "https://www.amazon.com/dp/B0054LHI5A?tag=mikookzip-20",
-   "checked_at": 1796806798,
-   "rating": 4.8,
-   "reviews": 122575,
-   "amz_price": 9.99,
-   "list_price": 11.99,
-   "list_kind": "list",
-   "amz_image": "https://m.media-amazon.com/images/I/81Ve-s0I-5L._SL1500_.jpg",
-   "ok": true,
-   "why": "",
-   "image": "https://m.media-amazon.com/images/I/81Ve-s0I-5L._SL1500_.jpg",
-   "kind": "list",
-   "price": 9.99,
-   "original": 11.99,
-   "discount": 17,
-   "price_at": 1796806798,
-   "feed_price": 9.99,
-   "feed_pct": 17,
-   "title_ko": "버츠비 모이스춰라이징 립밤 오리지널",
-   "feed_orig": 11.99,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0BX2TZZWG",
@@ -1451,10 +1692,9 @@
    "price_at": 1796806798,
    "feed_price": 8.94,
    "feed_pct": 25,
-   "title_ko": "트리헛 바닐라 바디 스크럽 510g",
+   "title_ko": "Tree Hut 바닐라 바디 스크럽 18oz",
    "feed_orig": 11.99,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0HFTGPNP6",
@@ -1473,8 +1713,8 @@
    "list_price": 9.99,
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/81Oblef7B0L._SL1500_.jpg",
-   "ok": true,
-   "why": "",
+   "ok": false,
+   "why": "구린 상품 (AI 판정)",
    "image": "https://m.media-amazon.com/images/I/81Oblef7B0L._SL1500_.jpg",
    "kind": "list",
    "price": 8.47,
@@ -1483,10 +1723,9 @@
    "price_at": 1796806798,
    "feed_price": 8.47,
    "feed_pct": 15,
-   "title_ko": "허벌에센스 헤어 마스크 221g",
+   "title_ko": "Herbal Essences 스무딩 딥 컨디셔닝 헤어 마스크 7.7oz",
    "feed_orig": 9.99,
-   "good": true,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B07GKVBQDG",
@@ -1515,10 +1754,9 @@
    "price_at": 1796806798,
    "feed_price": 5.97,
    "feed_pct": 28,
-   "title_ko": "뉴트로지나 메이크업 리무버 클렌징 티슈 20매",
+   "title_ko": "Neutrogena 메이크업 리무버 클렌징 티슈 20매",
    "feed_orig": 8.29,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0060OUV5Y",
@@ -1547,10 +1785,9 @@
    "price_at": 1796806798,
    "feed_price": 13.69,
    "feed_pct": 28,
-   "title_ko": "라로슈포제 시카플라스트 밤 B5",
+   "title_ko": "La Roche-Posay 시카플라스트 밤 B5 100ml",
    "feed_orig": 18.99,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B004BCTFVS",
@@ -1579,10 +1816,9 @@
    "price_at": 1796806798,
    "feed_price": 9.08,
    "feed_pct": 24,
-   "title_ko": "로레알파리 볼루미너스 오리지널 마스카라",
+   "title_ko": "L'Oréal Paris 볼루미너스 오리지널 마스카라",
    "feed_orig": 11.99,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0BVPNQW1C",
@@ -1611,10 +1847,9 @@
    "price_at": 1796806798,
    "feed_price": 10.49,
    "feed_pct": 25,
-   "title_ko": "사슈 립 라이너 필 오프 립 스테인",
+   "title_ko": "Sacheu 필오프 립 스테인 립 라이너",
    "feed_orig": 14.0,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B08TPCHYLW",
@@ -1643,10 +1878,9 @@
    "price_at": 1796806798,
    "feed_price": 15.0,
    "feed_pct": 50,
-   "title_ko": "랑콤 라쉬 이돌 마스카라",
+   "title_ko": "Lancôme 래쉬 이돌 리프팅 & 볼류마이징 마스카라",
    "feed_orig": 30.0,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "1438889585",
@@ -1673,11 +1907,10 @@
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/71Wsvxjl7qL._SL1500_.jpg",
    "kind": "list",
-   "title_ko": "2023 프렌즈 월 캘린더",
+   "title_ko": "프렌즈 2023 벽걸이 캘린더",
    "cat": "etc",
    "feed_orig": 16.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "1433300184",
@@ -1696,13 +1929,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "초등 경제 리더스 텍스트",
+   "title_ko": "El dinero cuenta 아동 스페인어 리더스 도서",
    "cat": "etc",
    "feed_orig": 7.04,
    "kind": "list",
    "price_at": 1796806635,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -1722,13 +1954,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "beauty",
-   "title_ko": "심리학 도서",
+   "title_ko": "Shame Unmasked 도서",
    "cat": "etc",
    "feed_orig": 16.95,
    "kind": "list",
    "price_at": 1796806491,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -1748,7 +1979,7 @@
    "ok": false,
    "why": "할인 없음",
    "cat_guess": "living",
-   "title_ko": "3단 이동식 서랍장 프린터 스탠드",
+   "title_ko": "DUMOS 3단 이동식 파일 서랍장 겸 프린터 거치대",
    "cat": "living",
    "feed_orig": 89.99,
    "kind": "list",
@@ -1760,8 +1991,7 @@
    "list_price": null,
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/71snNonTT3L._AC_SL1500_.jpg",
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0FY5S5SGZ",
@@ -1775,7 +2005,7 @@
    "posted": 1796806402,
    "url": "https://www.amazon.com/dp/B0FY5S5SGZ?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81-hVxFOHJL._AC_SL1500_.jpg",
-   "title_ko": "우드 침대 프레임",
+   "title_ko": "KISLOT 원목 프레임 헤드보드 침대",
    "cat": "living",
    "feed_price": 359.99,
    "feed_pct": 23,
@@ -1785,7 +2015,6 @@
    "kind": "typical",
    "price_at": 1796806402,
    "good": false,
-   "rejudge": true,
    "checked_at": 1796810223,
    "rating": 4.2,
    "reviews": 21,
@@ -1806,7 +2035,7 @@
    "posted": 1796806402,
    "url": "https://www.amazon.com/dp/B071FZPHQX?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71l0tJgGKkL._AC_SL1500_.jpg",
-   "title_ko": "블루 커튼 세트",
+   "title_ko": "Better Trends 블룸필드 커튼 세트 블루",
    "cat": "living",
    "feed_price": 20.87,
    "feed_pct": 50,
@@ -1821,8 +2050,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/71l0tJgGKkL._AC_SL1500_.jpg",
    "kind": "list",
    "feed_orig": 41.56,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0HDMF1JFZ",
@@ -1862,13 +2090,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "에세이 도서",
+   "title_ko": "A Time To Grow Up 회고록 도서",
    "cat": "etc",
    "feed_orig": 19.95,
    "kind": "list",
    "price_at": 1796806373,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -1896,11 +2123,10 @@
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "kind": "list",
    "cat_guess": "etc",
-   "title_ko": "청소년 도서",
+   "title_ko": "Makers with a Cause 영문 서적",
    "cat": "etc",
    "feed_orig": 51.95,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "1401974015",
@@ -1919,7 +2145,7 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "비 유어 퓨처 셀프 나우 도서",
+   "title_ko": "Be Your Future Self Now 자기계발서",
    "cat": "etc",
    "checked_at": 1796807004,
    "rating": 4.7,
@@ -1931,8 +2157,7 @@
    "kind": "list",
    "price_at": 1796807004,
    "feed_orig": 18.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B09J1PRYHJ",
@@ -2066,18 +2291,18 @@
    "url": "https://www.amazon.com/dp/B07KXFR48B?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71-tOv6HwUL._AC_SL1500_.jpg",
    "title_ko": "슈퍼 마리오 갤럭시 보우저 주니어 플레세트 10인치",
+   "rating": 4.6,
+   "reviews": 49,
+   "checked_at": 1796810657,
+   "amz_price": 11.99,
+   "list_price": 39.99,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/71-tOv6HwUL._AC_SL1500_.jpg",
    "cat": "etc",
    "feed_price": 11.99,
    "feed_pct": 66,
    "feed_orig": 35.0,
    "good": false,
-   "checked_at": 1796810657,
-   "rating": 4.6,
-   "reviews": 49,
-   "amz_price": 11.99,
-   "list_price": 39.99,
-   "list_kind": "list",
-   "amz_image": "https://m.media-amazon.com/images/I/71-tOv6HwUL._AC_SL1500_.jpg",
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list"
@@ -2120,7 +2345,7 @@
    "ok": true,
    "why": "",
    "cat_guess": "fashion",
-   "title_ko": "네이처메이드 여성용 멀티비타민",
+   "title_ko": "Nature Made 여성용 멀티비타민",
    "cat": "food",
    "checked_at": 1796806447,
    "rating": 4.7,
@@ -2132,8 +2357,7 @@
    "kind": "typical",
    "price_at": 1796806447,
    "feed_orig": 16.43,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "1107652286",
@@ -2152,13 +2376,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "인문 사회 도서",
+   "title_ko": "Race: An Introduction 도서",
    "cat": "etc",
    "feed_orig": 36.0,
    "kind": "list",
    "price_at": 1796804370,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -2207,7 +2430,7 @@
    "ok": true,
    "why": "",
    "cat_guess": "kbeauty",
-   "title_ko": "크리스틴 에스 울트라 파인 헤어스프레이",
+   "title_ko": "Kristin Ess 울트라 파인 헤어스프레이",
    "cat": "beauty",
    "checked_at": 1796806447,
    "rating": 4.3,
@@ -2219,8 +2442,7 @@
    "kind": "list",
    "price_at": 1796806447,
    "feed_orig": 14.97,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "1036108686",
@@ -2239,7 +2461,7 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "cat_guess": "etc",
-   "title_ko": "역사 스파이 소설 도서",
+   "title_ko": "The Cambridge Spy Ring 영문 서적",
    "cat": "etc",
    "checked_at": 1796806798,
    "rating": 4.8,
@@ -2250,8 +2472,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/81YVacU4LrL._SL1500_.jpg",
    "kind": "list",
    "feed_orig": 34.95,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0FMDX5MW4",
@@ -2416,8 +2637,8 @@
    "ok": false,
    "why": "인기 생활템 아님",
    "kind": "list",
-   "price_basis": "post",
-   "price_at": 1796802943
+   "price_at": 1796802943,
+   "price_basis": "post"
   },
   {
    "asin": "B0H3KWWN2M",
@@ -2497,22 +2718,31 @@
    "asin": "B07TJKC2DG",
    "title": "Girl in Red \"Beginnings\" (Red Vinyl LP, Explicit Lyrics)",
    "price": 14.99,
-   "original": null,
-   "discount": null,
+   "original": 19.98,
+   "discount": 25,
    "code": null,
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796802558,
    "url": "https://www.amazon.com/dp/B07TJKC2DG?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22854555.thumb",
+   "image": "https://m.media-amazon.com/images/I/81jDYjs9UPL._SL1200_.jpg",
    "title_ko": "Girl in Red 'Beginnings' LP (레드 바이닐)",
    "cat": "etc",
    "feed_price": 14.99,
    "good": false,
    "feed_pct": null,
    "feed_orig": null,
+   "checked_at": 1796811391,
+   "rating": 4.8,
+   "reviews": 1709,
+   "amz_price": 14.99,
+   "list_price": 19.98,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/81jDYjs9UPL._SL1200_.jpg",
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "카테고리 제외",
+   "kind": "list",
+   "price_at": 1796811391
   },
   {
    "asin": "B0F6NDF54X",
@@ -2605,7 +2835,7 @@
    "ok": false,
    "why": "할인 없음",
    "cat_guess": "etc",
-   "title_ko": "Alpine 허리케인 워터 펌프",
+   "title_ko": "Alpine PAB3100 허리케인 펌프",
    "cat": "etc",
    "feed_orig": 173.6,
    "checked_at": 1796808884,
@@ -2616,8 +2846,7 @@
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/81Uvf0Y-f3L._AC_SL1500_.jpg",
    "kind": "list",
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B008RNLIYY",
@@ -2636,7 +2865,7 @@
    "ok": false,
    "why": "할인 없음",
    "cat_guess": "etc",
-   "title_ko": "나사 20개 세트",
+   "title_ko": "Hard-to-Find Fastener 나사 8-32 x 1-1/4인치 20개",
    "cat": "etc",
    "checked_at": 1796806798,
    "rating": 4.5,
@@ -2647,8 +2876,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/71yKr+8f8dL._AC_SL1500_.jpg",
    "kind": "list",
    "feed_orig": 6.77,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B07NY32N38",
@@ -2664,16 +2892,15 @@
    "image": "https://m.media-amazon.com/images/I/51DpUjZu4bL._SL1500_.jpg",
    "feed_price": 6.51,
    "feed_pct": 29,
-   "ok": true,
-   "why": "",
+   "ok": false,
+   "why": "구린 상품 (AI 판정)",
    "cat_guess": "kbeauty",
-   "title_ko": "카터 뷰티 풀 메저 HD 파운데이션 (스티키 토피, 30ml)",
+   "title_ko": "Carter Beauty 풀 메저 HD 파운데이션 1.01oz",
    "cat": "beauty",
    "feed_orig": 9.16,
    "kind": "list",
    "price_at": 1796802046,
-   "good": true,
-   "rejudge": true,
+   "good": false,
    "price_basis": "post"
   },
   {
@@ -2765,7 +2992,7 @@
    "ok": false,
    "why": "할인 작음",
    "cat_guess": "etc",
-   "title_ko": "벨라비타 CEO 맨 오드퍼퓸 (100ml)",
+   "title_ko": "Bellavita Luxury CEO 맨 오 드 퍼퓸 100ml",
    "cat": "beauty",
    "checked_at": 1796805624,
    "rating": 4.3,
@@ -2776,8 +3003,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/51KE2qGMkyL._SL1500_.jpg",
    "kind": "list",
    "feed_orig": 22.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B001G60GMO",
@@ -2796,7 +3022,7 @@
    "ok": false,
    "why": "할인 없음",
    "cat_guess": "fashion",
-   "title_ko": "파티 스위츠 버터 민트 (7oz, 6개입)",
+   "title_ko": "Party Sweets 땡큐 버터 민트 사탕 7oz 6팩",
    "cat": "food",
    "checked_at": 1796805624,
    "rating": 4.7,
@@ -2807,8 +3033,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/41iVu9tkwqL._SL1000_.jpg",
    "kind": "list",
    "feed_orig": 21.31,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "0787945617",
@@ -2827,7 +3052,7 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "cat_guess": "etc",
-   "title_ko": "교육학 도서",
+   "title_ko": "Centers of Pedagogy 영문 서적",
    "cat": "etc",
    "checked_at": 1796805624,
    "rating": 5.0,
@@ -2838,8 +3063,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/61erOZTu+cL._SL1360_.jpg",
    "kind": "list",
    "feed_orig": 44.0,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B00198RKF0",
@@ -2858,7 +3082,7 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "cat_guess": "living",
-   "title_ko": "풀크럼 LED 언더카비넷 램프",
+   "title_ko": "LIGHT IT! By Fulcrum 돋보기 조명 램프",
    "cat": "living",
    "checked_at": 1796806447,
    "rating": 4.2,
@@ -2870,8 +3094,7 @@
    "kind": "typical",
    "price_at": 1796806447,
    "feed_orig": 45.07,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B019Z39UXK",
@@ -2918,7 +3141,7 @@
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "cat_guess": "etc",
-   "title_ko": "홈크래프트 스프레딩 보드",
+   "title_ko": "Homecraft 핀 고정형 도마 스프레딩 보드",
    "cat": "living",
    "checked_at": 1796806447,
    "rating": 3.8,
@@ -2929,8 +3152,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/61PLPvGeb2L._AC_SL1500_.jpg",
    "kind": "typical",
    "feed_orig": 14.04,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B07DMSKL9L",
@@ -2949,13 +3171,12 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "cat_guess": "etc",
-   "title_ko": "인공 꽃꽂이 센터피스 (퍼플, 2개입)",
+   "title_ko": "Fule 대형 조화 웨딩 센터피스 2개입",
    "cat": "living",
    "feed_orig": 72.19,
    "kind": "list",
    "price_at": 1796801110,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -3003,13 +3224,12 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "cat_guess": "etc",
-   "title_ko": "미즈노 유소년 야구 팬츠",
+   "title_ko": "Mizuno 유스 프리미어 프로 파이프 야구 바지",
    "cat": "fashion",
    "feed_orig": 12.1,
    "kind": "list",
    "price_at": 1796800883,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -3029,13 +3249,12 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "cat_guess": "living",
-   "title_ko": "트라몬티나 페어링 나이프 3인치 (레드우드)",
+   "title_ko": "Tramontina 페어링 과도 3인치",
    "cat": "living",
    "feed_orig": 10.38,
    "kind": "list",
    "price_at": 1796800763,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -3055,7 +3274,7 @@
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "cat_guess": "etc",
-   "title_ko": "정치 경찰학 도서",
+   "title_ko": "Political Policing 영문 서적",
    "cat": "etc",
    "checked_at": 1796807354,
    "rating": 4.2,
@@ -3066,8 +3285,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/81UdwyIQzQL._SL1500_.jpg",
    "kind": "list",
    "feed_orig": 109.95,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0FXMFSJC6",
@@ -3086,7 +3304,7 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "cat_guess": "living",
-   "title_ko": "이마루 7인치 미트 클리버 중식도",
+   "title_ko": "imarku 일본식 7인치 중식도 클리버",
    "cat": "living",
    "checked_at": 1796805624,
    "rating": 4.6,
@@ -3098,8 +3316,7 @@
    "kind": "typical",
    "price_at": 1796805624,
    "feed_orig": 45.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0DM2HMLGW",
@@ -3118,7 +3335,7 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "cat_guess": "etc",
-   "title_ko": "테비스 NHL 워싱턴 캐피탈스 텀블러 (24oz)",
+   "title_ko": "Tervis NHL 워싱턴 캐피털스 텀블러 24oz",
    "cat": "living",
    "feed_orig": 21.8,
    "checked_at": 1796808884,
@@ -3130,8 +3347,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/71AzIu6MhzL._AC_SL1500_.jpg",
    "kind": "list",
    "price_at": 1796808884,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0C8KJJPKF",
@@ -3236,7 +3452,7 @@
    "ok": false,
    "why": "할인 없음",
    "cat_guess": "etc",
-   "title_ko": "허머 H2 외부 도어 핸들",
+   "title_ko": "Dorman 허머 H2 동승자석 후면 외장 도어 핸들",
    "cat": "etc",
    "feed_orig": 41.0,
    "kind": "list",
@@ -3247,8 +3463,7 @@
    "list_price": null,
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/9171Af+EsLL._AC_SL1500_.jpg",
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0DY329W6G",
@@ -3297,7 +3512,7 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "cat_guess": "etc",
-   "title_ko": "홀리데이 단편 소설집",
+   "title_ko": "My True Love Gave to Me 홀리데이 소설집",
    "cat": "etc",
    "checked_at": 1796805624,
    "rating": 4.1,
@@ -3309,7 +3524,6 @@
    "feed_orig": 9.99,
    "kind": "list",
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -3329,7 +3543,7 @@
    "ok": false,
    "why": "할인 없음",
    "cat_guess": "etc",
-   "title_ko": "웨스트브라스 싱크 탑 버튼 (폴리시드 크롬)",
+   "title_ko": "Westbrass 싱크대 푸시 버튼 (폴리시드 크롬)",
    "cat": "living",
    "checked_at": 1796805624,
    "rating": 4.7,
@@ -3340,8 +3554,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/91UmMwMn1NL._AC_SL1500_.jpg",
    "kind": "list",
    "feed_orig": 65.12,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "0801476682",
@@ -3360,7 +3573,7 @@
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "cat_guess": "food",
-   "title_ko": "중국 수자원 관련 도서",
+   "title_ko": "China's Water Warriors 도서",
    "cat": "etc",
    "checked_at": 1796806798,
    "rating": 4.6,
@@ -3371,8 +3584,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/71F9psmUfCL._SL1200_.jpg",
    "kind": "list",
    "feed_orig": 25.95,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "0801453232",
@@ -3391,12 +3603,11 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "cat_guess": "etc",
-   "title_ko": "인류학 도서",
+   "title_ko": "Roads: An Anthropology of Infrastructure 영문 서적",
    "cat": "etc",
    "feed_orig": 122.35,
    "kind": "list",
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -3416,7 +3627,7 @@
    "ok": false,
    "why": "할인 없음",
    "cat_guess": "living",
-   "title_ko": "엘벡스 보안경 (도수용, 투명 그레이)",
+   "title_ko": "Elvex RX-200 도수 보안경",
    "cat": "etc",
    "checked_at": 1796807004,
    "rating": 3.4,
@@ -3427,8 +3638,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/61hQ44apw0L._SL1500_.jpg",
    "kind": "list",
    "feed_orig": 11.56,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0FWBH9VKH",
@@ -3477,13 +3687,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "교육 연구 도서",
+   "title_ko": "Research for Educational Change 도서",
    "cat": "etc",
    "feed_orig": 69.99,
    "kind": "list",
    "price_at": 1796800152,
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -3503,7 +3712,7 @@
    "ok": false,
    "why": "할인 작음",
    "cat_guess": "etc",
-   "title_ko": "트루 파티 일회용 플라스틱 컵 (16oz, 24개입)",
+   "title_ko": "True Party 파티용 일회용 플라스틱 컵 473ml 24개",
    "cat": "living",
    "checked_at": 1796804968,
    "rating": 4.6,
@@ -3514,8 +3723,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/71EbUzpPbrL._AC_SL1500_.jpg",
    "kind": "list",
    "feed_orig": 7.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0G1M3B1S3",
@@ -3593,12 +3801,11 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "cat_guess": "etc",
-   "title_ko": "센추리 드릴 앤 툴 셀프 피드 우드 비트",
+   "title_ko": "Century Drill & Tool 셀프 피드 목공 비트 1-1/2인치",
    "cat": "etc",
    "feed_orig": 11.95,
    "kind": "list",
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -3627,11 +3834,10 @@
    "kind": "typical",
    "price_at": 1796804273,
    "cat_guess": "etc",
-   "title_ko": "다이앤 점보 트위스트 플렉스 로드 3개입",
+   "title_ko": "Diane 점보 트위스트 플렉스 헤어 롤 3개입 1인치",
    "cat": "beauty",
    "feed_orig": 5.76,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0BV3CRBCR",
@@ -3739,7 +3945,7 @@
    "ok": false,
    "why": "할인 없음",
    "cat_guess": "etc",
-   "title_ko": "스펙트라 프리미엄 연료 탱크",
+   "title_ko": "Spectra Premium F84B 차량용 연료 탱크",
    "cat": "etc",
    "checked_at": 1796806447,
    "rating": 5.0,
@@ -3750,8 +3956,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/81QG490nG0L._AC_SL1500_.jpg",
    "kind": "list",
    "feed_orig": 1085.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B00QIPLWZI",
@@ -3770,7 +3975,7 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "그레이트 페이퍼스 데이지 데이 레터지",
+   "title_ko": "Great Papers! 데이지 편지지",
    "cat": "etc",
    "checked_at": 1796807004,
    "rating": 4.7,
@@ -3782,8 +3987,7 @@
    "kind": "typical",
    "price_at": 1796807004,
    "feed_orig": 6.74,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B07XVB6884",
@@ -3962,7 +4166,7 @@
    "title": "Paper Mate Mechanical Pencils 0.7mm Write Bros. 144 Count. 6 Pack of 24.",
    "price": 8.65,
    "original": null,
-   "discount": 75,
+   "discount": null,
    "code": null,
    "clip": false,
    "source": "Slickdeals",
@@ -3972,8 +4176,8 @@
    "title_ko": "페이퍼메이트 샤프 0.7mm 144개입 세트",
    "cat": "etc",
    "feed_price": 8.65,
-   "good": false,
    "feed_pct": 75,
+   "good": false,
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음"
@@ -4030,10 +4234,11 @@
    "feed_price": 1.94,
    "feed_pct": 94,
    "feed_orig": 35.0,
-   "good": true,
+   "good": false,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "title_ko": "Spyder 여성 레트로 선셋 그래픽 반팔 티셔츠"
   },
   {
    "asin": "B0GWTHRKX2",
@@ -4440,15 +4645,14 @@
    "posted": 1796797950,
    "url": "https://www.amazon.com/dp/B0FMRJ596L?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22853595.thumb",
-   "title_ko": "고비덱스 마그네틱 포즈 피규어 8개입",
+   "title_ko": "GobiDex 마그네틱 포즈 인형 8개입",
    "cat": "etc",
    "feed_price": 6.49,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B000WGB26S",
@@ -4462,7 +4666,7 @@
    "posted": 1796797508,
    "url": "https://www.amazon.com/dp/B000WGB26S?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71idV5Cc1lL._SL1500_.jpg",
-   "title_ko": "프렌치 우스터 소스 10온스",
+   "title_ko": "French's 우스터소스 10oz",
    "rating": 4.7,
    "reviews": 2398,
    "checked_at": 1796808884,
@@ -4478,8 +4682,7 @@
    "why": "구린 상품 (AI 판정)",
    "kind": "typical",
    "price_at": 1796808884,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0CSFDQY34",
@@ -4598,7 +4801,7 @@
    "posted": 1796796776,
    "url": "https://www.amazon.com/dp/B004C30FFQ?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61MtyO1zdCL._AC_SL1500_.jpg",
-   "title_ko": "야마모토 셍코 소프트 플라스틱 배스낚시 웜 루어 4인치 10개입",
+   "title_ko": "Yamamoto 센코 소프트 플라스틱 웜 배스 낚시 루어 10개입 4인치",
    "rating": 4.7,
    "reviews": 1515,
    "checked_at": 1796806798,
@@ -4612,8 +4815,7 @@
    "why": "할인 없음",
    "kind": "list",
    "feed_orig": 35.0,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0H2FK9MV3",
@@ -4691,23 +4893,30 @@
    "asin": "B0CB6JKQ2C",
    "title": "6-Count Tatuo Christmas Nutcracker Throw Pillow Covers",
    "price": 9.99,
-   "original": null,
-   "discount": null,
+   "original": 16.99,
+   "discount": 41,
    "code": null,
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796796025,
    "url": "https://www.amazon.com/dp/B0CB6JKQ2C?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22853220.thumb",
-   "title_ko": "타투아 크리스마스 호두까기 인형 쿠션 커버 6개입",
+   "image": "https://m.media-amazon.com/images/I/81Dn9b17aRL._AC_SL1500_.jpg",
+   "title_ko": "Tatuo 크리스마스 호두까기 인형 쿠션 커버 6개입",
    "cat": "living",
    "feed_price": 9.99,
    "feed_pct": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음",
+   "why": "별점 4.0 미만 또는 리뷰 50개 미만",
    "feed_orig": null,
    "good": false,
-   "rejudge": true
+   "checked_at": 1796811391,
+   "rating": 4.5,
+   "reviews": 26,
+   "amz_price": 9.99,
+   "list_price": 16.99,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/81Dn9b17aRL._AC_SL1500_.jpg",
+   "kind": "list"
   },
   {
    "asin": "B079QKV98M",
@@ -4751,7 +4960,7 @@
    "posted": 1796795593,
    "url": "https://www.amazon.com/dp/B0DLM84VGY?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81+QwNj75lL._AC_SL1500_.jpg",
-   "title_ko": "유로나 하트 오너먼트 24개입",
+   "title_ko": "Yuronam 하트 오너먼트 24개입",
    "cat": "living",
    "feed_price": 5.59,
    "feed_pct": null,
@@ -4767,8 +4976,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/81+QwNj75lL._AC_SL1500_.jpg",
    "kind": "typical",
    "price_at": 1796809208,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0DJVQG5H8",
@@ -4782,15 +4990,14 @@
    "posted": 1796795348,
    "url": "https://www.amazon.com/dp/B0DJVQG5H8?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22853118.thumb",
-   "title_ko": "엑스펜 아티스트 15.6 프로 V2 드로잉 태블릿",
+   "title_ko": "XPPen Artist 15.6 Pro V2 액정 태블릿",
    "cat": "etc",
    "feed_price": 272.99,
    "feed_pct": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
    "feed_orig": null,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0BRNWSVTV",
@@ -4804,7 +5011,7 @@
    "posted": 1796795247,
    "url": "https://www.amazon.com/dp/B0BRNWSVTV?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/51udWh6apRL._AC_SL1280_.jpg",
-   "title_ko": "키친에이드 7쿼터 볼리프트 스탠드 믹서 (KSM70SKXX)",
+   "title_ko": "KitchenAid 7쿼트 볼리프트 스탠드 믹서 KSM70SKXX",
    "cat": "living",
    "feed_price": 479.99,
    "feed_pct": null,
@@ -4820,8 +5027,7 @@
    "kind": "list",
    "price_at": 1796804968,
    "feed_orig": 649.99,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0DBXKC65R",
@@ -4864,7 +5070,7 @@
    "posted": 1796795113,
    "url": "https://www.amazon.com/dp/B08SK284FW?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71WV3vJB5nL._AC_SL1500_.jpg",
-   "title_ko": "레이스 인 아이스 트랙션 클리트 2개입",
+   "title_ko": "LACE INN 10스터드 아이젠 스파이크 2팩",
    "feed_price": 6.49,
    "feed_pct": 81,
    "ok": false,
@@ -4874,7 +5080,6 @@
    "feed_orig": 35.0,
    "kind": "list",
    "good": false,
-   "rejudge": true,
    "checked_at": 1796810223,
    "rating": 4.0,
    "reviews": 1017,
@@ -4895,7 +5100,7 @@
    "posted": 1796795094,
    "url": "https://www.amazon.com/dp/B0DD5ZZR6S?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22853076.thumb",
-   "title_ko": "가민 피닉스 8 솔라 사파이어 47mm 티타늄",
+   "title_ko": "Garmin fēnix 8 솔라 사파이어 스마트워치 47mm (티타늄)",
    "feed_price": 749.99,
    "feed_pct": null,
    "ok": false,
@@ -4903,8 +5108,7 @@
    "cat_guess": "etc",
    "cat": "etc",
    "feed_orig": null,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0D2S5PTYZ",
@@ -4946,7 +5150,7 @@
    "posted": 1796794803,
    "url": "https://www.amazon.com/dp/B0017DBK0S?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22852998.thumb",
-   "title_ko": "샤피 노출형 유성 매직 12개입",
+   "title_ko": "Sharpie 노크식 유성매직 12자루 세트",
    "feed_price": 14.24,
    "feed_pct": null,
    "ok": false,
@@ -4954,8 +5158,7 @@
    "cat_guess": "etc",
    "cat": "etc",
    "feed_orig": null,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B089XDY3Z2",
@@ -4969,7 +5172,7 @@
    "posted": 1796794797,
    "url": "https://www.amazon.com/dp/B089XDY3Z2?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22852974.thumb",
-   "title_ko": "플레임 킹 2웨이 프로판 탱크 Y자 스플리터 어댑터",
+   "title_ko": "Flame King 프로판 가스통 2구 Y 분배기 어댑터",
    "feed_price": 14.89,
    "feed_pct": 57,
    "ok": false,
@@ -4979,7 +5182,6 @@
    "feed_orig": 35.0,
    "kind": "list",
    "good": false,
-   "rejudge": true,
    "price_basis": "post"
   },
   {
@@ -5024,7 +5226,7 @@
    "posted": 1796794203,
    "url": "https://www.amazon.com/dp/B01HY531S6?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/91V3MOVA4LL._AC_SL1500_.jpg",
-   "title_ko": "스튜맥 기타 테크니션 드라이버 렌치 39종 세트",
+   "title_ko": "StewMac 기타 정비 스크루드라이버 및 렌치 세트 39피스",
    "feed_price": 47.99,
    "feed_pct": null,
    "checked_at": 1796804273,
@@ -5041,8 +5243,7 @@
    "cat_guess": "etc",
    "cat": "etc",
    "feed_orig": 73.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0GD2LJ98N",
@@ -5077,7 +5278,7 @@
    "posted": 1796794145,
    "url": "https://www.amazon.com/dp/B0F1F9ZPT1?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/813ZHbEWlcL._AC_SL1500_.jpg",
-   "title_ko": "셰어콘 크리스마스 볼 오너먼트 골드 & 블랙 145개입 세트",
+   "title_ko": "Shareconn 크리스마스 볼 오너먼트 세트 145개입",
    "feed_price": 19.99,
    "feed_pct": null,
    "ok": false,
@@ -5093,8 +5294,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/813ZHbEWlcL._AC_SL1500_.jpg",
    "kind": "list",
    "feed_orig": 49.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0F6723TF4",
@@ -5108,7 +5308,7 @@
    "posted": 1796794083,
    "url": "https://www.amazon.com/dp/B0F6723TF4?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61+X8ju+dAL._AC_SL1500_.jpg",
-   "title_ko": "가민 인스팅트 3 택티컬 솔라 50mm",
+   "title_ko": "Garmin 인스팅트 3 택티컬 솔라 스마트워치 50mm",
    "feed_price": 399.99,
    "feed_pct": null,
    "ok": false,
@@ -5125,8 +5325,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/61+X8ju+dAL._AC_SL1500_.jpg",
    "kind": "list",
    "price_at": 1796808884,
-   "good": true,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0FB2L7CC6",
@@ -5204,26 +5403,41 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "IMALENT LD70 포켓 EDC 플래시라이트",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0D1VZ9SQ4",
    "title": "Shark Steam & Scrub with Steam Blaster Technology, White, S8201 All-in-One Hard Floor Steam Mop with 3 Steam Modes & LED Headlights",
    "price": 129.99,
-   "original": null,
-   "discount": null,
+   "original": 189.99,
+   "discount": 32,
    "code": null,
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796793670,
    "url": "https://www.amazon.com/dp/B0D1VZ9SQ4?tag=mikookzip-20",
-   "image": null,
+   "image": "https://m.media-amazon.com/images/I/71CbRYRP-FL._AC_SL1500_.jpg",
    "feed_price": 129.99,
    "feed_pct": null,
    "feed_orig": null,
-   "ok": false,
-   "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "living"
+   "ok": true,
+   "why": "",
+   "cat_guess": "living",
+   "checked_at": 1796811391,
+   "rating": 4.5,
+   "reviews": 2711,
+   "amz_price": 129.99,
+   "list_price": 189.99,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/71CbRYRP-FL._AC_SL1500_.jpg",
+   "kind": "list",
+   "price_at": 1796811391,
+   "title_ko": "Shark 스팀 앤 스크럽 올인원 하드플로어 스팀 물걸레 청소기",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B0DFD23L8J",
@@ -5315,28 +5529,40 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "Lomotech 배터리식 레드 크리스마스 조명 4팩",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0F1V1JZZP",
    "title": "3-Oz ProClearz Laser Spray Antifungal Treatment",
    "price": 4.34,
-   "original": 35.0,
-   "discount": 88,
+   "original": 6.58,
+   "discount": 34,
    "code": null,
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796792834,
    "url": "https://www.amazon.com/dp/B0F1V1JZZP?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/2/0/5/3/8/1/8/4/300x300/22852602.thumb",
+   "image": "https://m.media-amazon.com/images/I/61biu3N95dL._SL1500_.jpg",
    "feed_price": 4.34,
    "feed_pct": 88,
    "feed_orig": 35.0,
    "ok": false,
-   "why": "할인율 과장 의심 (70% 초과)",
-   "kind": "list",
-   "price_basis": "post",
-   "cat_guess": "etc"
+   "why": "별점 4.0 미만 또는 리뷰 50개 미만",
+   "kind": "typical",
+   "cat_guess": "etc",
+   "checked_at": 1796811391,
+   "rating": 3.9,
+   "reviews": 153,
+   "amz_price": 4.34,
+   "list_price": 6.58,
+   "list_kind": "typical",
+   "amz_image": "https://m.media-amazon.com/images/I/61biu3N95dL._SL1500_.jpg",
+   "title_ko": "ProClearz 레이저 스프레이 항진균제 88ml",
+   "cat": "beauty",
+   "good": false
   },
   {
    "asin": "B0GKBV8H3H",
@@ -5378,7 +5604,7 @@
    "posted": 1796792728,
    "url": "https://www.amazon.com/dp/B0DB1FDJ9C?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71GkVlCHO9L._AC_SL1500_.jpg",
-   "title_ko": "핏플람 5in1 조절식 아령 덤벨 세트 45파운드",
+   "title_ko": "FITPLAM 5-in-1 조절식 덤벨 세트 45파운드",
    "rating": 4.5,
    "reviews": 1562,
    "checked_at": 1796804273,
@@ -5393,8 +5619,7 @@
    "kind": "code",
    "price_at": 1796804273,
    "feed_orig": 79.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0DSJ9C93L",
@@ -5463,7 +5688,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "Yookat 미니 크리스마스 트리 & 오너먼트 세트 51개입",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0D4B6VX6R",
@@ -5512,7 +5740,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "크리스마스 테이블 러너",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B002N5MI96",
@@ -5613,15 +5844,14 @@
    "posted": 1796790722,
    "url": "https://www.amazon.com/dp/B0FJFJVZBF?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22784031.thumb",
-   "title_ko": "지 그래듀얼 남성용 플리스 쿼터집 풀오버",
+   "title_ko": "G Gradual 남성 플리스 쿼터집 풀오버",
    "cat": "fashion",
    "feed_price": 17.0,
    "feed_pct": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
    "feed_orig": null,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0DT4ZTGYS",
@@ -5649,7 +5879,10 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_at": 1796810657,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Klein Tools 2.8mm 카펜터 샤프 펜슬",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B000JLIRT6",
@@ -5669,9 +5902,12 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796790616,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "price_basis": "post",
+   "title_ko": "아마존 정기배송 딜",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B07WSTZ95G",
@@ -5697,7 +5933,10 @@
    "ok": false,
    "why": "할인 없음",
    "kind": "list",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "솔틴 크래커",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B000Q3R6KS",
@@ -5717,8 +5956,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "food",
    "price_basis": "post",
-   "cat_guess": "food"
+   "title_ko": "Hunt's 토마토 소스 8oz",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B0FN3SC7L8",
@@ -5814,7 +6056,7 @@
    "posted": 1796789639,
    "url": "https://www.amazon.com/dp/B01BNDNIX8?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71mX9I0qIFL._SL1500_.jpg",
-   "title_ko": "잭 링크스 할라피뇨 비프 & 치즈 스틱 1.2oz 16개입",
+   "title_ko": "Jack Link's 할라피뇨 비프 & 치즈 스틱 1.2oz 16팩",
    "feed_price": 13.8,
    "feed_pct": null,
    "ok": false,
@@ -5830,8 +6072,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/71mX9I0qIFL._SL1500_.jpg",
    "kind": "typical",
    "feed_orig": null,
-   "good": false,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B078BXTF7N",
@@ -5881,8 +6122,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "beauty",
    "price_basis": "post",
-   "cat_guess": "beauty"
+   "title_ko": "A+D 항균 하이드로겔 차아염소산 스킨 스프레이 4oz",
+   "cat": "beauty",
+   "good": false
   },
   {
    "asin": "B0H1DQ3QH5",
@@ -5930,8 +6174,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "etc",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "title_ko": "Sir Kensington's 아보카도 오일 마요네즈 354ml",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0H6DY1MQX",
@@ -5945,7 +6192,7 @@
    "posted": 1796789245,
    "url": "https://www.amazon.com/dp/B0H6DY1MQX?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61rM6LWiF5L._AC_SL1500_.jpg",
-   "title_ko": "wurkkos HD10 USB-C 충전식 LED 플래시라이트",
+   "title_ko": "Wurkkos HD10 충전식 LED 플래시라이트 헤드램프",
    "feed_price": 18.45,
    "feed_pct": null,
    "ok": false,
@@ -5961,8 +6208,7 @@
    "kind": "typical",
    "cat": "etc",
    "feed_orig": 20.49,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0D2PMH1NT",
@@ -6005,15 +6251,24 @@
    "source": "Slickdeals",
    "posted": 1796788914,
    "url": "https://www.amazon.com/dp/B01NBJZ2F8?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22852014.thumb",
+   "image": "https://m.media-amazon.com/images/I/71WMQYPlLnL._AC_SL1500_.jpg",
    "feed_price": 20.36,
    "feed_pct": 5,
    "feed_orig": null,
    "ok": false,
-   "why": "할인 작음",
+   "why": "할인 없음",
    "kind": "list",
-   "price_basis": "post",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "checked_at": 1796811391,
+   "rating": 4.8,
+   "reviews": 38509,
+   "amz_price": 28.76,
+   "list_price": null,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/71WMQYPlLnL._AC_SL1500_.jpg",
+   "title_ko": "20 Mule Team 붕사 가루 세탁 부스터 65oz 4팩",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0FSKCYGVJ",
@@ -6057,7 +6312,7 @@
    "posted": 1796788769,
    "url": "https://www.amazon.com/dp/B0014EW4W8?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/811KYid05uL._SL1500_.jpg",
-   "title_ko": "캠벨 척키 치킨 수프 18.8oz 12개입",
+   "title_ko": "Campbell's 청키 치킨 수프 533g 12캔",
    "feed_price": 18.05,
    "feed_pct": 15,
    "ok": false,
@@ -6073,8 +6328,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/811KYid05uL._SL1500_.jpg",
    "kind": "typical",
    "feed_orig": 23.76,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B003DTLU7W",
@@ -6109,7 +6363,7 @@
    "posted": 1796788550,
    "url": "https://www.amazon.com/dp/B07Z4G612W?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61uajmnAXpL._AC_SL1000_.jpg",
-   "title_ko": "스킬 파워코어 12V 컴팩트 타이어 공기주입기",
+   "title_ko": "Skil PWR Core 12V 컴팩트 타이어 공기주입기 베어툴",
    "feed_price": 30.0,
    "feed_pct": null,
    "ok": false,
@@ -6126,8 +6380,7 @@
    "kind": "list",
    "price_at": 1796807004,
    "feed_orig": 54.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B006PKXVAA",
@@ -6208,7 +6461,10 @@
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "OGX 케라틴 오일 안티 브레이키지 컨디셔너 13oz",
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B0FQN7SNTD",
@@ -6386,7 +6642,7 @@
    "posted": 1796787344,
    "url": "https://www.amazon.com/dp/B0H7BHDK3W?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71xasxabJHL._AC_SL1500_.jpg",
-   "title_ko": "세시 무선 플라스틱 용접기 수리 키트",
+   "title_ko": "SEESII 무선 플라스틱 용접 수리 키트",
    "feed_price": 25.2,
    "feed_pct": null,
    "ok": false,
@@ -6403,32 +6659,37 @@
    "kind": "code",
    "price_at": 1796806447,
    "feed_orig": 41.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0GY8HF2NF",
    "title": "45\"x16\" Homelove Dishwasher-Friendly Food Warming Mat",
    "price": 32.47,
-   "original": 55.98,
+   "original": 55.99,
    "discount": 42,
    "code": "FL5W09M3",
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796787085,
    "url": "https://www.amazon.com/dp/B0GY8HF2NF?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/9/3/0/4/6/1/9/300x300/22851495.thumb",
+   "image": "https://m.media-amazon.com/images/I/81Onn88LNrL._AC_SL1500_.jpg",
    "title_ko": "홈러브 식기 세척 가능 푸드 워밍 매트 45x16인치",
    "cat": "living",
    "feed_price": 32.47,
    "feed_pct": 42,
    "good": false,
    "feed_orig": null,
+   "checked_at": 1796811391,
+   "rating": 4.5,
+   "reviews": 356,
+   "amz_price": 55.99,
+   "list_price": 99.99,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/81Onn88LNrL._AC_SL1500_.jpg",
    "ok": false,
    "why": "구린 상품 (AI 판정)",
-   "kind": "list",
-   "price_basis": "post",
-   "price_at": 1796787085
+   "kind": "code",
+   "price_at": 1796811391
   },
   {
    "asin": "B0FR7Q5RR1",
@@ -6447,7 +6708,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "스마트 스마트폰 연동 새 모이통",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0FQK32FL7",
@@ -6540,7 +6804,7 @@
    "posted": 1796786085,
    "url": "https://www.amazon.com/dp/B0BK3GXY5B?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/1/8/2/8/3/4/300x300/22851321.thumb",
-   "title_ko": "더 라이브 한정판 스틸북 4K UHD + 블루레이",
+   "title_ko": "화씨 451 (They Live) 한정판 스틸북 4K UHD + 블루레이",
    "feed_price": 20.49,
    "feed_pct": null,
    "ok": false,
@@ -6548,8 +6812,7 @@
    "cat_guess": "etc",
    "cat": "etc",
    "feed_orig": null,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B074H6X5HF",
@@ -6569,8 +6832,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "food",
    "price_basis": "post",
-   "cat_guess": "food"
+   "title_ko": "365 by Whole Foods Market 유기농 해선장 10oz",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B01LYNW421",
@@ -6592,7 +6858,10 @@
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796785800,
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "Beckham Hotel Collection 호텔 베개 2개입",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B0GYMQDH39",
@@ -6642,8 +6911,11 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
+   "cat_guess": "living",
    "price_basis": "post",
-   "cat_guess": "living"
+   "title_ko": "KitchenAid Y자 감자칼 필러",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B0DT4F2NM9",
@@ -6657,15 +6929,14 @@
    "posted": 1796785077,
    "url": "https://www.amazon.com/dp/B0DT4F2NM9?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/0/4/4/1/0/9/7/300x300/22850955.thumb",
-   "title_ko": "앤커 사운드코어 리버티 5 ANC 이어버드",
+   "title_ko": "Anker Soundcore Liberty 5 노이즈 캔슬링 무선 이어폰",
    "cat": "etc",
    "feed_price": 69.99,
    "feed_pct": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
    "feed_orig": null,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0GHSY513Z",
@@ -6759,7 +7030,7 @@
    "posted": 1796784027,
    "url": "https://www.amazon.com/dp/B07PYLKTD8?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/411pmoqiu3L._AC_SL1024_.jpg",
-   "title_ko": "애플 에어팟 무선 충전 케이스 1세대 및 2세대",
+   "title_ko": "Apple 에어팟 무선 충전 케이스 (1·2세대)",
    "cat": "etc",
    "feed_price": 29.0,
    "feed_pct": 17,
@@ -6774,8 +7045,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/411pmoqiu3L._AC_SL1024_.jpg",
    "kind": "list",
    "feed_orig": 35.0,
-   "good": true,
-   "rejudge": true
+   "good": true
   },
   {
    "asin": "B0DHFRVW8M",
@@ -6827,7 +7097,8 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "typical",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "title_ko": "Amazon Basics 65W GaN USB-C 충전기"
   },
   {
    "asin": "B0CS8FFC1W",
@@ -6899,8 +7170,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "etc",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "title_ko": "Purolator 오일 필터 TL14610",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0HMD3RLJS",
@@ -6914,15 +7188,14 @@
    "posted": 1796783349,
    "url": "https://www.amazon.com/dp/B0HMD3RLJS?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22850712.thumb",
-   "title_ko": "베이스어스 25000mAh 145W 노트북 보조배터리",
+   "title_ko": "Baseus 145W 노트북 보조배터리 25000mAh",
    "cat": "etc",
    "feed_price": 44.29,
    "feed_pct": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
    "feed_orig": null,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0F79V9ZW4",
@@ -6957,7 +7230,7 @@
    "posted": 1796783074,
    "url": "https://www.amazon.com/dp/B0DX8N812D?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71+OAdr+TjL._SL1500_.jpg",
-   "title_ko": "크래프트 낫코 오리지널 식물성 맥앤치즈 컵 2.05oz 4개입",
+   "title_ko": "Kraft NotCo 플랜트 베이스드 맥앤치즈 컵 2.05oz 4팩",
    "feed_price": 2.45,
    "feed_pct": 93,
    "ok": false,
@@ -6973,8 +7246,7 @@
    "amz_image": "https://m.media-amazon.com/images/I/71+OAdr+TjL._SL1500_.jpg",
    "kind": "list",
    "feed_orig": 35.0,
-   "good": true,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0CNB261KH",
@@ -7044,7 +7316,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "북 디자인 스탠드 도마 세트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0GS5GYYVQ",
@@ -7063,7 +7338,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Baseus PicoGo 45W 보조배터리 10000mAh AR11",
+   "cat": "etc",
+   "good": true
   },
   {
    "asin": "B0F4X4CJVR",
@@ -7082,7 +7360,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "라스트 보이지 오브 더 데메테르 한정판 스틸북 4K UHD + 블루레이",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B07Y9S6NGG",
@@ -7295,11 +7576,14 @@
    "feed_pct": 40,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796778882,
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "price_basis": "post",
+   "title_ko": "Bestier 트윈 쿨링 젤 메모리폼 매트리스 토퍼",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0F771G1CD",
@@ -7338,11 +7622,14 @@
    "feed_pct": 57,
    "feed_orig": 70.0,
    "ok": false,
-   "why": "인기 생활템 아님",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796778600,
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "XL 전동 공구 정리함 거치대",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0GXZTP81N",
@@ -7356,21 +7643,24 @@
    "posted": 1796778600,
    "url": "https://www.amazon.com/dp/B0GXZTP81N?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71-uPUlvXdL._AC_SL1374_.jpg",
-   "feed_price": 23.99,
-   "feed_pct": 52,
-   "feed_orig": 50.0,
-   "checked_at": 1796810657,
    "rating": 4.6,
    "reviews": 486,
+   "checked_at": 1796810657,
    "amz_price": 39.98,
    "list_price": 49.99,
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/71-uPUlvXdL._AC_SL1374_.jpg",
+   "feed_price": 23.99,
+   "feed_pct": 52,
+   "feed_orig": 50.0,
    "ok": false,
    "why": "카테고리 제외",
    "kind": "code",
    "price_at": 1796810657,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "무선 조각펜 핸드 인그레이빙 툴",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0CPP4L531",
@@ -7425,20 +7715,32 @@
    "asin": "B0GVDDW32G",
    "title": "Viral Silicone Spoonula Set",
    "price": 8.0,
-   "original": null,
-   "discount": null,
+   "original": 14.99,
+   "discount": 47,
    "code": "DEZ2BCPT",
    "clip": false,
    "source": "Hip2Save",
    "posted": 1796777400,
    "url": "https://www.amazon.com/dp/B0GVDDW32G?tag=mikookzip-20",
-   "image": null,
+   "image": "https://m.media-amazon.com/images/I/71piLjPp0QL._AC_SL1500_.jpg",
    "feed_price": 8.0,
    "feed_pct": null,
    "feed_orig": null,
+   "checked_at": 1796811391,
+   "rating": 4.8,
+   "reviews": 533,
+   "amz_price": 14.99,
+   "list_price": null,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/71piLjPp0QL._AC_SL1500_.jpg",
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "why": "구린 상품 (AI 판정)",
+   "kind": "code",
+   "price_at": 1796811391,
+   "cat_guess": "etc",
+   "title_ko": "바이럴 실리콘 스푼 스패출러 세트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0FF59LBYZ",
@@ -7573,7 +7875,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Kodak 디지털 토이 카메라",
+   "cat": "etc",
+   "good": true
   },
   {
    "asin": "B0FY4CZMTF",
@@ -7586,15 +7891,23 @@
    "source": "Slickdeals",
    "posted": 1796776115,
    "url": "https://www.amazon.com/dp/B0FY4CZMTF?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22849515.thumb",
+   "image": "https://m.media-amazon.com/images/I/71vFdjxkJtL._AC_SL1500_.jpg",
    "title_ko": "허드슨 베이비 코튼 플란넬 턱받이 12개입",
    "cat": "living",
    "feed_price": 5.26,
    "good": false,
    "feed_pct": null,
    "feed_orig": null,
+   "checked_at": 1796811391,
+   "rating": 4.2,
+   "reviews": 519,
+   "amz_price": 17.99,
+   "list_price": null,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/71vFdjxkJtL._AC_SL1500_.jpg",
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "할인 없음",
+   "kind": "list"
   },
   {
    "asin": "B0GJFNB329",
@@ -7608,7 +7921,7 @@
    "posted": 1796775952,
    "url": "https://www.amazon.com/dp/B0GJFNB329?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71K+SKVRIyL._SL1500_.jpg",
-   "title_ko": "디어 헌터 한정판 스틸북 4K UHD 블루레이",
+   "title_ko": "디어 헌터 한정판 스틸북 4K UHD + 블루레이",
    "feed_price": 21.49,
    "feed_pct": null,
    "ok": false,
@@ -7625,8 +7938,7 @@
    "price_at": 1796804968,
    "cat": "etc",
    "feed_orig": 23.99,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0F2G2CB2S",
@@ -7672,31 +7984,46 @@
    "feed_price": 1.42,
    "feed_pct": 33,
    "feed_orig": 2.11,
-   "ok": false,
-   "why": "카테고리 제외",
+   "ok": true,
+   "why": "",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796775600,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Jet-Puffed 마시멜로 비츠 쉐이커",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0CRTYZG5C",
    "title": "soundcore P30i by Anker Noise Cancelling Earbuds, Hands-Free Viewing | Strong and Smart Noise Cancelling, Powerful Bass, 45H Playtime",
    "price": 24.99,
-   "original": null,
-   "discount": null,
+   "original": 49.99,
+   "discount": 50,
    "code": null,
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796775067,
    "url": "https://www.amazon.com/dp/B0CRTYZG5C?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/7/9/3/8/8/9/1/300x300/22849221.thumb",
+   "image": "https://m.media-amazon.com/images/I/51HbL1WS+KL._AC_SL1500_.jpg",
    "feed_price": 24.99,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "why": "카테고리 제외",
+   "cat_guess": "etc",
+   "checked_at": 1796811391,
+   "rating": 4.3,
+   "reviews": 49741,
+   "amz_price": 24.99,
+   "list_price": 49.99,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/51HbL1WS+KL._AC_SL1500_.jpg",
+   "kind": "list",
+   "price_at": 1796811391,
+   "title_ko": "Anker soundcore P30i 노이즈 캔슬링 무선 이어폰",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B088N719GQ",
@@ -7713,12 +8040,15 @@
    "feed_price": 3.0,
    "feed_pct": 30,
    "feed_orig": 4.28,
-   "ok": true,
-   "why": "",
+   "ok": false,
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796775000,
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "title_ko": "Prego 패밀리 사이즈 파스타 소스",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B0D49PM7SR",
@@ -7761,7 +8091,7 @@
    "posted": 1796774566,
    "url": "https://www.amazon.com/dp/B0BLHW7JZM?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/516BxjuNE7L._AC_SL1485_.jpg",
-   "title_ko": "디 오디너리 멀티 펩타이드 + 히알루론산 안티에이징 페이스 세럼 (1 oz)",
+   "title_ko": "The Ordinary 멀티 펩타이드 + HA 안티에이징 페이스 세럼 1oz",
    "rating": 4.7,
    "reviews": 3941,
    "checked_at": 1796805624,
@@ -7774,7 +8104,8 @@
    "feed_orig": 35.0,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": true
   },
   {
    "asin": "B004IJK6YO",
@@ -7788,7 +8119,7 @@
    "posted": 1796774357,
    "url": "https://www.amazon.com/dp/B004IJK6YO?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/811vjmTLx5L._SL1500_.jpg",
-   "title_ko": "레니 앤 라리스 컴플리트 쿠키 피넛버터 12개입 (4 oz)",
+   "title_ko": "Lenny & Larry's 더 컴플리트 프로틴 쿠키 피넛버터 4oz 12개입",
    "rating": 4.4,
    "reviews": 2066,
    "checked_at": 1796810223,
@@ -7800,10 +8131,11 @@
    "feed_price": 8.59,
    "feed_pct": 75,
    "feed_orig": 35.0,
-   "ok": false,
-   "why": "AI 판정 대기",
+   "ok": true,
+   "why": "",
    "kind": "typical",
-   "price_at": 1796810223
+   "price_at": 1796810223,
+   "good": true
   },
   {
    "asin": "B0G4V5X47W",
@@ -7839,23 +8171,32 @@
    "asin": "B0FW4RNR8Z",
    "title": "Collapsible Laundry Hamper 2-Pack",
    "price": 9.99,
-   "original": 11.99,
-   "discount": 17,
+   "original": 12.99,
+   "discount": 23,
    "code": null,
    "clip": false,
    "source": "Hip2Save",
    "posted": 1796773800,
    "url": "https://www.amazon.com/dp/B0FW4RNR8Z?tag=mikookzip-20",
-   "image": null,
+   "image": "https://m.media-amazon.com/images/I/71nrS43g0fL._AC_SL1500_.jpg",
    "feed_price": 9.99,
    "feed_pct": 17,
    "feed_orig": 11.99,
+   "checked_at": 1796811391,
+   "rating": 4.4,
+   "reviews": 39473,
+   "amz_price": 9.99,
+   "list_price": 12.99,
+   "list_kind": "typical",
+   "amz_image": "https://m.media-amazon.com/images/I/71nrS43g0fL._AC_SL1500_.jpg",
    "ok": false,
-   "why": "인기 생활템 아님",
-   "kind": "list",
-   "price_basis": "post",
-   "price_at": 1796773800,
-   "cat_guess": "living"
+   "why": "구린 상품 (AI 판정)",
+   "kind": "typical",
+   "price_at": 1796811391,
+   "cat_guess": "living",
+   "title_ko": "접이식 빨래 바구니 햄퍼 2개입",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B074H76RM2",
@@ -7868,35 +8209,53 @@
    "source": "Slickdeals",
    "posted": 1796773640,
    "url": "https://www.amazon.com/dp/B074H76RM2?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/3/5/9/0/8/1/7/9/300x300/22848900.thumb",
-   "title_ko": "365 홀푸드 마켓 이중 지퍼 샌드위치 보관 백 100매",
+   "image": "https://m.media-amazon.com/images/I/51XZQuznE+L._AC_SL1000_.jpg",
+   "title_ko": "365 by Whole Foods Market 더블 지퍼 샌드위치 백 100매",
    "cat": "living",
    "feed_price": 2.37,
    "feed_pct": 93,
    "feed_orig": 35.0,
+   "checked_at": 1796811391,
+   "rating": 4.6,
+   "reviews": 5136,
+   "amz_price": 3.39,
+   "list_price": null,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/51XZQuznE+L._AC_SL1000_.jpg",
    "ok": false,
-   "why": "할인율 과장 의심 (70% 초과)",
+   "why": "할인 없음",
    "kind": "list",
-   "price_basis": "post"
+   "good": false
   },
   {
    "asin": "B0DNST68C1",
    "title": "UGREEN 65W GaN 5-Port USB-C Charging Station",
    "price": 29.99,
-   "original": null,
-   "discount": null,
+   "original": 31.49,
+   "discount": 5,
    "code": "2S81GUY5",
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796773575,
    "url": "https://www.amazon.com/dp/B0DNST68C1?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/3/0/4/4/1/0/9/7/300x300/22848897.thumb",
+   "image": "https://m.media-amazon.com/images/I/51FmT5pGccL._AC_SL1500_.jpg",
    "feed_price": 29.99,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "why": "할인 작음",
+   "cat_guess": "etc",
+   "checked_at": 1796811391,
+   "rating": 4.5,
+   "reviews": 202,
+   "amz_price": 31.49,
+   "list_price": 39.99,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/51FmT5pGccL._AC_SL1500_.jpg",
+   "kind": "code",
+   "title_ko": "UGREEN 65W GaN 5포트 USB-C 멀티 충전기",
+   "cat": "etc",
+   "good": true
   },
   {
    "asin": "B000ER5EKA",
@@ -7910,7 +8269,7 @@
    "posted": 1796773545,
    "url": "https://www.amazon.com/dp/B000ER5EKA?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81uXuDKPRLL._SL1500_.jpg",
-   "title_ko": "어스베스트 유기농 써니데이즈 딸기 유아용 스낵바 42개입",
+   "title_ko": "Earth's Best 유기농 써니 데이즈 딸기 스낵바 42개입",
    "rating": 4.6,
    "reviews": 1730,
    "checked_at": 1796804968,
@@ -7923,7 +8282,8 @@
    "feed_orig": 35.0,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0F3X74WT9",
@@ -7972,7 +8332,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Amazon Basics 2.0 채널 스테레오 컴퓨터 스피커 (블랙)",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0C9J518XM",
@@ -7991,7 +8354,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "DIY 저널 다이어리 꾸미기 키트",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0GT8QL669",
@@ -8010,7 +8376,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Greenworks 80V 54인치 제로턴 승용 잔디깎이 + 배터리 및 충전기",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0C42LDCM9",
@@ -8054,7 +8423,7 @@
    "posted": 1796771877,
    "url": "https://www.amazon.com/dp/B0GKCHTJWY?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22848420.thumb",
-   "title_ko": "캠벨 농축 스머더드 치킨 소스 12개입 (10.5 oz)",
+   "title_ko": "Campbell's 콘덴스드 스머더드 치킨 소스 10.5oz 12팩",
    "cat": "food",
    "feed_price": 15.06,
    "feed_pct": 57,
@@ -8062,7 +8431,8 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": false
   },
   {
    "asin": "B08CY8GB15",
@@ -8081,7 +8451,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Zoom V3 스트리밍 및 라이브 보컬 프로세서",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0FWVBJR3Z",
@@ -8116,21 +8489,32 @@
   {
    "asin": "B000BPCWQY",
    "title": "Frost King SP57/11C 3\" Thick Water Heater Insulation Blanket (48\" x 75\", R10)",
-   "price": 23.79,
-   "original": null,
-   "discount": null,
+   "price": 32.54,
+   "original": 34.74,
+   "discount": 6,
    "code": null,
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796771505,
    "url": "https://www.amazon.com/dp/B000BPCWQY?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22848300.thumb",
+   "image": "https://m.media-amazon.com/images/I/61aLhXgaEGL._AC_SL1000_.jpg",
    "feed_price": 23.79,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "food"
+   "why": "할인 작음",
+   "cat_guess": "food",
+   "checked_at": 1796811391,
+   "rating": 4.2,
+   "reviews": 2278,
+   "amz_price": 32.54,
+   "list_price": 34.74,
+   "list_kind": "typical",
+   "amz_image": "https://m.media-amazon.com/images/I/61aLhXgaEGL._AC_SL1000_.jpg",
+   "kind": "typical",
+   "title_ko": "Frost King 온수기 단열 블랭킷",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B01MU831Q2",
@@ -8148,11 +8532,14 @@
    "feed_pct": 37,
    "feed_orig": 7.99,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796771400,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "휴대용 미니 반느질 키트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0DVGYRRB1",
@@ -8196,7 +8583,7 @@
    "posted": 1796770844,
    "url": "https://www.amazon.com/dp/B0H95F5B3P?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81-+cBj5jsL._AC_SL1500_.jpg",
-   "title_ko": "노아앤포우 4단 광폭 강아지 침대 계단",
+   "title_ko": "Noah & Paw 침대용 와이드 강아지 4단 계단",
    "rating": 4.2,
    "reviews": 41,
    "checked_at": 1796805624,
@@ -8210,7 +8597,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B085YWLJC1",
@@ -8224,7 +8612,7 @@
    "posted": 1796770422,
    "url": "https://www.amazon.com/dp/B085YWLJC1?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71+MCPZ5YSL._AC_SL1500_.jpg",
-   "title_ko": "에센셜 남성용 셰르파 안감 풀오버 후디",
+   "title_ko": "Amazon Essentials 남성 셰르파 안감 풀오버 후디",
    "rating": 4.6,
    "reviews": 14064,
    "checked_at": 1796807354,
@@ -8237,7 +8625,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B08RSVNR3D",
@@ -8256,7 +8645,10 @@
    "feed_price": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "title_ko": "Amazon Grocery 마시멜로우",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B0D9JMJ4TR",
@@ -8270,7 +8662,7 @@
    "posted": 1796770056,
    "url": "https://www.amazon.com/dp/B0D9JMJ4TR?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71IN-KV2LjL._AC_SL1200_.jpg",
-   "title_ko": "아토이드 모드 크리스마스 주방 타월 6매 (블랙/베이지)",
+   "title_ko": "Artoid Mode 크리스마스 주방 키친타올 6장 세트",
    "rating": 4.1,
    "reviews": 94,
    "checked_at": 1796805624,
@@ -8284,7 +8676,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 작음",
-   "kind": "typical"
+   "kind": "typical",
+   "good": false
   },
   {
    "asin": "B08WR5J62L",
@@ -8298,7 +8691,7 @@
    "posted": 1796769959,
    "url": "https://www.amazon.com/dp/B08WR5J62L?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/5/6/4/5/1/8/7/300x300/22848057.thumb",
-   "title_ko": "치킨오브더씨 물에 담긴 참치 10개입 (5 oz)",
+   "title_ko": "Chicken of the Sea 청크 라이트 참치캔 5oz 10팩",
    "cat": "food",
    "feed_price": 7.41,
    "feed_pct": 79,
@@ -8306,7 +8699,8 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": false
   },
   {
    "asin": "B0009KEYQM",
@@ -8326,8 +8720,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "living",
    "price_basis": "post",
-   "cat_guess": "living"
+   "title_ko": "Olympia Tools 11인치 락킹 C클램프 플라이어",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0887VQHW7",
@@ -8341,7 +8738,7 @@
    "posted": 1796768955,
    "url": "https://www.amazon.com/dp/B0887VQHW7?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81UxRayGPtL._SL1500_.jpg",
-   "title_ko": "맥코믹 컬리너리 자타르 시즈닝 블렌드 (12.5 oz)",
+   "title_ko": "McCormick 자타르 시즈닝 블렌드 12.5oz",
    "rating": 4.5,
    "reviews": 652,
    "checked_at": 1796809208,
@@ -8354,7 +8751,8 @@
    "feed_orig": 35.0,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0FFW2BLBX",
@@ -8368,7 +8766,7 @@
    "posted": 1796768428,
    "url": "https://www.amazon.com/dp/B0FFW2BLBX?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61b7elQMV1L._AC_SL1500_.jpg",
-   "title_ko": "샤크 로켓 유선 스틱 청소기 (그린)",
+   "title_ko": "Shark Rocket 유선 스틱 청소기",
    "rating": 4.4,
    "reviews": 22054,
    "checked_at": 1796805624,
@@ -8381,7 +8779,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": true
   },
   {
    "asin": "B0HJB69GJL",
@@ -8403,7 +8802,10 @@
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796768400,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Apple 에어팟 4세대",
+   "cat": "etc",
+   "good": true
   },
   {
    "asin": "B00DFBDALC",
@@ -8451,11 +8853,14 @@
    "feed_pct": 17,
    "feed_orig": 11.98,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796767800,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "벽면 콘센트 확장 멀티탭 써지 프로텍터",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0CRVTRF3R",
@@ -8499,7 +8904,7 @@
    "posted": 1796767558,
    "url": "https://www.amazon.com/dp/B0F2B5ZL3L?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61j-352BK1L._AC_SL1500_.jpg",
-   "title_ko": "아디다스 클라우드폼 쿠션 삭스",
+   "title_ko": "adidas 클라우드폼 쿠션 삭스",
    "rating": 4.0,
    "reviews": 230,
    "checked_at": 1796806798,
@@ -8513,7 +8918,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "정가 부풀리기 의심",
-   "kind": "list"
+   "kind": "list",
+   "good": true
   },
   {
    "asin": "B0DPX8J3QR",
@@ -8595,7 +9001,10 @@
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796766600,
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "eos 핸드크림",
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B0H3NR1QB1",
@@ -8609,21 +9018,24 @@
    "posted": 1796766566,
    "url": "https://www.amazon.com/dp/B0H3NR1QB1?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81qzYfV6tnL._AC_SL1500_.jpg",
-   "feed_price": 520.0,
-   "feed_pct": null,
-   "feed_orig": null,
-   "checked_at": 1796810657,
    "rating": 4.3,
    "reviews": 131,
+   "checked_at": 1796810657,
    "amz_price": 519.99,
    "list_price": 799.99,
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/81qzYfV6tnL._AC_SL1500_.jpg",
+   "feed_price": 520.0,
+   "feed_pct": null,
+   "feed_orig": null,
    "ok": false,
-   "why": "인기 생활템 아님",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_at": 1796810657,
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "Govee 아웃도어 영구 스트링 라이트 2 Pro 200피트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0FSKH6KNJ",
@@ -8672,7 +9084,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "Ekouaer 여성 반팔 버튼업 파자마 세트",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0FRNNCK1X",
@@ -8686,7 +9101,7 @@
    "posted": 1796766073,
    "url": "https://www.amazon.com/dp/B0FRNNCK1X?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22847481.thumb",
-   "title_ko": "조이졸트 헤이븐 스태커블 플루티드 더블월 유리 커피 머그 2개입 (5.5 oz)",
+   "title_ko": "JoyJolt Haven 이중 유리 머그잔 5.5oz 2개 세트",
    "cat": "living",
    "feed_price": 8.05,
    "feed_pct": 77,
@@ -8694,7 +9109,8 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": false
   },
   {
    "asin": "B0888M5PXB",
@@ -8742,11 +9158,14 @@
    "feed_pct": 55,
    "feed_orig": 20.0,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796766000,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "구급함 응급처치 키트 277피스",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0FWD1LX4C",
@@ -8765,7 +9184,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Apple AirPods 5 ANC 노이즈 캔슬링 이어폰",
+   "cat": "etc",
+   "good": true
   },
   {
    "asin": "B08LX64SJ4",
@@ -8779,7 +9201,7 @@
    "posted": 1796765724,
    "url": "https://www.amazon.com/dp/B08LX64SJ4?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81HS9K0a0iL._SL1500_.jpg",
-   "title_ko": "휘트먼스 밀크 & 다크 초콜릿 샘플러 22조각 (10 oz)",
+   "title_ko": "Whitman's 어소티드 밀크 & 다크 초콜릿 샘플러 10oz",
    "rating": 4.4,
    "reviews": 1947,
    "checked_at": 1796804968,
@@ -8792,7 +9214,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0FW52YNKV",
@@ -8828,20 +9251,31 @@
    "asin": "B0GCHWR1TJ",
    "title": "ZITY Boys Long Sleeve Shirts Rash Guard Swim Shirts UPF 50+ Sun Protection",
    "price": 4.99,
-   "original": null,
-   "discount": null,
+   "original": 9.99,
+   "discount": 50,
    "code": "WLBIWQUJ",
    "clip": false,
    "source": "Slickdeals",
    "posted": 1796765465,
    "url": "https://www.amazon.com/dp/B0GCHWR1TJ?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/1/0/8/6/6/1/6/8/300x300/22847364.thumb",
+   "image": "https://m.media-amazon.com/images/I/61HXHzfip9L._AC_SL1500_.jpg",
    "feed_price": 4.99,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "why": "별점 4.0 미만 또는 리뷰 50개 미만",
+   "cat_guess": "fashion",
+   "checked_at": 1796811391,
+   "rating": 4.5,
+   "reviews": 41,
+   "amz_price": 9.99,
+   "list_price": null,
+   "list_kind": "list",
+   "amz_image": "https://m.media-amazon.com/images/I/61HXHzfip9L._AC_SL1500_.jpg",
+   "kind": "code",
+   "title_ko": "ZITY 남아 긴팔 래시가드 수영복 UPF 50+",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B09Q5Q536P",
@@ -8855,7 +9289,7 @@
    "posted": 1796765444,
    "url": "https://www.amazon.com/dp/B09Q5Q536P?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71Ry3Yqw45L._AC_SL1500_.jpg",
-   "title_ko": "디어폼즈 남성용 브렌던 메모리폼 클로그 슬리퍼",
+   "title_ko": "Dearfoams 남성 브렌단 메모리폼 클로그 슬리퍼",
    "rating": 4.4,
    "reviews": 24220,
    "checked_at": 1796806447,
@@ -8868,7 +9302,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0778TY7XP",
@@ -8887,7 +9322,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "I should have known that! 트리비아 카드 게임",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0DX5MDKVL",
@@ -8935,7 +9373,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "AISNI 20W USB-C 고속 충전기 3팩",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0DBPPRL2M",
@@ -8982,11 +9423,14 @@
    "feed_pct": 63,
    "feed_orig": 80.0,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796764200,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "뮤직 스마트 복싱 머신",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0CV2BFY68",
@@ -9000,7 +9444,7 @@
    "posted": 1796764099,
    "url": "https://www.amazon.com/dp/B0CV2BFY68?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/718lXmyV36L._AC_SL1500_.jpg",
-   "title_ko": "레고 듀플로 기차 터널과 선로 세트 (20조각)",
+   "title_ko": "LEGO 듀플로 기차 터널과 선로 20피스",
    "feed_price": 11.19,
    "feed_pct": 68,
    "ok": false,
@@ -9016,7 +9460,8 @@
    "list_price": 19.99,
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/718lXmyV36L._AC_SL1500_.jpg",
-   "price_at": 1796810223
+   "price_at": 1796810223,
+   "good": false
   },
   {
    "asin": "B07QPBSBW6",
@@ -9030,7 +9475,7 @@
    "posted": 1796764098,
    "url": "https://www.amazon.com/dp/B07QPBSBW6?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/22847073.thumb",
-   "title_ko": "아마존 정기배송 할인 상품",
+   "title_ko": "아마존 정기배송 상품 2개 팩",
    "cat": "etc",
    "feed_price": 23.6,
    "feed_pct": 10,
@@ -9039,7 +9484,8 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796764098
+   "price_at": 1796764098,
+   "good": false
   },
   {
    "asin": "B0HC9TVNJR",
@@ -9053,7 +9499,7 @@
    "posted": 1796763788,
    "url": "https://www.amazon.com/dp/B0HC9TVNJR?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71umGI+IXmL._SL1500_.jpg",
-   "title_ko": "아마존 정기배송 특가 상품",
+   "title_ko": "아마존 특가 상품",
    "rating": 4.6,
    "reviews": 66,
    "checked_at": 1796806447,
@@ -9066,7 +9512,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0F48878BM",
@@ -9080,13 +9527,14 @@
    "posted": 1796763746,
    "url": "https://www.amazon.com/dp/B0F48878BM?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22846992.thumb",
-   "title_ko": "긱 라이팅 남성 수분 흡수 경량 기능성 폴로 셔츠 5팩",
+   "title_ko": "GEEK LIGHTING 남성 기능성 포켓 폴로 셔츠 5팩",
    "cat": "fashion",
    "feed_price": 29.99,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B0F9MY83K2",
@@ -9112,9 +9560,11 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796808884
+   "price_at": 1796808884,
+   "title_ko": "Sorel 여성용 아웃 앤 어바웃 III 클래식 방수 부츠",
+   "good": true
   },
   {
    "asin": "B0GYW192NR",
@@ -9128,7 +9578,7 @@
    "posted": 1796763488,
    "url": "https://www.amazon.com/dp/B0GYW192NR?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61bQUQ+HrbL._AC_SL1300_.jpg",
-   "title_ko": "조이룸 애플워치 마그네틱 고속 충전 데스크 독 스탠드",
+   "title_ko": "JOYROOM 애플워치 마그네틱 고속 충전 독 스탠드",
    "rating": 4.6,
    "reviews": 77,
    "checked_at": 1796808884,
@@ -9142,7 +9592,8 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "code",
-   "price_at": 1796808884
+   "price_at": 1796808884,
+   "good": false
   },
   {
    "asin": "B0D36X6S6V",
@@ -9191,7 +9642,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Melissa & Doug 세계 일주 바닥 퍼즐 48피스",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0044PUNIG",
@@ -9212,7 +9666,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Segway E3 Pro 전동 킥보드",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0DJYWXGQV",
@@ -9226,7 +9683,7 @@
    "posted": 1796763172,
    "url": "https://www.amazon.com/dp/B0DJYWXGQV?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/22846815.thumb",
-   "title_ko": "콜롬비아 남성 글렌네커 레이크 2 레인 재킷",
+   "title_ko": "Columbia 남성 글레내커 레이크 II 레인 자켓",
    "cat": "fashion",
    "feed_price": 29.09,
    "feed_pct": 58,
@@ -9234,7 +9691,8 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": true
   },
   {
    "asin": "B0GHRPBH7Z",
@@ -9340,12 +9798,15 @@
    "feed_price": 1.66,
    "feed_pct": 25,
    "feed_orig": null,
-   "ok": false,
-   "why": "카테고리 제외",
+   "ok": true,
+   "why": "",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796762734,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "골드피쉬 치즈 크래커",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B00141CTQ2",
@@ -9389,13 +9850,14 @@
    "posted": 1796762472,
    "url": "https://www.amazon.com/dp/B0HDRWMXD4?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22846659.thumb",
-   "title_ko": "수스필 남성 스트레이트 레그 라운지 코튼 스웨트팬츠 (지퍼 포켓)",
+   "title_ko": "Soothfeel 남성 코튼 스트레이트 라운지 스웨트팬츠",
    "cat": "fashion",
    "feed_price": 19.99,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B0HF74V8WY",
@@ -9409,7 +9871,7 @@
    "posted": 1796762159,
    "url": "https://www.amazon.com/dp/B0HF74V8WY?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81NVaiR29OL._AC_SL1500_.jpg",
-   "title_ko": "오르위포 풀 컨버터블 접이식 소파 베드 체어",
+   "title_ko": "ORWIPO 접이식 소파베드 체어",
    "rating": 4.3,
    "reviews": 9,
    "checked_at": 1796806798,
@@ -9423,7 +9885,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0GW864ZPY",
@@ -9437,7 +9900,7 @@
    "posted": 1796762121,
    "url": "https://www.amazon.com/dp/B0GW864ZPY?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/91VB3UuwGOL._AC_SL1500_.jpg",
-   "title_ko": "슈베르 에어스킨 A6 18게이지 초경량 절단 방지 장갑",
+   "title_ko": "Schwer 절단 방지 니트릴 코팅 안전 장갑",
    "rating": 4.5,
    "reviews": 39,
    "checked_at": 1796806798,
@@ -9451,7 +9914,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0HG1KC6Q8",
@@ -9465,13 +9929,14 @@
    "posted": 1796761596,
    "url": "https://www.amazon.com/dp/B0HG1KC6Q8?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22846497.thumb",
-   "title_ko": "루보 여성 경량 수분 흡수 애슬레틱 재킷",
+   "title_ko": "Loovoo 여성 경량 애슬레틱 자켓",
    "cat": "fashion",
    "feed_price": 18.74,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B000Q5NG46",
@@ -9485,7 +9950,7 @@
    "posted": 1796761561,
    "url": "https://www.amazon.com/dp/B000Q5NG46?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81GEATiunUL._SL1500_.jpg",
-   "title_ko": "프로그레소 리치 & 하티 비프 팟 로스트 수프 18.5 oz",
+   "title_ko": "Progresso 비프 팟 로스트 야채 수프 18.5oz",
    "rating": 4.5,
    "reviews": 2713,
    "checked_at": 1796807354,
@@ -9498,7 +9963,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0028ERC02",
@@ -9517,7 +9983,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Al Green - Greatest Hits 바이닐 LP",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0FPSXJ16V",
@@ -9561,7 +10030,7 @@
    "posted": 1796761205,
    "url": "https://www.amazon.com/dp/B0FGZVR5KR?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61Q533YRTgL._AC_SL1500_.jpg",
-   "title_ko": "G4Free 여성 플러리룩 플리스 안감 하이라이즈 와이드 카고 스웨트팬츠",
+   "title_ko": "G4Free 여성 플리스 안감 하이라이즈 와이드 카고 팬츠",
    "rating": 4.5,
    "reviews": 35,
    "checked_at": 1796806447,
@@ -9575,7 +10044,8 @@
    "feed_orig": 35.0,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0F4WVRLR9",
@@ -9604,7 +10074,8 @@
    "ok": false,
    "why": "트렌디하지 않은 패션",
    "kind": "typical",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "title_ko": "adidas 여성용 러닝화"
   },
   {
    "asin": "B0G585YVBV",
@@ -9623,7 +10094,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "LOMON 여성 하이웨이스트 와이드 배기 스웨트팬츠",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B00JVLPNOW",
@@ -9637,13 +10111,14 @@
    "posted": 1796761121,
    "url": "https://www.amazon.com/dp/B00JVLPNOW?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/5/7/9/3/2/9/300x300/22846377.thumb",
-   "title_ko": "허니 스팅어 스트로베리 키위 에너지 젤",
+   "title_ko": "Honey Stinger 딸기 키위 에너지 젤",
    "cat": "food",
    "feed_price": null,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B0BWSKYV63",
@@ -9665,7 +10140,10 @@
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796760900,
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "title_ko": "Welch's 후르츠 스낵 40개입",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0GXGPBSMY",
@@ -9714,7 +10192,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "Micoson 여성 하이웨이스트 와이드 플리스 카고 팬츠",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0BNBX3K45",
@@ -9728,13 +10209,14 @@
    "posted": 1796760607,
    "url": "https://www.amazon.com/dp/B0BNBX3K45?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22846059.thumb",
-   "title_ko": "에센셜 남성 가죽 첼시 부츠",
+   "title_ko": "Amazon Essentials 남성 레더 첼시 부츠",
    "cat": "fashion",
    "feed_price": 30.9,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B008KWXTEO",
@@ -9783,7 +10265,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "MARVEL 마일즈 모랄레스 키즈 스판덱스 마스크",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0H38R5SMM",
@@ -9797,7 +10282,7 @@
    "posted": 1796760448,
    "url": "https://www.amazon.com/dp/B0H38R5SMM?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/91ZLE1Pi-dL._AC_SL1500_.jpg",
-   "title_ko": "노아앤포우 접이식 강아지 케이지 26인치",
+   "title_ko": "Noah & Paw 26인치 접이식 반려견 크레이트",
    "rating": 4.8,
    "reviews": 37,
    "checked_at": 1796805624,
@@ -9811,7 +10296,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B07FD68XG7",
@@ -9855,7 +10341,7 @@
    "posted": 1796760172,
    "url": "https://www.amazon.com/dp/B0H5W2KXM2?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71RV0nsrvOL._AC_SL1500_.jpg",
-   "title_ko": "미코손 여성 경량 집업 반 재킷",
+   "title_ko": "Micoson 여성 집업 반 자켓",
    "rating": 4.2,
    "reviews": 60,
    "checked_at": 1796804273,
@@ -9869,7 +10355,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 작음",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0FTTFJJJP",
@@ -9886,12 +10373,15 @@
    "feed_price": 15.97,
    "feed_pct": 41,
    "feed_orig": null,
-   "ok": false,
-   "why": "AI 판정 대기",
+   "ok": true,
+   "why": "",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796760104,
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "price_basis": "post",
+   "title_ko": "Hint 워터 버라이어티 팩 24병",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0G727WRLQ",
@@ -9910,7 +10400,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Endless Summer 드림 클라우드 수국 묘목 1갤런",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0DWG5GV51",
@@ -9924,13 +10417,14 @@
    "posted": 1796759971,
    "url": "https://www.amazon.com/dp/B0DWG5GV51?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/4/1/4/5/2/0/2/300x300/22845831.thumb",
-   "title_ko": "리 데이턴 하이탑 스니커즈",
+   "title_ko": "Lee 데이턴 하이탑 스니커즈",
    "cat": "fashion",
    "feed_price": 19.99,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B087BWYL6M",
@@ -9949,7 +10443,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "아마존 정기배송 상품",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0FNNFNYMG",
@@ -9963,7 +10460,7 @@
    "posted": 1796759674,
    "url": "https://www.amazon.com/dp/B0FNNFNYMG?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81LyGRt0INL._AC_SL1500_.jpg",
-   "title_ko": "마블 스파이더맨 아동용 망토 세트 8피스",
+   "title_ko": "MARVEL 스파이더맨 어린이 망토 세트 8개입",
    "rating": 4.3,
    "reviews": 34,
    "checked_at": 1796805624,
@@ -9977,7 +10474,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B09HHHBCB6",
@@ -9997,8 +10495,11 @@
    "ok": false,
    "why": "할인 작음",
    "kind": "list",
+   "cat_guess": "etc",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "title_ko": "Amazon Basics 구강청결제 1.5L",
+   "cat": "beauty",
+   "good": false
   },
   {
    "asin": "B0FSWV5RYP",
@@ -10041,7 +10542,7 @@
    "posted": 1796758725,
    "url": "https://www.amazon.com/dp/B00G4U704Y?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71k-iyceolL._SL1500_.jpg",
-   "title_ko": "리츠 프레시 스택스 오리지널 크래커 11.8 oz",
+   "title_ko": "Ritz 프레시 스택 오리지널 크래커 11.8oz",
    "rating": 4.8,
    "reviews": 26256,
    "checked_at": 1796809208,
@@ -10053,10 +10554,11 @@
    "feed_price": 3.0,
    "feed_pct": null,
    "feed_orig": null,
-   "ok": false,
-   "why": "AI 판정 대기",
+   "ok": true,
+   "why": "",
    "kind": "typical",
-   "price_at": 1796809208
+   "price_at": 1796809208,
+   "good": true
   },
   {
    "asin": "B0013OUO3K",
@@ -10076,8 +10578,11 @@
    "ok": false,
    "why": "할인 작음",
    "kind": "list",
+   "cat_guess": "etc",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "title_ko": "NOW Sports CLA 익스트림 90정",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B0GQVHJ5QY",
@@ -10091,13 +10596,14 @@
    "posted": 1796758647,
    "url": "https://www.amazon.com/dp/B0GQVHJ5QY?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22845384.thumb",
-   "title_ko": "13인치 애플 아이패드 에어 (M4) (스페이스 그레이, Wi-Fi)",
+   "title_ko": "Apple 13인치 iPad Air (M4) Wi-Fi",
    "cat": "etc",
    "feed_price": 1099.0,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": true
   },
   {
    "asin": "B0H7WN9N17",
@@ -10118,7 +10624,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Google Pixel 11 Pro XL 1TB",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0G6KM5JH6",
@@ -10137,7 +10646,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "COCOMARTS 여성용 심리스 노와이어 푸쉬업 젤리 브라",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0DGG5XFSW",
@@ -10151,7 +10663,7 @@
    "posted": 1796758274,
    "url": "https://www.amazon.com/dp/B0DGG5XFSW?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71JxuliyxhL._AC_SL1500_.jpg",
-   "title_ko": "헤이모멘츠 여성 3/4 슬리브 기모노 가디건",
+   "title_ko": "Heymoments 여성 7부 소매 기모노 가디건",
    "rating": 4.4,
    "reviews": 100,
    "checked_at": 1796808884,
@@ -10164,7 +10676,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0HDYDGQY9",
@@ -10182,11 +10695,14 @@
    "feed_pct": 23,
    "feed_orig": 12.99,
    "ok": false,
-   "why": "트렌디하지 않은 패션",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796758245,
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "크리스마스 홀리데이 조임끈 선물 포장 백 32개입",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0CLCZD6QQ",
@@ -10200,7 +10716,7 @@
    "posted": 1796758225,
    "url": "https://www.amazon.com/dp/B0CLCZD6QQ?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/51q7FQRC2HL._AC_SL1032_.jpg",
-   "title_ko": "스테인리스 스틸 다목적 가금류 및 조리용 가위 3팩",
+   "title_ko": "스테인리스 다목적 주방 가위 3개 세트",
    "rating": 3.7,
    "reviews": 3154,
    "checked_at": 1796807354,
@@ -10214,7 +10730,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "typical"
+   "kind": "typical",
+   "good": false
   },
   {
    "asin": "B09HHC3W3L",
@@ -10228,7 +10745,7 @@
    "posted": 1796758207,
    "url": "https://www.amazon.com/dp/B09HHC3W3L?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/613w3G7nbNL._AC_SL1500_.jpg",
-   "title_ko": "아마존 베이직스 후레시 브레스 구강청결제 50.7 oz",
+   "title_ko": "Amazon Basics 프레시 브레스 구강청결제 50.7oz",
    "rating": 4.5,
    "reviews": 3611,
    "checked_at": 1796807354,
@@ -10242,7 +10759,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 작음",
-   "kind": "typical"
+   "kind": "typical",
+   "good": false
   },
   {
    "asin": "B071WY2Q29",
@@ -10268,9 +10786,11 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "typical",
-   "price_at": 1796809208
+   "price_at": 1796809208,
+   "title_ko": "Amazon Essentials 남성용 슬림핏 크루넥 언더셔츠 6개입",
+   "good": false
   },
   {
    "asin": "B07FCMWW5Q",
@@ -10379,8 +10899,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "beauty",
    "price_basis": "post",
-   "cat_guess": "beauty"
+   "title_ko": "Bedsure 플란넬 플리스 반려동물 담요 3장 세트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0H5JCZL1L",
@@ -10400,8 +10923,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "fashion",
    "price_basis": "post",
-   "cat_guess": "fashion"
+   "title_ko": "MEALNET 스마트폰 터치 기모 방한 장갑",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B09ZTXVNVD",
@@ -10429,7 +10955,10 @@
    "why": "카테고리 제외",
    "kind": "code",
    "price_at": 1796810223,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "스마트폰 태블릿용 스타일러스 펜",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B09NP17P58",
@@ -10476,7 +11005,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "입는 온열 전기 담요",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0CG8QY33H",
@@ -10766,8 +11298,9 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "list",
+   "price_at": 1796755545,
    "price_basis": "post",
-   "price_at": 1796755545
+   "title_ko": "ATFIXM 충전식 모션 센서 LED 헤드램프 3개입"
   },
   {
    "asin": "B00U2EM3VS",
@@ -10938,7 +11471,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Philips Sonicare 다이아몬드클린 9900 프레스티지 음파전동칫솔",
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B07J5L7M6W",
@@ -11142,11 +11678,12 @@
    "feed_price": 17.95,
    "feed_pct": 35,
    "feed_orig": 35.0,
-   "good": false,
-   "ok": false,
-   "why": "구린 상품 (AI 판정)",
+   "good": true,
+   "ok": true,
+   "why": "",
    "kind": "list",
-   "price_at": 1796806798
+   "price_at": 1796806798,
+   "title_ko": "Philips Norelco 원블레이드 360 교체용 면도날 3개입"
   },
   {
    "asin": "B0995PV4W4",
@@ -11224,7 +11761,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "EGO 12인치 무선 전기톱 + 2.5Ah 배터리",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B004YDBKV2",
@@ -11244,8 +11784,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "food",
    "price_basis": "post",
-   "cat_guess": "food"
+   "title_ko": "Betty Crocker 글루텐프리 휩 밀크 초콜릿 프로스팅 12oz 8팩",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B09WY989Y4",
@@ -11341,7 +11884,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "휴대용 블루투스 감열식 스티커 라벨기",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0GKG7TF7L",
@@ -11361,8 +11907,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "fashion",
    "price_basis": "post",
-   "cat_guess": "fashion"
+   "title_ko": "Vertvie 여성 심리스 와이어리스 딥V 푸쉬업 브라",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0H8NYGSKK",
@@ -11404,11 +11953,38 @@
    "feed_pct": 54,
    "feed_orig": 36.99,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796749200,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "아동 긴팔 티셔츠 5팩",
+   "cat": "fashion",
+   "good": false
+  },
+  {
+   "asin": "B0C49KMM4Q",
+   "title": "dasique Juicy Dewy Lip Tint (Various Shades)",
+   "price": 7.45,
+   "original": 35.0,
+   "discount": 79,
+   "code": null,
+   "clip": true,
+   "source": "Slickdeals",
+   "posted": 1796749135,
+   "url": "https://www.amazon.com/dp/B0C49KMM4Q?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/3/5/9/0/8/1/7/9/300x300/22842555.thumb",
+   "feed_price": 7.45,
+   "feed_pct": 79,
+   "feed_orig": 35.0,
+   "ok": false,
+   "why": "할인율 과장 의심 (70% 초과)",
+   "kind": "list",
+   "price_basis": "post",
+   "cat_guess": "etc",
+   "title_ko": "dasique 쥬시 듀이 립 틴트",
+   "cat": "kbeauty",
+   "good": true
   },
   {
    "asin": "B01CSWQ8EE",
@@ -11451,7 +12027,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Lodge 패브릭 손잡이 홀더 2팩",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B0GXK7GMKQ",
@@ -11523,7 +12102,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "마누카 허니 샴푸 & 컨디셔너 세트",
+   "cat": "beauty",
+   "good": false
   },
   {
    "asin": "B0H2LPZ9PR",
@@ -11541,11 +12123,14 @@
    "feed_pct": 59,
    "feed_orig": 35.0,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796748172,
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "price_basis": "post",
+   "title_ko": "Emerail 유기농 클라우드페드 말차 가루 60g",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B0GCMFJLLR",
@@ -12044,7 +12629,7 @@
    "posted": 1796745194,
    "url": "https://www.amazon.com/dp/B0HCC11ZMW?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/51MhQa1NGfL._AC_SL1500_.jpg",
-   "title_ko": "기모 안감 스트레이트 스웨트팬츠",
+   "title_ko": "플리스 안감 스트레이트 스웨트팬츠",
    "rating": 4.7,
    "reviews": 44,
    "checked_at": 1796807004,
@@ -12058,7 +12643,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0GR5YCD8D",
@@ -12102,13 +12688,14 @@
    "posted": 1796745097,
    "url": "https://www.amazon.com/dp/B0GHNBR9R8?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22841337.thumb",
-   "title_ko": "ATHMILE 남성용 베어풋 슈즈",
+   "title_ko": "ATHMILE 남성 베어풋 슈즈",
    "cat": "fashion",
    "feed_price": 19.99,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B0HKV9RFVB",
@@ -12122,16 +12709,17 @@
    "posted": 1796744956,
    "url": "https://www.amazon.com/dp/B0HKV9RFVB?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/5/1/9/1/1/6/9/300x300/22841232.thumb",
-   "title_ko": "다마스쿠스 주방용 칼 3종 세트",
+   "title_ko": "다마스커스 주방 칼 3종 세트",
    "cat": "living",
    "feed_price": 51.59,
    "feed_pct": 40,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796744956
+   "price_at": 1796744956,
+   "good": false
   },
   {
    "asin": "B0H4V7TNG4",
@@ -12145,16 +12733,17 @@
    "posted": 1796744719,
    "url": "https://www.amazon.com/dp/B0H4V7TNG4?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/3/7/1/0/1/3/4/300x300/22841103.thumb",
-   "title_ko": "Minthouz 유니섹스 충전식 발열 장갑",
+   "title_ko": "Minthouz 충전식 온열 방한 장갑",
    "cat": "fashion",
    "feed_price": 29.69,
    "feed_pct": 15,
    "feed_orig": 35.0,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796744719
+   "price_at": 1796744719,
+   "good": false
   },
   {
    "asin": "B0C7L3X5XW",
@@ -12168,7 +12757,7 @@
    "posted": 1796744719,
    "url": "https://www.amazon.com/dp/B0C7L3X5XW?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71A329MIkhL._AC_SL1500_.jpg",
-   "title_ko": "B BEWORTHS 멀티미네랄 아일랜드 시모스 영양제",
+   "title_ko": "B BEWORTHS 아이리시 씨모스 미네랄 영양제",
    "rating": 4.4,
    "reviews": 1947,
    "checked_at": 1796804273,
@@ -12181,7 +12770,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0HS78DMNJ",
@@ -12200,7 +12790,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "EcoFlow TITAN 클래식 500W 태양광 발전기 번들",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B00NKSTRAI",
@@ -12219,7 +12812,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "DOVE MEN + CARE 클린 컴포트 데오도란트 스틱 2.7oz 2팩",
+   "cat": "beauty",
+   "good": false
   },
   {
    "asin": "B0H6P7CN62",
@@ -12267,11 +12863,14 @@
    "feed_pct": 42,
    "feed_orig": 56.99,
    "ok": false,
-   "why": "트렌디하지 않은 패션",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796743979,
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "여성용 플리스 안감 레인 코트",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0GY61ZPM2",
@@ -12290,7 +12889,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "Gold Bond 체리 크러시 하이드레이팅 젤 크림 14oz",
+   "cat": "beauty",
+   "good": false
   },
   {
    "asin": "B0BW4J9SZJ",
@@ -12304,13 +12906,14 @@
    "posted": 1796743469,
    "url": "https://www.amazon.com/dp/B0BW4J9SZJ?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22840776.thumb",
-   "title_ko": "팝일루시 브라 내장형 셰이프웨어 맥시 원피스",
+   "title_ko": "Popilush 브라 캡 내장 보정 셰이프웨어 맥시 원피스",
    "cat": "fashion",
    "feed_price": 19.99,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": true
   },
   {
    "asin": "B0FGCR9LSP",
@@ -12354,13 +12957,14 @@
    "posted": 1796743255,
    "url": "https://www.amazon.com/dp/B0HPT8B2ZW?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/4/2/9/6/9/300x300/22840506.thumb",
-   "title_ko": "KEXIN 32GB SD 카드 C10 UHS-I U1 풀 HD SDHC",
+   "title_ko": "KEXIN 32GB SD 카드",
    "cat": "etc",
    "feed_price": 11.19,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B0DJGX8NJ9",
@@ -12463,7 +13067,7 @@
    "posted": 1796742831,
    "url": "https://www.amazon.com/dp/B0FXB5B67P?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81H3fHDhCLL._SL1500_.jpg",
-   "title_ko": "S&S 정기배송 상품",
+   "title_ko": "아마존 특가 상품",
    "rating": 4.8,
    "reviews": 629,
    "checked_at": 1796804968,
@@ -12476,7 +13080,8 @@
    "feed_orig": 4.79,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0BFC7WQ6R",
@@ -12495,7 +13100,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Echo Spot 스마트 알람 시계 (2024)",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B07KXPDK2H",
@@ -12517,7 +13125,10 @@
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796742305,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Nintendo 동키콩 광산 카트 디오라마",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0D1CBDFP3",
@@ -12536,7 +13147,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "무선 라벨 프린터",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B07L4LVGX8",
@@ -12555,7 +13169,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "title_ko": "bubly 라즈베리 스파클링 탄산수 12oz 8캔",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0FB44TSGG",
@@ -12628,16 +13245,17 @@
    "posted": 1796742162,
    "url": "https://www.amazon.com/dp/B0H4GCM884?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22839912.thumb",
-   "title_ko": "리버시블 100% 코튼 울트라 소프트 튜프트 목욕 매트",
+   "title_ko": "양면 100% 코튼 초극세사 터프팅 욕실 매트",
    "cat": "living",
    "feed_price": 9.99,
    "feed_pct": 50,
    "feed_orig": 19.99,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796742162
+   "price_at": 1796742162,
+   "good": false
   },
   {
    "asin": "B0DPXYL6GH",
@@ -12651,7 +13269,7 @@
    "posted": 1796741950,
    "url": "https://www.amazon.com/dp/B0DPXYL6GH?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/7169ZJ9V5nL._AC_SL1500_.jpg",
-   "title_ko": "힐스 프리스크립션 다이어트 멀티오간 웻 도그 푸드 12.5oz 12팩",
+   "title_ko": "Hill's 처방식 멀티오간 서포트 반려견 습식사료 12.5oz 12팩",
    "rating": 4.2,
    "reviews": 16,
    "checked_at": 1796806447,
@@ -12664,7 +13282,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "good": false
   },
   {
    "asin": "B0HTJ8R71W",
@@ -12678,7 +13297,7 @@
    "posted": 1796741942,
    "url": "https://www.amazon.com/dp/B0HTJ8R71W?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81LDKIWKgCL._AC_SL1500_.jpg",
-   "title_ko": "Vesgantti 118인치 본리스 코듀로이 소파 카멜",
+   "title_ko": "Vesgantti 118인치 코듀로이 클라우드 소파",
    "rating": 3.9,
    "reviews": 93,
    "checked_at": 1796806447,
@@ -12691,7 +13310,32 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
+  },
+  {
+   "asin": "B000B6J4NW",
+   "title": "6-Pack 8.4-Oz McCormick Lemon Butter Dill Seafood Sauce",
+   "price": 14.91,
+   "original": 35.0,
+   "discount": 57,
+   "code": null,
+   "clip": true,
+   "source": "Slickdeals",
+   "posted": 1796741828,
+   "url": "https://www.amazon.com/dp/B000B6J4NW?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/2/5/5/9/8/9/2/7/300x300/22839999.thumb",
+   "feed_price": 14.91,
+   "feed_pct": 57,
+   "feed_orig": 35.0,
+   "ok": false,
+   "why": "정가 부풀리기 의심",
+   "kind": "list",
+   "price_basis": "post",
+   "cat_guess": "food",
+   "title_ko": "McCormick 레몬 버터 딜 시푸드 소스 8.4oz 6팩",
+   "cat": "food",
+   "good": false
   },
   {
    "asin": "B0F79PMNBR",
@@ -12704,7 +13348,7 @@
    "source": "Hip2Save",
    "posted": 1796741820,
    "url": "https://www.amazon.com/dp/B0F79PMNBR?tag=mikookzip-20",
-   "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22846887.thumb",
+   "image": null,
    "feed_price": 3.0,
    "feed_pct": 70,
    "feed_orig": 10.0,
@@ -12712,7 +13356,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "OLLY 바디워시",
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B0CGVYQ3HM",
@@ -12726,7 +13373,7 @@
    "posted": 1796741759,
    "url": "https://www.amazon.com/dp/B0CGVYQ3HM?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/61fyWXJb4gL._SL1500_.jpg",
-   "title_ko": "HIPPEAS 병아리콩 퍼프 화이트 체다 4oz 6팩",
+   "title_ko": "HIPPEAS 병아리콩 퍼프 스낵 화이트 체다 4oz 6팩",
    "rating": 4.6,
    "reviews": 217,
    "checked_at": 1796807004,
@@ -12740,7 +13387,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 작음",
-   "kind": "typical"
+   "kind": "typical",
+   "good": true
   },
   {
    "asin": "B0D7VG4754",
@@ -12784,16 +13432,17 @@
    "posted": 1796741145,
    "url": "https://www.amazon.com/dp/B0HMX3GPZJ?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/9/5/6/6/2/2/0/300x300/22839792.thumb",
-   "title_ko": "여성용 여름 코르셋 미니 원피스 블루 XXL",
+   "title_ko": "여성용 코르셋 미니 선드레스 XXL",
    "cat": "fashion",
    "feed_price": 13.65,
    "feed_pct": 50,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796741145
+   "price_at": 1796741145,
+   "good": false
   },
   {
    "asin": "B0DC6H4FK5",
@@ -12807,7 +13456,7 @@
    "posted": 1796741072,
    "url": "https://www.amazon.com/dp/B0DC6H4FK5?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22839675.thumb",
-   "title_ko": "크리스마스 스티키 핸즈 파티 용품 42개입",
+   "title_ko": "크리스마스 끈끈이 손 장난감 42개입",
    "cat": "etc",
    "feed_price": 4.49,
    "feed_pct": 50,
@@ -12816,7 +13465,8 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796741072
+   "price_at": 1796741072,
+   "good": false
   },
   {
    "asin": "B0GV7MDHT6",
@@ -12859,16 +13509,17 @@
    "posted": 1796741011,
    "url": "https://www.amazon.com/dp/B0GMMFLN3G?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22839624.thumb",
-   "title_ko": "깃털 다운 이불 트윈",
+   "title_ko": "구스다운 페더 이불 트윈",
    "cat": "living",
    "feed_price": 39.99,
    "feed_pct": 50,
    "feed_orig": 79.98,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796741011
+   "price_at": 1796741011,
+   "good": false
   },
   {
    "asin": "B0H2DDN2HH",
@@ -12882,7 +13533,7 @@
    "posted": 1796740972,
    "url": "https://www.amazon.com/dp/B0H2DDN2HH?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71QVQXTgveL._AC_SL1500_.jpg",
-   "title_ko": "벨벳 볼 오너먼트 18개입",
+   "title_ko": "벨벳 볼 오너먼트 18개 세트",
    "rating": 4.8,
    "reviews": 45,
    "checked_at": 1796804273,
@@ -12896,7 +13547,8 @@
    "feed_orig": 19.99,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0H1PSY45B",
@@ -12910,13 +13562,14 @@
    "posted": 1796740971,
    "url": "https://www.amazon.com/dp/B0H1PSY45B?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22839714.thumb",
-   "title_ko": "Noah & Paw 강아지 계단 4단",
+   "title_ko": "Noah & Paw 강아지 4단 계단",
    "cat": "living",
    "feed_price": 49.93,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B0H74VZVQ3",
@@ -12930,7 +13583,7 @@
    "posted": 1796740861,
    "url": "https://www.amazon.com/dp/B0H74VZVQ3?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81H7R6D8utL._AC_SL1500_.jpg",
-   "title_ko": "키즈 가라오케 머신",
+   "title_ko": "어린이 노래방 마이크 머신",
    "rating": 4.6,
    "reviews": 30,
    "checked_at": 1796804968,
@@ -12943,7 +13596,8 @@
    "feed_orig": 25.99,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0GZ3RJ2WX",
@@ -12957,16 +13611,17 @@
    "posted": 1796740841,
    "url": "https://www.amazon.com/dp/B0GZ3RJ2WX?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22839510.thumb",
-   "title_ko": "태양광 매달림 랜턴",
+   "title_ko": "태양광 걸이식 랜턴 야외 조명",
    "cat": "living",
    "feed_price": 9.99,
    "feed_pct": 50,
    "feed_orig": 19.99,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796740841
+   "price_at": 1796740841,
+   "good": false
   },
   {
    "asin": "B0HR9GLBB9",
@@ -12980,16 +13635,17 @@
    "posted": 1796740798,
    "url": "https://www.amazon.com/dp/B0HR9GLBB9?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22839474.thumb",
-   "title_ko": "LED 스트링 라이트 400구 2개 세트",
+   "title_ko": "400 LED 스트링 조명 2개입",
    "cat": "living",
    "feed_price": 19.19,
    "feed_pct": 40,
    "feed_orig": 31.99,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796740798
+   "price_at": 1796740798,
+   "good": false
   },
   {
    "asin": "B0BR8J77Z5",
@@ -13033,16 +13689,17 @@
    "posted": 1796740762,
    "url": "https://www.amazon.com/dp/B0GX3KBNPF?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22839426.thumb",
-   "title_ko": "BBQ 블랭킷",
+   "title_ko": "BBQ 바비큐 보온 레스팅 블랭킷",
    "cat": "living",
    "feed_price": 10.99,
    "feed_pct": 50,
    "feed_orig": 21.99,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796740762
+   "price_at": 1796740762,
+   "good": false
   },
   {
    "asin": "B0GWD1TR1X",
@@ -13069,7 +13726,8 @@
    "feed_orig": 29.99,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B017DF6PUS",
@@ -13083,7 +13741,7 @@
    "posted": 1796740731,
    "url": "https://www.amazon.com/dp/B017DF6PUS?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/1/9/1/2/6/8/2/300x300/22839546.thumb",
-   "title_ko": "잭링크스 비프 저키 오리지널 0.625oz 5개 세트",
+   "title_ko": "Jack Link's 오리지널 소고기 육포 0.625oz 5팩",
    "cat": "food",
    "feed_price": 3.75,
    "feed_pct": 89,
@@ -13091,7 +13749,8 @@
    "why": "할인율 과장 의심 (70% 초과)",
    "feed_orig": 35.0,
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": true
   },
   {
    "asin": "B0CP4LDX6G",
@@ -13105,7 +13764,7 @@
    "posted": 1796740587,
    "url": "https://www.amazon.com/dp/B0CP4LDX6G?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/5/5/9/8/9/2/7/300x300/22839498.thumb",
-   "title_ko": "오도반 펫 솔루션 노린스 펫 바닥 세정제 128oz 2개 세트",
+   "title_ko": "OdoBan 펫 솔루션 바닥 세정제 농축액 시트러스 3.78L 2개",
    "cat": "living",
    "feed_price": 15.28,
    "feed_pct": 56,
@@ -13113,7 +13772,8 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": false
   },
   {
    "asin": "B0H8T1JJHD",
@@ -13161,11 +13821,14 @@
    "feed_pct": 63,
    "feed_orig": 19.99,
    "ok": false,
-   "why": "카테고리 제외",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796740500,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "여성 젤리 브라 심리스 브래지어",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0HQP784VW",
@@ -13208,7 +13871,7 @@
    "posted": 1796740492,
    "url": "https://www.amazon.com/dp/B007WWKNGK?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/22839462.thumb",
-   "title_ko": "맥코믹 구메 유기농 양귀비씨 60g",
+   "title_ko": "McCormick Gourmet 유기농 양귀비씨 60g",
    "cat": "food",
    "feed_price": 3.63,
    "feed_pct": 5,
@@ -13216,7 +13879,8 @@
    "ok": false,
    "why": "할인 작음",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": false
   },
   {
    "asin": "B0H94GYSDT",
@@ -13230,16 +13894,17 @@
    "posted": 1796740445,
    "url": "https://www.amazon.com/dp/B0H94GYSDT?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/9/5/6/6/2/2/0/300x300/22839414.thumb",
-   "title_ko": "스테인리스 식기 40인조 세트",
+   "title_ko": "8인용 스테인리스 커트러리 식기 세트 40개입",
    "cat": "living",
    "feed_price": 19.99,
    "feed_pct": 50,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796740445
+   "price_at": 1796740445,
+   "good": false
   },
   {
    "asin": "B0GL21PPL3",
@@ -13258,7 +13923,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "여성용 블루투스 통화 알렉사 스마트워치",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0FSWNH7CF",
@@ -13302,13 +13970,14 @@
    "posted": 1796740149,
    "url": "https://www.amazon.com/dp/B0H5KCJ164?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/4/4/3/2/8/1/4/300x300/22839195.thumb",
-   "title_ko": "무선 충전식 리프 블로워 (배터리 2개 포함)",
+   "title_ko": "무선 낙엽 송풍기 배터리 2개 및 충전기 세트",
    "cat": "etc",
    "feed_price": 39.89,
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B0GKH6S34S",
@@ -13322,16 +13991,17 @@
    "posted": 1796740116,
    "url": "https://www.amazon.com/dp/B0GKH6S34S?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/9/5/6/6/2/2/0/300x300/22839225.thumb",
-   "title_ko": "여성용 경량 긴팔 운동용 탑 런닝 셔츠",
+   "title_ko": "여성용 가벼운 롱슬리브 운동용 러닝 티셔츠",
    "cat": "fashion",
    "feed_price": 8.99,
    "feed_pct": 40,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796740116
+   "price_at": 1796740116,
+   "good": false
   },
   {
    "asin": "B0CHQFM5WC",
@@ -13345,16 +14015,17 @@
    "posted": 1796740103,
    "url": "https://www.amazon.com/dp/B0CHQFM5WC?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22839168.thumb",
-   "title_ko": "이스트스키 대형 야외 성탄절 장식 마당 표지판",
+   "title_ko": "Eastsky 야외 크리스마스 예수 탄생 마당 장식 판",
    "cat": "living",
    "feed_price": 27.99,
    "feed_pct": 30,
    "feed_orig": 39.99,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796740103
+   "price_at": 1796740103,
+   "good": false
   },
   {
    "asin": "B0HBCC4977",
@@ -13398,7 +14069,7 @@
    "posted": 1796739976,
    "url": "https://www.amazon.com/dp/B0H1SXNCFK?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/1/9/1/2/6/8/2/300x300/22839105.thumb",
-   "title_ko": "라이크에어 미니 쌀과자 21g 10개 묶음",
+   "title_ko": "Like Air 드리즐 미니 쌀과자 21g 10팩",
    "cat": "food",
    "feed_price": 12.73,
    "feed_pct": 64,
@@ -13406,7 +14077,8 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": false
   },
   {
    "asin": "B0G7D8DY91",
@@ -13420,7 +14092,7 @@
    "posted": 1796739868,
    "url": "https://www.amazon.com/dp/B0G7D8DY91?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/0/3/1/1/5/0/300x300/22839021.thumb",
-   "title_ko": "위기어 6버튼 블루투스 무선 마우스",
+   "title_ko": "wegear 6버튼 블루투스 무선 마우스",
    "cat": "etc",
    "feed_price": 7.5,
    "feed_pct": 79,
@@ -13428,7 +14100,8 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": false
   },
   {
    "asin": "B0HC9P5BMD",
@@ -13442,16 +14115,17 @@
    "posted": 1796739837,
    "url": "https://www.amazon.com/dp/B0HC9P5BMD?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22839030.thumb",
-   "title_ko": "금속 매달림 새 모이통 (900g)",
+   "title_ko": "걸이식 메탈 야생조류 버드 피더 2파운드",
    "cat": "living",
    "feed_price": 19.79,
    "feed_pct": 40,
    "feed_orig": 32.99,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796739837
+   "price_at": 1796739837,
+   "good": false
   },
   {
    "asin": "B0HK7XCL2S",
@@ -13465,7 +14139,7 @@
    "posted": 1796739703,
    "url": "https://www.amazon.com/dp/B0HK7XCL2S?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22838946.thumb",
-   "title_ko": "미니 자석 블록 글자 및 숫자 장난감 112개입",
+   "title_ko": "미니 마그네틱 알파벳 숫자 타일 빌딩 블록 112개입",
    "cat": "etc",
    "feed_price": 19.99,
    "feed_pct": 60,
@@ -13474,7 +14148,8 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796739703
+   "price_at": 1796739703,
+   "good": false
   },
   {
    "asin": "B0DMF17TZ8",
@@ -13488,7 +14163,7 @@
    "posted": 1796739648,
    "url": "https://www.amazon.com/dp/B0DMF17TZ8?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/716pFZ8RT-L._AC_SL1500_.jpg",
-   "title_ko": "디지털 계량 스푼 저울 2개 세트 (800g)",
+   "title_ko": "전자 계량 스푼 저울 2개 세트 (800g/0.1g)",
    "rating": 3.7,
    "reviews": 20,
    "checked_at": 1796806447,
@@ -13501,7 +14176,8 @@
    "feed_orig": 25.99,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0FG2V9RCC",
@@ -13515,13 +14191,14 @@
    "posted": 1796739626,
    "url": "https://www.amazon.com/dp/B0FG2V9RCC?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/8/9/2/2/4/6/300x300/22838961.thumb",
-   "title_ko": "여성용 발열 조끼 (16000mAh 배터리 포함)",
+   "title_ko": "여성용 경량 발열 조끼 (16000mAh 배터리 포함)",
    "cat": "fashion",
    "feed_pct": 52,
    "feed_orig": 99.99,
    "feed_price": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "good": false
   },
   {
    "asin": "B0CTS8VQ85",
@@ -13535,7 +14212,7 @@
    "posted": 1796739609,
    "url": "https://www.amazon.com/dp/B0CTS8VQ85?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/1/9/1/2/6/8/2/300x300/22838931.thumb",
-   "title_ko": "액티브 곰팡이 및 물때 제거 젤 198g",
+   "title_ko": "ACTiVE 곰팡이 제거 젤 200g",
    "cat": "living",
    "feed_price": 11.1,
    "feed_pct": 68,
@@ -13543,7 +14220,8 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "good": false
   },
   {
    "asin": "B0F1D12VYF",
@@ -13563,10 +14241,11 @@
    "feed_pct": 65,
    "feed_orig": 36.99,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796739606
+   "price_at": 1796739606,
+   "good": false
   },
   {
    "asin": "B0H6LJLM9L",
@@ -13580,7 +14259,7 @@
    "posted": 1796739568,
    "url": "https://www.amazon.com/dp/B0H6LJLM9L?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81LqkxNuoHL._AC_SL1500_.jpg",
-   "title_ko": "175cm 2인용 헤비듀티 물놀이 스노우 튜브",
+   "title_ko": "2인용 헤비듀티 튜브 썰매 175cm",
    "rating": 4.9,
    "reviews": 17,
    "checked_at": 1796804273,
@@ -13593,7 +14272,8 @@
    "feed_orig": 79.99,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0HCM44C62",
@@ -13607,7 +14287,7 @@
    "posted": 1796739528,
    "url": "https://www.amazon.com/dp/B0HCM44C62?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71ZA5xaDCkL._AC_SL1500_.jpg",
-   "title_ko": "2-in-1 조절식 슬로우 페더 간식 디스펜서 강아지 장난감",
+   "title_ko": "2-in-1 슬로우 피더 간식 토이 강아지 장난감",
    "rating": 5.0,
    "reviews": 3,
    "checked_at": 1796804968,
@@ -13620,7 +14300,8 @@
    "feed_orig": 23.99,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0FGCZ2C8D",
@@ -13634,7 +14315,7 @@
    "posted": 1796739471,
    "url": "https://www.amazon.com/dp/B0FGCZ2C8D?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71fey115sFL._AC_SL1500_.jpg",
-   "title_ko": "릴랙서블 래칫 타이다운 스트랩 2개 세트 (2.5cm x 3m)",
+   "title_ko": "자동 감김 라쳇 타이 다운 스트랩 2개",
    "rating": 4.4,
    "reviews": 47,
    "checked_at": 1796804273,
@@ -13647,7 +14328,8 @@
    "feed_orig": 39.99,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "good": false
   },
   {
    "asin": "B0FB3DQWRL",
@@ -13666,7 +14348,10 @@
    "feed_pct": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "여성 하이웨이스트 레깅스 3팩",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0D9J8QKMH",
@@ -13741,7 +14426,10 @@
    "kind": "list",
    "price_basis": "post",
    "price_at": 1796739000,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "차량용 롱 아이스 스크래퍼",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0HJV5SJ1Y",
@@ -13869,7 +14557,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "Showyoo 심리스 노와이어 젤리 티셔츠 브라",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B0HSVQLXJN",
@@ -13917,7 +14608,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "아마존 베스트 딜 모음",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0FLB3D1M9",
@@ -13936,7 +14630,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "안드로이드 키즈 태블릿",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B081Q5BHBQ",
@@ -14095,6 +14792,50 @@
    "why": "딜 글에 정가/할인가 없음"
   },
   {
+   "asin": "B0HKSBQ2PQ",
+   "title": "Ekouaer Womens Tops Cap Sleeve Tshirt Business Casual Tank Summer Basic Tee",
+   "price": 5.99,
+   "original": null,
+   "discount": null,
+   "code": "49AC6MES",
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796736284,
+   "url": "https://www.amazon.com/dp/B0HKSBQ2PQ?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22837965.thumb",
+   "feed_price": 5.99,
+   "feed_pct": null,
+   "feed_orig": null,
+   "ok": false,
+   "why": "딜 글에 정가/할인가 없음",
+   "cat_guess": "fashion",
+   "title_ko": "Ekouaer 여성 캡소매 티셔츠 탱크탑",
+   "cat": "fashion",
+   "good": false
+  },
+  {
+   "asin": "B0HLDT6RZS",
+   "title": "Ekouaer Tank Tops for Women V Neck Sleeveless Lace Tops Flowy Summer Shirts",
+   "price": 5.99,
+   "original": null,
+   "discount": null,
+   "code": "ZE00E4QK",
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796736151,
+   "url": "https://www.amazon.com/dp/B0HLDT6RZS?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22837941.thumb",
+   "feed_price": 5.99,
+   "feed_pct": null,
+   "feed_orig": null,
+   "ok": false,
+   "why": "딜 글에 정가/할인가 없음",
+   "cat_guess": "fashion",
+   "title_ko": "Ekouaer 여성 V넥 민소매 레이스 탑",
+   "cat": "fashion",
+   "good": false
+  },
+  {
    "asin": "B0HFVPFBMV",
    "title": "Window Squeegee, 3 in 1 Adjustable Squeegee for Window Cleaning",
    "price": 15.19,
@@ -14110,11 +14851,14 @@
    "feed_pct": 35,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796735699,
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "price_basis": "post",
+   "title_ko": "3-in-1 길이조절 유리창 청소 스퀴지",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0HF6LM2YP",
@@ -14290,7 +15034,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "IZZE 스파클링 주스 버라이어티 24팩",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0GP9R7QKZ",
@@ -14392,7 +15139,10 @@
    "why": "정가 부풀리기 의심",
    "kind": "list",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Apple 트랜스루슨트 블랙 오션 밴드",
+   "cat": "fashion",
+   "good": true
   },
   {
    "asin": "B0GQJ94CYN",
@@ -14513,7 +15263,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Dashboard Confessional The Best Ones 바이닐 한정판",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0757HTJCZ",
@@ -14533,8 +15286,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "etc",
    "price_basis": "post",
-   "cat_guess": "etc"
+   "title_ko": "Metallica: Master Of Puppets 리마스터 CD",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0G2STSGW3",
@@ -14553,7 +15309,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "홀리데이 세일 모음전 (에어팟, 픽셀, 에코 등)",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0CZYYDZ73",
@@ -14830,7 +15589,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "food"
+   "cat_guess": "food",
+   "title_ko": "Snapple 제로 슈거 피치 티 473ml 12병",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0DYDQS6RC",
@@ -14849,7 +15611,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "kbeauty"
+   "cat_guess": "kbeauty",
+   "title_ko": "MEDIHEAL 히알루론산 시트 마스크 10매",
+   "cat": "kbeauty",
+   "good": true
   },
   {
    "asin": "B0H5KPRQZD",
@@ -14951,7 +15716,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "living"
+   "cat_guess": "living",
+   "title_ko": "Amazon Basics 오가닉 코튼 퀸 침대 시트 세트 (화이트)",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B00GGNAPXM",
@@ -15274,7 +16042,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Giro 아리스 스페리컬 성인 로드 바이크 헬멧",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B007VCVCHK",
@@ -15293,7 +16064,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "귀여운 기프트카드 홀더 케이스",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0CCXP1BXM",
@@ -15627,7 +16401,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "Naturium 점보 멀티 펩타이드 어드밴스드 세럼 60ml",
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B007V9VQ06",
@@ -15835,7 +16612,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "PDRN 핑크 콜라겐 볼륨 멀티밤 스틱 20g 2개",
+   "cat": "kbeauty",
+   "good": false
   },
   {
    "asin": "B0G3X8RD4T",
@@ -15918,6 +16698,30 @@
    "kind": "typical"
   },
   {
+   "asin": "B08MWWS7QH",
+   "title": "2-Pack 32-Oz Milk-Bone Peanut Buttery Dipped Dog Biscuits",
+   "price": 12.17,
+   "original": 35.0,
+   "discount": 65,
+   "code": null,
+   "clip": true,
+   "source": "Slickdeals",
+   "posted": 1796691773,
+   "url": "https://www.amazon.com/dp/B08MWWS7QH?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/3/1/5/9/4/1/5/9/300x300/22832214.thumb",
+   "feed_price": 12.17,
+   "feed_pct": 65,
+   "feed_orig": 35.0,
+   "ok": false,
+   "why": "정가 부풀리기 의심",
+   "kind": "list",
+   "price_basis": "post",
+   "cat_guess": "etc",
+   "title_ko": "Milk-Bone 피넛버터 딥 강아지 비스킷 32oz 2팩",
+   "cat": "living",
+   "good": false
+  },
+  {
    "asin": "B0GMFVW518",
    "title": "Lee Women's Bex Retro Court Fashion Sneaker (Various Colors & Sizes)",
    "price": 17.06,
@@ -15976,6 +16780,28 @@
    "why": "트렌디하지 않은 패션",
    "kind": "typical",
    "price_at": 1796807004
+  },
+  {
+   "asin": "B085494NWB",
+   "title": "SNICKERS Original, Almond & Peanut Butter Fun Size Variety Pack, 24.02 Oz~$8.48",
+   "price": 8.48,
+   "original": null,
+   "discount": null,
+   "code": null,
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796690722,
+   "url": "https://www.amazon.com/dp/B085494NWB?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/1/7/2/9/6/9/0/300x300/22832088.thumb",
+   "feed_price": 8.48,
+   "feed_pct": null,
+   "feed_orig": null,
+   "ok": false,
+   "why": "딜 글에 정가/할인가 없음",
+   "cat_guess": "etc",
+   "title_ko": "SNICKERS 오리지널 아몬드 피넛버터 버라이어티팩 24.02oz",
+   "cat": "food",
+   "good": true
   },
   {
    "asin": "B0B8SYBVY5",
@@ -16224,8 +17050,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "beauty",
    "price_basis": "post",
-   "cat_guess": "beauty"
+   "title_ko": "Gold Bond 힐링 하이드레이팅 바디 & 페이스 크림 538g",
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B0H4R3DMWB",
@@ -16275,8 +17104,11 @@
    "ok": false,
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "list",
+   "cat_guess": "beauty",
    "price_basis": "post",
-   "cat_guess": "beauty"
+   "title_ko": "Maybelline 래쉬 센세이셔널 마스카라 블랙",
+   "cat": "beauty",
+   "good": true
   },
   {
    "asin": "B07Y94DGX9",
@@ -16367,11 +17199,10 @@
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
    "cat_guess": "living",
-   "title_ko": "송믹스 16큐브 스토리지 오가니저",
+   "title_ko": "SONGMICS 16구 도어형 큐브 수납장 (블랙)",
    "cat": "living",
    "feed_orig": null,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0D47BFZ5Q",
@@ -16491,7 +17322,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "title_ko": "Wrangler Riggs 남성 하프집 목넥 풀오버"
   },
   {
    "asin": "B0G64MM1HM",
@@ -16510,7 +17342,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "roborock Saros 20 플래그십 로봇청소기",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B0001ENX5O",
@@ -16776,7 +17611,7 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "cat_guess": "living",
-   "title_ko": "Huccbs 충전식 LED 후래시 2개 세트",
+   "title_ko": "Huccbs 1800루멘 충전식 LED 손전등 2개입",
    "cat": "living",
    "checked_at": 1796807004,
    "rating": 4.6,
@@ -16788,8 +17623,7 @@
    "kind": "code",
    "price_at": 1796807004,
    "feed_orig": 23.93,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0G3RXN524",
@@ -16808,7 +17642,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "UGG 슬리퍼 및 부츠 세일",
+   "cat": "fashion",
+   "good": true
   },
   {
    "asin": "B0HR9M1S7Y",
@@ -17210,7 +18047,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Baseus Spacemate RD1 Plus 14-in-1 140W 도킹스테이션",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0HBWNCBCG",
@@ -17416,7 +18256,8 @@
    "ok": true,
    "why": "",
    "kind": "typical",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "title_ko": "Rubbermaid 브릴리언스 밀폐 음식 보관용기 16컵"
   },
   {
    "asin": "B0CGKS1KHK",
@@ -17465,7 +18306,35 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Pro Grade 벽면 트림용 페인트 붓 5종 세트",
+   "cat": "living",
+   "good": false
+  },
+  {
+   "asin": "B0CX3CCJWV",
+   "title": "[SnS, AC]",
+   "price": 11.19,
+   "original": 14.92,
+   "discount": 25,
+   "code": null,
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796669842,
+   "url": "https://www.amazon.com/dp/B0CX3CCJWV?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/22827312.thumb",
+   "feed_price": 11.19,
+   "feed_pct": 25,
+   "feed_orig": null,
+   "ok": false,
+   "why": "카테고리 제외",
+   "kind": "list",
+   "price_basis": "post",
+   "price_at": 1796669842,
+   "cat_guess": "etc",
+   "title_ko": "아마존 정기배송 딜",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0DBDMDTDT",
@@ -17538,7 +18407,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "할인 작음",
-   "kind": "typical"
+   "kind": "typical",
+   "title_ko": "Comgrow 3D 프린터용 PETG 필라멘트"
   },
   {
    "asin": "B0DKXH45C2",
@@ -17654,7 +18524,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "title_ko": "Labiim 고속 이온 헤어 드라이어 (로즈)",
+   "cat": "beauty",
+   "good": false
   },
   {
    "asin": "B0FGDPHJZQ",
@@ -17753,7 +18626,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "fashion"
+   "cat_guess": "fashion",
+   "title_ko": "G Gradual 남성 기능성 긴팔 운동 티셔츠",
+   "cat": "fashion",
+   "good": false
   },
   {
    "asin": "B093T3PSQL",
@@ -17773,7 +18649,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "title_ko": "adidas Originals 남성 레트로피 E5 스니커즈"
   },
   {
    "asin": "B0F8NN313R",
@@ -17847,7 +18724,8 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "kind": "code",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "title_ko": "WENTTUO 남성용 체크 플란넬 셰르파 집업 후드 재킷"
   },
   {
    "asin": "B09SHMWMF4",
@@ -18002,7 +18880,8 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "kind": "code",
-   "price_at": 1796808884
+   "price_at": 1796808884,
+   "title_ko": "Obla 남성용 경량 1/4 지퍼 골프 풀오버"
   },
   {
    "asin": "B0HNPSL5CL",
@@ -18081,7 +18960,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "title_ko": "EGO 21인치 무선 셀렉트 컷 잔디깎이 키트"
   },
   {
    "asin": "B0GCR27TR6",
@@ -18095,24 +18975,21 @@
    "posted": 1796660569,
    "url": "https://www.amazon.com/dp/B0GCR27TR6?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81M+z+AKfcL._SL1500_.jpg",
-   "feed_price": 4.5,
-   "feed_pct": 87,
-   "ok": false,
-   "why": "할인 없음",
-   "cat_guess": "etc",
-   "checked_at": 1796805624,
+   "title_ko": "클리프 바 미니 피넛버터 에너지바 10개입",
    "rating": 4.7,
    "reviews": 2284,
+   "checked_at": 1796805624,
    "amz_price": 6.62,
-   "list_price": null,
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/81M+z+AKfcL._SL1500_.jpg",
-   "kind": "list",
-   "title_ko": "클리프 바 미니 피넛버터 에너지바 10개입",
    "cat": "food",
+   "feed_price": 4.5,
+   "feed_pct": 87,
    "feed_orig": 35.0,
    "good": true,
-   "rejudge": true
+   "ok": false,
+   "why": "할인 없음",
+   "kind": "list"
   },
   {
    "asin": "B0HMKK2T5C",
@@ -18367,7 +19244,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Greenworks 40V 무선 장대 톱 및 헤지 트리머 세트",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B08VJ9BN8T",
@@ -18465,7 +19345,8 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "kind": "code",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "title_ko": "솔라 캔디 케인 크리스마스 정원 조명 20개입"
   },
   {
    "asin": "B0DBVVW4Q3",
@@ -18678,7 +19559,8 @@
    "ok": false,
    "why": "구린 상품 (AI 판정)",
    "kind": "code",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "title_ko": "HOUSE AGAIN 벽걸이 비닐봉지 디스펜서 홀더"
   },
   {
    "asin": "B0F1TQSTVR",
@@ -19027,12 +19909,13 @@
    "feed_price": 9.99,
    "feed_pct": 50,
    "feed_orig": 19.99,
-   "good": true,
+   "good": false,
    "ok": false,
-   "why": "인기 생활템 아님",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796651068
+   "price_at": 1796651068,
+   "title_ko": "흡수성 논슬립 욕실 매트"
   },
   {
    "asin": "B0GYPD639L",
@@ -19105,7 +19988,7 @@
    "posted": 1796649635,
    "url": "https://www.amazon.com/dp/B0GQXJNFY7?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/71ZdFWlgbkL._AC_SL1500_.jpg",
-   "title_ko": "비타민 D3 K2 영양제 120정",
+   "title_ko": "비타민 D3 K2 10000IU + K2 MK7 200mcg 코코넛 오일 120정",
    "rating": 4.7,
    "reviews": 935,
    "checked_at": 1796806447,
@@ -19119,8 +20002,7 @@
    "why": "할인율 과장 의심 (70% 초과)",
    "kind": "code",
    "feed_orig": 29.99,
-   "good": true,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0FB3G155Q",
@@ -19167,11 +20049,14 @@
    "feed_pct": 30,
    "feed_orig": null,
    "ok": false,
-   "why": "AI 판정 대기",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796647399,
-   "cat_guess": "beauty"
+   "cat_guess": "beauty",
+   "price_basis": "post",
+   "title_ko": "PDRN 마시멜로 휩 딥 클렌징 폼",
+   "cat": "beauty",
+   "good": false
   },
   {
    "asin": "B0GS8Q13XF",
@@ -19185,7 +20070,7 @@
    "posted": 1796645858,
    "url": "https://www.amazon.com/dp/B0GS8Q13XF?tag=mikookzip-20",
    "image": "https://m.media-amazon.com/images/I/81LIMuU38cL._SL1500_.jpg",
-   "title_ko": "YMMV AC",
+   "title_ko": "아마존 프로모션 딜",
    "rating": 4.8,
    "reviews": 85,
    "checked_at": 1796804273,
@@ -19199,8 +20084,7 @@
    "why": "할인 없음",
    "kind": "list",
    "feed_orig": null,
-   "good": false,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B08R8WYS5X",
@@ -19245,7 +20129,7 @@
    "ok": false,
    "why": "카테고리 제외",
    "cat_guess": "etc",
-   "title_ko": "앤커 사운드코어 C50i 오픈이어 클립형 이어버드",
+   "title_ko": "Anker Soundcore C50i 오픈형 클립 블루투스 이어폰",
    "cat": "etc",
    "checked_at": 1796806447,
    "rating": 4.5,
@@ -19257,8 +20141,7 @@
    "kind": "list",
    "price_at": 1796806447,
    "feed_orig": 69.99,
-   "good": true,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B09MVP3RZF",
@@ -19300,7 +20183,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Echo Time 터치 디스플레이 스마트 스피커",
+   "cat": "living",
+   "good": true
   },
   {
    "asin": "B07VJH8XD8",
@@ -19543,7 +20429,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Yussbcu 어린이 장거리 비디오 장난감 무전기 2팩",
+   "cat": "etc",
+   "good": false
   },
   {
    "asin": "B0F7RJF282",
@@ -19796,6 +20685,28 @@
    "price_at": 1796806447
   },
   {
+   "asin": "B0H4Z1G47S",
+   "title": "3-Piece JOYIN LED Lighted Iridescent Prismatic Reindeer Family",
+   "price": 62.99,
+   "original": null,
+   "discount": null,
+   "code": "ZZZXXWHC",
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796419267,
+   "url": "https://www.amazon.com/dp/B0H4Z1G47S?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/9/3/0/4/6/1/9/300x300/22786443.thumb",
+   "feed_price": 62.99,
+   "feed_pct": null,
+   "feed_orig": null,
+   "ok": false,
+   "why": "딜 글에 정가/할인가 없음",
+   "cat_guess": "living",
+   "title_ko": "JOYIN LED 반짝이는 사슴 가족 조형물 3종 세트",
+   "cat": "living",
+   "good": false
+  },
+  {
    "asin": "B0GTS6KPPB",
    "title": "20 Bar Fanttik Cafein 11 Portable Espresso Maker (135s Rapid Heating and USB-C)",
    "price": 99.99,
@@ -19812,7 +20723,10 @@
    "feed_orig": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "title_ko": "Fanttik Cafein 11 20바 휴대용 에스프레소 머신",
+   "cat": "living",
+   "good": false
   },
   {
    "asin": "B0DTHJ4QQN",
@@ -19884,7 +20798,7 @@
    "posted": 1796397610,
    "url": "https://www.amazon.com/dp/B0HJGGGZ3B?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/3/2/3/5/9/2/4/300x300/22780746.thumb",
-   "title_ko": "ORWIPO 6in1 다기능 리포머 필라테스 기계",
+   "title_ko": "ORWIPO 6-in-1 리포머 필라테스 기구",
    "cat": "etc",
    "feed_price": 28.49,
    "feed_pct": 19,
@@ -19893,8 +20807,7 @@
    "feed_orig": 35.0,
    "kind": "list",
    "price_at": 1796397610,
-   "good": true,
-   "rejudge": true,
+   "good": false,
    "price_basis": "post"
   },
   {
@@ -19962,15 +20875,14 @@
    "posted": 1796388018,
    "url": "https://www.amazon.com/dp/B0HBWJWC1R?tag=mikookzip-20",
    "image": "https://static.slickdealscdn.com/attachment/3/6/0/0/2/2/2/6/300x300/22777914.thumb",
-   "title_ko": "SAVIOR HEAT 남성용 온열 조끼 6000mAh 배터리 포함",
+   "title_ko": "SAVIOR HEAT 남성용 5존 발열 조끼 (6000mAh)",
    "cat": "fashion",
    "feed_price": 49.99,
    "feed_pct": null,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
    "feed_orig": null,
-   "good": true,
-   "rejudge": true
+   "good": false
   },
   {
    "asin": "B0H5JSK2RH",
@@ -19987,13 +20899,14 @@
    "cat": "living",
    "feed_price": 5.0,
    "feed_pct": 50,
-   "good": true,
+   "good": false,
    "feed_orig": null,
    "ok": false,
-   "why": "인기 생활템 아님",
+   "why": "구린 상품 (AI 판정)",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796334451
+   "price_at": 1796334451,
+   "title_ko": "cucugbaso 크리스마스 트리 스커트 48인치"
   },
   {
    "asin": "B0HCV4M38Z",
@@ -20538,9 +21451,37 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "list",
-   "price_basis": "post",
    "price_at": 1796227366,
-   "cat_guess": "etc"
+   "cat_guess": "etc",
+   "price_basis": "post",
+   "title_ko": "Ortizan X8 Pro 40W 휴대용 블루투스 스피커",
+   "cat": "etc",
+   "good": false
+  },
+  {
+   "asin": "B0HB9JKP4L",
+   "title": "10-Pack Solar Christmas Star & Tree Pathway Lights",
+   "price": 17.99,
+   "original": 35.0,
+   "discount": 49,
+   "code": "JO6LSMMY",
+   "clip": false,
+   "source": "Slickdeals",
+   "posted": 1796219850,
+   "url": "https://www.amazon.com/dp/B0HB9JKP4L?tag=mikookzip-20",
+   "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/22742652.thumb",
+   "feed_price": 17.99,
+   "feed_pct": 49,
+   "feed_orig": 35.0,
+   "ok": false,
+   "why": "구린 상품 (AI 판정)",
+   "kind": "list",
+   "price_basis": "post",
+   "price_at": 1796219850,
+   "cat_guess": "living",
+   "title_ko": "솔라 크리스마스 스타 & 트리 패스웨이 조명 10개입",
+   "cat": "living",
+   "good": false
   }
  ]
 }
