@@ -245,6 +245,21 @@ def base_deal(source, item, asin, title, price, orig, pct, code, clip, image):
     }
 
 
+PREFETCH = {}
+
+
+def load_prefetch():
+    folder = os.path.join(os.path.dirname(__file__), "..", "data", "pages")
+    if os.path.isdir(folder):
+        for f in os.listdir(folder):
+            if f.endswith(".json"):
+                try:
+                    PREFETCH.update(json.load(open(os.path.join(folder, f), encoding="utf-8")))
+                except Exception:
+                    pass
+    LOG.append(f"나눠서 확인한 상품 페이지: {len(PREFETCH)}개")
+
+
 def amazon_page(asin):
     """아마존 상품 페이지에서 제목, 사진, 가격을 읽어 본다. 막히면 빈 값."""
     info = {}
@@ -279,6 +294,9 @@ def amazon_page(asin):
         info["list_price"] = after("basisPrice", 900)
         ctx = page[max(0, i - 1500):i + 400]
         info["list_kind"] = "typical" if "Typical price" in ctx or "Typical:" in ctx else "list"
+    m = re.search(r'id="bylineInfo"[^>]*>\s*(?:Visit the |Brand: )?([^<]{1,60}?)(?: Store)?\s*<', page)
+    if m:
+        info["brand"] = html.unescape(m.group(1)).strip()
     rel = []
     for a in re.findall(r'/dp/([A-Z0-9]{10})', page):
         if a != asin and a not in rel:
@@ -401,7 +419,7 @@ def translate_titles(deals):
     for d in deals:
         if not d.get("cat"):
             d["cat_guess"] = guess_cat(d["title"])
-    todo = [d for d in deals if not d.get("title_ko") or not d.get("cat")]
+    todo = [d for d in deals if not d.get("title_ko") or not d.get("cat") or "good" not in d]
     todo.sort(key=lambda d: not d.get("ok"))  # 사이트에 보일 딜부터 번역
     t0 = time.time()
     if not GEMINI_KEY:
@@ -409,13 +427,15 @@ def translate_titles(deals):
         return
     done = 0
     for i in range(0, min(len(todo), 900), 40):
-        if time.time() - t0 > 5 * 60:  # 번역은 한 번에 최대 5분
+        if time.time() - t0 > 6 * 60:  # 번역은 한 번에 최대 6분
             break
         chunk = todo[i:i + 40]
-        prompt = ("아마존 상품 딜 제목 목록이야. 각각에 대해 {\"ko\": 한국어 상품명, \"cat\": 카테고리} 객체를 만들어서 "
+        prompt = ("아마존 상품 딜 제목 목록이야. 각각에 대해 {\"ko\": 한국어 상품명, \"cat\": 카테고리, \"good\": true/false} 객체를 만들어서 "
                   "입력과 같은 순서, 같은 개수의 JSON 배열로만 답해.\n"
                   "ko 규칙: 한국 쇼핑몰 상품명처럼 자연스럽고 짧게, 브랜드명은 영어 그대로, 수량과 용량은 숫자로 남겨.\n"
-                  "cat은 다음 중 하나: kbeauty(한국 브랜드 화장품만. COSRX, 메디큐브, 아비브, 달바, 아누아, 조선미녀 같은 한국 브랜드), beauty(한국 브랜드가 아닌 화장품, 헤어, 미용 도구), food(식품, 음료, 영양제), "
+                  "cat은 다음 중 하나: kbeauty(한국 브랜드 화장품. COSRX, 메디큐브, 아비브, 달바, 아누아, 조선미녀 등), beauty(그 밖의 화장품, 스킨케어, 헤어, 향수, 미용기기. e.l.f., L'Oreal, CeraVe, Maybelline 등), food(식품, 음료, 영양제), "
+                  "good 규칙: 미국에 사는 20~30대 한국 여성이 인스타에서 보고 사고 싶어할 만한 상품이면 true. 잘 알려진 브랜드, 요즘 유행하는 아이템, "
+                  "평이 좋은 인기 상품은 true. 뷰티는 e.l.f., L'Oreal, Maybelline, NYX, CeraVe, La Roche-Posay, Summer Fridays, Sol de Janeiro, Drunk Elephant, Olaplex, K18, Dyson 같은 핫한 브랜드와 한국 브랜드는 true. 이름 모를 저가 잡동사니, 촌스러운 디자인, 공구, 자동차·산업 용품, 의료기기, 교체 부품, 너무 평범한 생필품은 false.\n"
                   "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
                   + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
         arr = gemini(prompt)
@@ -424,8 +444,10 @@ def translate_titles(deals):
                 if isinstance(t, dict):
                     if t.get("ko"):
                         d["title_ko"] = str(t["ko"])[:160]
-                    if t.get("cat") in CATS and not d.get("cat"):
+                    if t.get("cat") in CATS and (not d.get("cat") or d.get("cat") == "beauty_any"):
                         d["cat"] = t["cat"]
+                    if isinstance(t.get("good"), bool):
+                        d["good"] = t["good"]
             done += len(chunk)
         time.sleep(5)  # 무료 사용량 제한을 넘지 않게 천천히
     LOG.append(f"번역/분류: {done}개")
@@ -499,6 +521,7 @@ def main():
         state = json.load(open(STATE_FILE, encoding="utf-8"))
     except Exception:
         state = {}
+    load_prefetch()
     amazon_search.discover_charts(state, LOG)
     amazon_search.discover(state, LOG)
     json.dump(state, open(STATE_FILE, "w", encoding="utf-8"))
@@ -515,7 +538,7 @@ def main():
     for d in deals:
         o = old.get(d["asin"], {})
         for k in ("rating", "reviews", "checked_at", "amz_price", "list_price", "list_kind", "amz_image", "cat",
-                  "title_ko", "feed_price", "feed_pct"):
+                  "title_ko", "feed_price", "feed_pct", "brand", "good"):
             if o.get(k) is not None and d.get(k) is None and (k != "title_ko" or o.get("title") == d["title"]):
                 d[k] = o[k]
         d.setdefault("feed_price", d.get("price"))
@@ -532,10 +555,12 @@ def main():
             deals.append(d)
             by_asin[a] = d
     todo = sorted([d for d in deals if now - (d.get("checked_at") or 0) > (8 if d.get("watch") else 20) * 3600],
-                  key=lambda d: (bool(d.get("watch")), d.get("cat") not in ("beauty_any", "kbeauty"), d.get("checked_at") or 0))[:500]
+                  key=lambda d: (d["asin"] not in PREFETCH, bool(d.get("watch")), d.get("cat") not in ("beauty_any", "kbeauty"), d.get("checked_at") or 0))[:2500]
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=6) as ex:  # 여러 상품을 동시에 확인해서 빨리 끝낸다
-        results = list(ex.map(lambda d: (d, amazon_page(d["asin"])), todo))
+        pre = [d for d in todo if d["asin"] in PREFETCH]
+        rest = [d for d in todo if d["asin"] not in PREFETCH][:150]
+        results = [(d, PREFETCH[d["asin"]]) for d in pre] + list(ex.map(lambda d: (d, amazon_page(d["asin"])), rest))
     for d, info in results:
         if info.get("blocked"):
             continue
@@ -549,10 +574,12 @@ def main():
                 d["title"] = info["title"]
         d["rating"], d["reviews"] = info.get("rating"), info.get("reviews")
         d["amz_price"], d["list_price"], d["list_kind"] = info.get("price"), info.get("list_price"), info.get("list_kind")
+        if info.get("brand"):
+            d["brand"] = info["brand"]
         if info.get("image"):
             d["amz_image"] = info["image"]
         # 같이 본 상품도 감시 목록에 넣어서 인기 상품을 넓혀 간다 (K뷰티는 같은 K뷰티를 따라가도록)
-        if len(watch) < 5000 and (d.get("cat") in ("kbeauty", "beauty_any") or d.get("watch")):
+        if len(watch) < 6000 and (d.get("cat") in ("kbeauty", "beauty", "beauty_any") or d.get("watch")):
             src_cat = d.get("cat")
             for a in info.get("related", [])[:12]:
                 if a not in watch and a not in by_asin:
@@ -621,12 +648,18 @@ def main():
     kb = re.compile(KEYWORDS["kbeauty"], re.I)
     for d in deals:
         c = d.get("cat") or d.get("cat_guess")
-        if c == "kbeauty" and d.get("source") != "Amazon" and not kb.search(d["title"]):
-            d["cat"] = c = "beauty"  # 한국 브랜드가 아니면 K뷰티에서 뺀다
         if d.get("pick") or not d.get("ok"):
             continue
-        if c not in ("kbeauty", "food", "fashion", "living"):
+        if c == "beauty_any":
+            c = "beauty"
+        if c not in ("kbeauty", "beauty", "food", "fashion", "living"):
             d["ok"], d["why"] = False, "카테고리 제외"  # 공구, 책, 자동차 부품 같은 건 뺀다
+        elif d.get("good") is False:
+            d["ok"], d["why"] = False, "구린 상품 (AI 판정)"
+        elif "good" not in d:
+            d["ok"], d["why"] = False, "AI 판정 대기"
+        elif re.fullmatch(r"[A-Z]{4,9}", d.get("brand") or "") and not re.search(r"[AEIOU].*[AEIOU]", d.get("brand") or ""):
+            d["ok"], d["why"] = False, "이름 없는 브랜드"
         elif c == "fashion" and d.get("source") != "Amazon" and not d.get("code"):
             d["ok"], d["why"] = False, "트렌디하지 않은 패션"
         elif c == "fashion" and d.get("source") != "Amazon" and (d.get("reviews") or 0) < 1000:

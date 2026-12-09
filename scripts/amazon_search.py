@@ -33,6 +33,14 @@ KBEAUTY_QUERIES = KBEAUTY_BRANDS + [
     "mediheal toner pad", "vt cica reedle shot", "celimax noni ampoule", "aprilskin carrotene", "ryo hair loss shampoo",
     "mise en scene perfect serum", "unove deep damage treatment", "dr.g green mild sun", "kaine rosy ceramide",
 ]
+KBEAUTY_QUERIES += [
+    "e.l.f. cosmetics", "elf halo glow", "elf power grip primer", "loreal paris", "loreal lash paradise", "maybelline",
+    "maybelline sky high mascara", "nyx butter gloss", "nyx fat oil lip drip", "cerave", "la roche-posay", "neutrogena",
+    "summer fridays lip butter balm", "sol de janeiro", "drunk elephant", "olaplex", "k18 hair mask", "mielle rosemary oil",
+    "revlon one-step", "dyson airwrap", "the ordinary", "paula's choice", "first aid beauty", "tree hut scrub",
+    "bubble skincare", "burt's bees", "essence lash princess", "wet n wild", "milani", "physicians formula",
+    "kopari", "eos body lotion", "native deodorant", "touchland", "mario badescu", "glow recipe", "tower 28", "kylie cosmetics",
+]
 FASHION_QUERIES = [
     "gap women", "gap hoodie", "levi's 501 women", "levi's ribcage jeans", "calvin klein women", "tommy hilfiger women",
     "champion reverse weave", "adidas samba", "adidas gazelle", "nike dunk", "nike women", "new balance 530",
