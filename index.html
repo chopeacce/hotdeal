@@ -52,8 +52,8 @@
   .price{display:flex;align-items:baseline;gap:8px}
   .price b{font-size:22px}
   .price s{color:var(--muted);font-size:13px}
-  .code{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1.5px dashed var(--accent);background:#fff8f6;border-radius:12px;padding:9px 12px;cursor:pointer;font-family:ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:1px}
-  .code span{font-family:Pretendard,sans-serif;font-size:12px;color:var(--accent);letter-spacing:0;font-weight:600}
+  .code{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--accent-soft);color:var(--accent);border-radius:12px;padding:9px 12px;cursor:pointer;font-family:ui-monospace,Menlo,monospace;font-weight:800;letter-spacing:1px}
+  .code span{font-family:Pretendard,sans-serif;font-size:12px;letter-spacing:0;font-weight:700;background:var(--accent);color:#fff;border-radius:7px;padding:3px 8px}
   .clip{background:var(--green-soft);color:var(--green);border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600}
   .go{margin-top:auto;display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;border-radius:12px;padding:11px;font-weight:700;font-size:14px}
   .meta{font-size:11px;color:var(--muted)}
@@ -182,7 +182,7 @@ function render(){
       <div class="top">${d.pick?`<span class="pick">미쿡집 PICK</span>`:`<span class="tag">${esc(d.source)}</span>`}</div>
       <h3 class="title">${esc(main)}${sub}</h3>
       ${d.note?`<p class="note">${esc(d.note)}</p>`:''}
-      ${d.price!=null?`<div class="price"><b>${money(d.price)}</b>${d.original?`<s>${money(d.original)}</s>`:''}</div>`:''}
+      ${d.price!=null?`<div class="price"><b>${money(d.price)}</b>${d.original?`<s>${money(d.original)}</s>`:''}</div>`:`<div class="meta">${lang==='ko'?'가격은 아마존에서 확인':'See price on Amazon'}</div>`}
       ${d.code?`<div class="code" data-code="${esc(d.code)}">${esc(d.code)}<span>${t.copy}</span></div>`:''}
       ${d.clip?`<div class="clip">${t.clip}</div>`:''}
       <a class="go" href="${esc(d.url)}" target="_blank" rel="nofollow sponsored noopener">${t.go} →</a>

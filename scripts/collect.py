@@ -21,7 +21,7 @@ from email.utils import parsedate_to_datetime
 # ---------------- 설정 ----------------
 TAG = os.environ.get("AMAZON_TAG", "mikookzip-20")
 MAX_AGE_HOURS = 24          # 아마존 규정: 가격 정보는 24시간 넘게 두지 않는다
-MAX_DEALS = 150
+MAX_DEALS = 600
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")  # 있으면 제목을 한국어로 번역
 
 FEEDS = [
@@ -33,6 +33,16 @@ FEEDS = [
     ("Reddit", "https://www.reddit.com/r/deals/new/.rss"),
     ("Slickdeals", "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1"),
 ]
+# 할인코드 딜을 많이 모으려고 Slickdeals 검색 결과를 여러 페이지 읽는다
+for _q in ["promo code", "code", "coupon code", "w/ code", "amazon code", "clip coupon", "50% off code", "amazon"]:
+    for _p in (1, 2, 3):
+        FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
+                      + f"&searcharea=deals&searchin=first&sort=newest&rss=1&page={_p}"))
+for _q in ["promo code", "code"]:
+    for _p in (1, 2):
+        FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
+                      + f"&forumchoice%5B%5D=9&searchin=first&sort=newest&rss=1&page={_p}"))
+CODE_DAYS = 7               # 할인코드 딜은 7일까지 보여준다 (가격은 24시간 지나면 숨김)
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "deals.json")
@@ -62,12 +72,22 @@ def fetch(url):
 
 LOG = []
 MISSED = []
-RESOLVE_BUDGET = [60]   # 한 번 실행에 이동 링크를 따라가는 최대 횟수
+RESOLVE_BUDGET = [250]   # 한 번 실행에 이동 링크를 따라가는 최대 횟수
 RESOLVE_CACHE = {}
+
+
+LINK_CACHE_FILE = os.path.join(os.path.dirname(__file__), "..", "data", "link-cache.json")
+try:
+    LINK_ASIN = json.load(open(LINK_CACHE_FILE, encoding="utf-8"))
+except Exception:
+    LINK_ASIN = {}
 
 
 def follow(url):
     """리다이렉트를 따라가서 최종 주소를 돌려준다."""
+    key = url.split("?utm_")[0]
+    if key in LINK_ASIN:
+        return f"amazon.com/dp/{LINK_ASIN[key]}" if LINK_ASIN[key] else ""
     if url in RESOLVE_CACHE:
         return RESOLVE_CACHE[url]
     if RESOLVE_BUDGET[0] <= 0:
@@ -100,6 +120,7 @@ def follow(url):
             am = re.findall(r"amazon\.com[^\s\"'<>]{0,80}", urllib.parse.unquote(urllib.parse.unquote(final)))
             LOG.append(f"링크추적 {len(final)}자, 아마존 {len(am)}개 {am[:2]}: {url[:60]}")
     RESOLVE_CACHE[url] = final
+    LINK_ASIN[key] = find_asin(final) or ""
     return final
 
 
@@ -360,15 +381,22 @@ def main():
         LOG.append(f"[{source}] 아마존 딜 {n}개 ({url[:60]})")
 
     # 이전 딜 중 아직 24시간 안 된 것은 유지 (PICK은 파일에서 매번 새로 읽음)
+    def alive(d):
+        age = now - d.get("posted", 0)
+        return age < MAX_AGE_HOURS * 3600 or (d.get("code") and age < CODE_DAYS * 86400)
+
     for asin, d in old.items():
-        if asin not in found and not d.get("pick") and now - d.get("posted", 0) < MAX_AGE_HOURS * 3600:
+        if asin not in found and not d.get("pick") and alive(d):
             found[asin] = d
 
-    deals = [d for d in found.values() if now - d["posted"] < MAX_AGE_HOURS * 3600]
+    deals = [d for d in found.values() if alive(d)]
+    for d in deals:  # 24시간 지난 가격은 아마존 규정상 숨긴다
+        if now - d["posted"] >= MAX_AGE_HOURS * 3600:
+            d["price"] = d["original"] = None
     deals.sort(key=lambda d: d["posted"], reverse=True)
     deals = deals[:MAX_DEALS]
     # 사진이 없는 딜은 아마존 상품 페이지에서 사진을 가져온다 (한 번 가져오면 저장해 둠)
-    budget = 40
+    budget = 120
     for d in deals:
         if d.get("image"):
             continue
@@ -392,6 +420,10 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({"updated": int(now), "tag": TAG, "deals": deals}, open(OUT, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
+    if len(LINK_ASIN) > 5000:
+        for k in list(LINK_ASIN)[:len(LINK_ASIN) - 5000]:
+            del LINK_ASIN[k]
+    json.dump(LINK_ASIN, open(LINK_CACHE_FILE, "w", encoding="utf-8"))
     open(os.path.join(os.path.dirname(OUT), "last-run.txt"), "w", encoding="utf-8").write(
         "\n".join(LOG[:80] + ["", "아마존 언급했지만 상품번호 못 찾은 글:"] + MISSED) + "\n")
     print(f"저장: 딜 {len(deals)}개 (코드 {sum(1 for d in deals if d['code'])}개)")
