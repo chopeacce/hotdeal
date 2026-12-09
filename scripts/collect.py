@@ -536,6 +536,7 @@ def insta_deals(old):
     LOG.append(f"[인스타템] {len(out)}개 중 지금 할인 중 {sum(1 for d in out if d['ok'])}개")
     return out
 
+BAD_EXAMPLES = []
 GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 
 
@@ -624,6 +625,8 @@ def translate_titles(deals):
                   "- false: 알리익스프레스나 테무에 있을 법한 이름 모를 중국산 브랜드(알파벳을 아무렇게나 붙인 브랜드 포함), 저가 잡동사니, 촌스러운 디자인, "
                   "피부에 자극적일 수 있는 거친 각질 제거 도구나 스크럽 타월, 공구, 자동차·산업 용품, 의료기기, 교체 부품, 너무 평범한 생필품.\n"
                   "- 처음 보는 브랜드라도 별점 4.5 이상이고 리뷰 1,000개 이상이면 true. 단 알리·테무식 중국 무명 셀러 브랜드는 별점이 높아도 false.\n"
+                  "- 아마존에서만 파는 중국계 셀러 브랜드(예: upsimples, 그리고 알파벳을 이어 붙인 브랜드)는 리뷰가 수만 개여도 false.\n"
+                  + ("- 사이트 주인이 직접 뺀 상품들이야. 이런 느낌이면 false: " + json.dumps(BAD_EXAMPLES[-25:], ensure_ascii=False) + "\n" if BAD_EXAMPLES else "") +
                   "- 애매하면 false.\n"
                   "입력은 [제목, 브랜드, 별점, 리뷰 수] 목록이야.\n"
                   "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
@@ -735,6 +738,12 @@ def main():
                  if l.strip() and not l.startswith("#")}
     except Exception:
         block = set()
+    bad = state.setdefault("bad_examples", [])
+    for d in deals:  # 빼기로 한 상품은 AI가 참고할 "이런 건 빼" 예시로 기억해 둔다
+        if d["asin"] in block and d.get("title") and d["title"][:80] not in bad:
+            bad.append(d["title"][:80])
+    state["bad_examples"] = bad[-40:]
+    BAD_EXAMPLES[:] = state["bad_examples"]
     deals = [d for d in deals if d["asin"] not in block]
 
     # 이전에 확인해 둔 정보 이어받기

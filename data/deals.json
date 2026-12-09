@@ -1144,7 +1144,8 @@
    "cat_guess": "living",
    "title_ko": "iRobot 룸바 플러스 415 콤보 로봇청소기 물걸레",
    "cat": "living",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B019YJPKWU",
@@ -1698,7 +1699,8 @@
    "cat_guess": "fashion",
    "title_ko": "Bedsure 롱 셰르파 입는 담요 후디",
    "cat": "living",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0HH9G6HBX",
@@ -1766,7 +1768,8 @@
    "cat_guess": "living",
    "title_ko": "Tide PODS 프리 앤 젠틀 캡슐 세탁세제 76개입",
    "cat": "living",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0HGLY13TZ",
@@ -1948,7 +1951,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0DFH3KZR1",
@@ -2196,7 +2200,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796837254
+   "price_at": 1796837254,
+   "rejudge": true
   },
   {
    "asin": "B0F2HS56NX",
@@ -2272,7 +2277,8 @@
    "feed_pct": 47,
    "title_ko": "Wet Brush 오리지널 디탱글러 헤어 브러쉬",
    "feed_orig": 16.89,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B07GB3NVN1",
@@ -2303,7 +2309,8 @@
    "feed_pct": 28,
    "title_ko": "Native 알루미늄 프리 데오도란트 코코넛 바닐라 2.65oz",
    "feed_orig": 13.99,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0GHMZXX8Y",
@@ -2365,7 +2372,8 @@
    "feed_pct": 50,
    "title_ko": "Lancôme 래쉬 이돌 리프팅 & 볼류마이징 마스카라",
    "feed_orig": 30.0,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0H952Y6YC",
@@ -2472,7 +2480,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796836476
+   "price_at": 1796836476,
+   "rejudge": true
   },
   {
    "asin": "B085V5ZMV9",
@@ -2677,7 +2686,8 @@
    "feed_pct": 25,
    "title_ko": "Kitsch 노데미지 탄성 헤어 타이 12개입",
    "feed_orig": 7.99,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0787GLBMV",
@@ -2708,7 +2718,8 @@
    "feed_pct": 45,
    "title_ko": "Schick 하이드로 실크 페이스 면도기 3개입",
    "feed_orig": 7.49,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B07GKVBQDG",
@@ -2937,7 +2948,8 @@
    "feed_pct": 41,
    "title_ko": "Body Restore 아로마 샤워 스티머 6개입",
    "feed_orig": 16.99,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B004BCTFVS",
@@ -2968,7 +2980,8 @@
    "feed_pct": 24,
    "title_ko": "L'Oréal Paris 볼루미너스 오리지널 마스카라",
    "feed_orig": 11.99,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0H1W8Z6CY",
@@ -3575,7 +3588,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0GCCQV4MD",
@@ -3693,7 +3707,8 @@
    "feed_pct": 27,
    "title_ko": "grace & stella 비건 골드 아이패치 24쌍",
    "feed_orig": 27.95,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B00ZMC0Q0K",
@@ -3978,7 +3993,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0FR4NZN55",
@@ -4448,7 +4464,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0HMHSZSVW",
@@ -4506,7 +4523,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "typical",
-   "price_at": 1796837254
+   "price_at": 1796837254,
+   "rejudge": true
   },
   {
    "asin": "B0GQXJHNQZ",
@@ -4696,7 +4714,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0F8BCZC69",
@@ -4810,7 +4829,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B08C7B9BWN",
@@ -5190,7 +5210,8 @@
    "feed_orig": null,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0795VHMBB",
@@ -5211,7 +5232,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0H8C1C5F5",
@@ -5515,7 +5537,8 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796829769
+   "price_at": 1796829769,
+   "rejudge": true
   },
   {
    "asin": "B0H26FWQP5",
@@ -5611,7 +5634,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B004YGQLU4",
@@ -5655,7 +5679,8 @@
    "cat_guess": "etc",
    "title_ko": "레고 아이디어 자판기 퍼즐 1000피",
    "cat": "etc",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0978DVRZK",
@@ -5741,7 +5766,8 @@
    "feed_orig": null,
    "why": "할인 작음",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0H8SYYR3L",
@@ -5829,7 +5855,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796829318
+   "price_at": 1796829318,
+   "rejudge": true
   },
   {
    "asin": "B0FKS3CPHX",
@@ -5874,7 +5901,8 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_at": 1796829281,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0CNTH3F7P",
@@ -5919,7 +5947,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0028ERC02",
@@ -6180,7 +6209,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0GZN262KB",
@@ -6224,7 +6254,8 @@
    "cat_guess": "etc",
    "title_ko": "LEGO 스타워즈 만달로리안 & 그로구 스피더 바이크 (75436)",
    "cat": "etc",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0FPZPB2LT",
@@ -6246,7 +6277,8 @@
    "cat_guess": "etc",
    "title_ko": "핫초코 12일 어드벤트 캘린더 세트",
    "cat": "food",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0FVD3ZFGR",
@@ -6333,7 +6365,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0HF8G8ZZV",
@@ -6638,7 +6671,8 @@
    "title_ko": "레고 크리스마스 테이블 장식 40743",
    "cat": "etc",
    "good": true,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0H2VJWNJH",
@@ -7435,7 +7469,8 @@
    "cat_guess": "living",
    "title_ko": "고비 45 RGBIC 야외용 LED 스트링 라이트 100피트",
    "cat": "living",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0GHY4PR3N",
@@ -7459,7 +7494,8 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796824551
+   "price_at": 1796824551,
+   "rejudge": true
   },
   {
    "asin": "B0H32RXMKD",
@@ -7502,7 +7538,8 @@
    "cat_guess": "etc",
    "title_ko": "LEGO 포켓몬 탕구리 & 팬텀의 스푸키 쇼다운 (72166)",
    "cat": "etc",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0FMZ8S5KX",
@@ -7568,7 +7605,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0HK7GHMRH",
@@ -7879,7 +7917,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0CDQMQQS2",
@@ -7965,7 +8004,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0HGDRYSQ3",
@@ -8263,7 +8303,8 @@
    "title_ko": "Zak Designs 산리오 헬로키티 스테인리스 키즈 보틀 19oz",
    "cat": "living",
    "good": true,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0HJB63G4M",
@@ -8284,7 +8325,8 @@
    "ok": false,
    "feed_price": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B07TKCV1KW",
@@ -8336,7 +8378,8 @@
    "feed_pct": 25,
    "title_ko": "Sacheu 필오프 립 스테인 립 라이너",
    "feed_orig": 14.0,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0G1SQF8YT",
@@ -8596,7 +8639,8 @@
    "cat_guess": "etc",
    "title_ko": "삼성 갤럭시 워치 울트라 47mm LTE 스마트워치",
    "cat": "etc",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B07FGKS4QF",
@@ -8875,7 +8919,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0D435NP7Q",
@@ -9063,7 +9108,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0FPSS8YX3",
@@ -9123,7 +9169,8 @@
    "amz_image": "https://m.media-amazon.com/images/I/81IFV1yGuzL._AC_SL1500_.jpg",
    "why": "카테고리 제외",
    "kind": "list",
-   "price_at": 1796814021
+   "price_at": 1796814021,
+   "rejudge": true
   },
   {
    "asin": "B0FMS8TRPD",
@@ -9144,7 +9191,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "1506332374",
@@ -9265,7 +9313,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B098T6DS3H",
@@ -9552,7 +9601,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "1529365902",
@@ -9909,7 +9959,8 @@
    "amz_price": 22.0,
    "list_price": 27.35,
    "list_kind": "typical",
-   "amz_image": "https://m.media-amazon.com/images/I/81xYIjh11kL._AC_SL1500_.jpg"
+   "amz_image": "https://m.media-amazon.com/images/I/81xYIjh11kL._AC_SL1500_.jpg",
+   "rejudge": true
   },
   {
    "asin": "B09FFSY5C1",
@@ -9964,7 +10015,8 @@
    "ok": true,
    "why": "",
    "kind": "typical",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0CQVWW5QK",
@@ -9988,7 +10040,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796810356
+   "price_at": 1796810356,
+   "rejudge": true
   },
   {
    "asin": "B0G2XV2DZH",
@@ -10013,7 +10066,8 @@
    "title_ko": "포켓몬 봉제 인형",
    "cat": "etc",
    "good": true,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0DZZCSXM8",
@@ -10519,7 +10573,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0FG372WL2",
@@ -10639,7 +10694,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "정가 부풀리기 의심",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0FHJ7HN7P",
@@ -10787,7 +10843,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B08GY2KHD8",
@@ -10868,7 +10925,8 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0GVFDNYDG",
@@ -10899,7 +10957,8 @@
    "amz_price": 149.99,
    "list_price": 249.99,
    "list_kind": "list",
-   "amz_image": "https://m.media-amazon.com/images/I/51Mmc64Pm2L._AC_SL1354_.jpg"
+   "amz_image": "https://m.media-amazon.com/images/I/51Mmc64Pm2L._AC_SL1354_.jpg",
+   "rejudge": true
   },
   {
    "asin": "B0G3BDGBYX",
@@ -11021,7 +11080,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796808884
+   "price_at": 1796808884,
+   "rejudge": true
   },
   {
    "asin": "B0HC3XJ2B5",
@@ -11281,7 +11341,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "0996614427",
@@ -11546,7 +11607,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796812631
+   "price_at": 1796812631,
+   "rejudge": true
   },
   {
    "asin": "B0000DJAVR",
@@ -11577,7 +11639,8 @@
    "kind": "typical",
    "price_at": 1796806447,
    "feed_orig": 16.43,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "1107652286",
@@ -11668,7 +11731,8 @@
    "kind": "list",
    "price_at": 1796838759,
    "feed_orig": 14.97,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "1036108686",
@@ -11846,7 +11910,8 @@
    "feed_orig": null,
    "why": "인기 생활템 아님",
    "kind": "code",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "rejudge": true
   },
   {
    "asin": "B0D2Z2WZ4J",
@@ -12184,7 +12249,8 @@
    "ok": false,
    "why": "인기 생활템 아님",
    "kind": "typical",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B0BRNRFJN2",
@@ -12458,7 +12524,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B00EV7W0Z6",
@@ -13042,7 +13109,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "rejudge": true
   },
   {
    "asin": "B00A4Z0EZM",
@@ -13370,7 +13438,8 @@
    "feed_orig": null,
    "why": "인기 생활템 아님",
    "kind": "typical",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0DRWB2DXH",
@@ -13399,7 +13468,8 @@
    "feed_orig": null,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0CP9YB3Q4",
@@ -13619,7 +13689,8 @@
    "ok": true,
    "why": "",
    "kind": "list",
-   "price_at": 1796835740
+   "price_at": 1796835740,
+   "rejudge": true
   },
   {
    "asin": "B01N9RB2O9",
@@ -13849,7 +13920,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B01ELI9E9O",
@@ -13998,7 +14070,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "code",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0DJWN2TV8",
@@ -14028,7 +14101,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796813012
+   "price_at": 1796813012,
+   "rejudge": true
   },
   {
    "asin": "B01G4GPPY4",
@@ -14058,7 +14132,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796804968
+   "price_at": 1796804968,
+   "rejudge": true
   },
   {
    "asin": "B0F9HNS2MC",
@@ -14362,7 +14437,8 @@
    "good": true,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "typical"
+   "kind": "typical",
+   "rejudge": true
   },
   {
    "asin": "B08SK284FW",
@@ -14423,7 +14499,8 @@
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/51037azVlWL._AC_SL1024_.jpg",
    "kind": "list",
-   "price_at": 1796813012
+   "price_at": 1796813012,
+   "rejudge": true
   },
   {
    "asin": "B0D2S5PTYZ",
@@ -14527,7 +14604,8 @@
    "ok": true,
    "why": "",
    "kind": "list",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B01HY531S6",
@@ -14799,7 +14877,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "정가 부풀리기 의심",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0H4X51R42",
@@ -15029,7 +15108,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B0C653F4QP",
@@ -15130,7 +15210,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0GK4WVQDG",
@@ -15160,7 +15241,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "rejudge": true
   },
   {
    "asin": "B0D8J6R65J",
@@ -15190,7 +15272,8 @@
    "feed_orig": null,
    "why": "인기 생활템 아님",
    "kind": "typical",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0FJFJVZBF",
@@ -15350,7 +15433,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0GYZZLK1M",
@@ -15409,7 +15493,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "rejudge": true
   },
   {
    "asin": "B078BXTF7N",
@@ -15439,7 +15524,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796836566
+   "price_at": 1796836566,
+   "rejudge": true
   },
   {
    "asin": "B0F9LFZ4L3",
@@ -15509,7 +15595,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B00V4DJ6AC",
@@ -15615,7 +15702,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796804968
+   "price_at": 1796804968,
+   "rejudge": true
   },
   {
    "asin": "B01NBJZ2F8",
@@ -15857,7 +15945,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "typical",
-   "price_at": 1796809208
+   "price_at": 1796809208,
+   "rejudge": true
   },
   {
    "asin": "B09PSKG7C3",
@@ -15909,7 +15998,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796813012
+   "price_at": 1796813012,
+   "rejudge": true
   },
   {
    "asin": "B0FQN7SNTD",
@@ -15930,7 +16020,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B085ZD1XSY",
@@ -15981,7 +16072,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0GTYRG9DZ",
@@ -16010,7 +16102,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "정가 부풀리기 의심",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0FKB46L36",
@@ -16040,7 +16133,8 @@
    "feed_orig": null,
    "why": "인기 생활템 아님",
    "kind": "typical",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B09M6XL7KF",
@@ -16070,7 +16164,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796836566
+   "price_at": 1796836566,
+   "rejudge": true
   },
   {
    "asin": "B07MFBK3H3",
@@ -16297,7 +16392,8 @@
    "feed_orig": null,
    "why": "인기 생활템 아님",
    "kind": "typical",
-   "price_at": 1796804968
+   "price_at": 1796804968,
+   "rejudge": true
   },
   {
    "asin": "B0BK3GXY5B",
@@ -16377,7 +16473,8 @@
    "ok": true,
    "why": "",
    "kind": "typical",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0GYMQDH39",
@@ -16407,7 +16504,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796804968
+   "price_at": 1796804968,
+   "rejudge": true
   },
   {
    "asin": "B0D9VVF538",
@@ -16495,7 +16593,8 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "list",
-   "price_at": 1796812233
+   "price_at": 1796812233,
+   "rejudge": true
   },
   {
    "asin": "B0GHSY513Z",
@@ -16525,7 +16624,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796835740
+   "price_at": 1796835740,
+   "rejudge": true
   },
   {
    "asin": "B0DSQVJZFT",
@@ -16584,7 +16684,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "할인 작음",
-   "kind": "typical"
+   "kind": "typical",
+   "rejudge": true
   },
   {
    "asin": "B07PYLKTD8",
@@ -16613,7 +16714,8 @@
    "amz_image": "https://m.media-amazon.com/images/I/411pmoqiu3L._AC_SL1024_.jpg",
    "kind": "list",
    "feed_orig": 35.0,
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0DHFRVW8M",
@@ -16732,7 +16834,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796837254
+   "price_at": 1796837254,
+   "rejudge": true
   },
   {
    "asin": "B079SD4XJ9",
@@ -16825,7 +16928,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0DX8N812D",
@@ -16979,7 +17083,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0F4X4CJVR",
@@ -17021,7 +17126,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "ok": false,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0HFKGBP4J",
@@ -17079,7 +17185,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0G4RXBQDL",
@@ -17129,7 +17236,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B08DVHLF5Z",
@@ -17203,7 +17311,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B01KW4T086",
@@ -17567,7 +17676,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796833727
+   "price_at": 1796833727,
+   "rejudge": true
   },
   {
    "asin": "B0GR1DC5KM",
@@ -17657,7 +17767,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "list",
-   "price_at": 1796813012
+   "price_at": 1796813012,
+   "rejudge": true
   },
   {
    "asin": "B0FY4CZMTF",
@@ -17775,7 +17886,8 @@
    "why": "",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796775600
+   "price_at": 1796775600,
+   "rejudge": true
   },
   {
    "asin": "B0CRTYZG5C",
@@ -17915,7 +18027,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0G4V5X47W",
@@ -17945,7 +18058,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "code",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B0FW4RNR8Z",
@@ -18033,7 +18147,8 @@
    "kind": "code",
    "title_ko": "UGREEN 65W GaN 5포트 USB-C 멀티 충전기",
    "cat": "etc",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B000ER5EKA",
@@ -18091,7 +18206,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "code",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "rejudge": true
   },
   {
    "asin": "B07DDK3W5D",
@@ -18186,7 +18302,8 @@
    "ok": true,
    "why": "",
    "kind": "list",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0GKCHTJWY",
@@ -18389,7 +18506,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796837254
+   "price_at": 1796837254,
+   "rejudge": true
   },
   {
    "asin": "B09498GV6R",
@@ -18717,7 +18835,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796814021
+   "price_at": 1796814021,
+   "rejudge": true
   },
   {
    "asin": "B0F2B5ZL3L",
@@ -18777,7 +18896,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796814021
+   "price_at": 1796814021,
+   "rejudge": true
   },
   {
    "asin": "B0CGXY13QW",
@@ -18831,7 +18951,8 @@
    "why": "",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796766600
+   "price_at": 1796766600,
+   "rejudge": true
   },
   {
    "asin": "B0H3NR1QB1",
@@ -19022,7 +19143,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B08LX64SJ4",
@@ -19080,7 +19202,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "code",
-   "price_at": 1796807354
+   "price_at": 1796807354,
+   "rejudge": true
   },
   {
    "asin": "B0GCHWR1TJ",
@@ -19277,7 +19400,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "code",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0HQ62Q3PS",
@@ -19456,7 +19580,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796808884
+   "price_at": 1796808884,
+   "rejudge": true
   },
   {
    "asin": "B0GYW192NR",
@@ -19515,7 +19640,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796814021
+   "price_at": 1796814021,
+   "rejudge": true
   },
   {
    "asin": "B0BW2923K7",
@@ -19674,7 +19800,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "code",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0B3NJLQF9",
@@ -19704,7 +19831,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796806798
+   "price_at": 1796806798,
+   "rejudge": true
   },
   {
    "asin": "B00141CTQ2",
@@ -20113,7 +20241,8 @@
    "good": true,
    "ok": false,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0GXGPBSMY",
@@ -20389,7 +20518,8 @@
    "why": "",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796760104
+   "price_at": 1796760104,
+   "rejudge": true
   },
   {
    "asin": "B0G727WRLQ",
@@ -20582,7 +20712,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "code",
-   "price_at": 1796836566
+   "price_at": 1796836566,
+   "rejudge": true
   },
   {
    "asin": "B00G4U704Y",
@@ -20610,7 +20741,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0013OUO3K",
@@ -20676,7 +20808,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0H7WN9N17",
@@ -20941,7 +21074,8 @@
    "feed_orig": null,
    "why": "인기 생활템 아님",
    "kind": "code",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B013D10FWK",
@@ -21123,7 +21257,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "code",
-   "price_at": 1796807354
+   "price_at": 1796807354,
+   "rejudge": true
   },
   {
    "asin": "B0752ZJ5LF",
@@ -21153,7 +21288,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B0H45MW2KW",
@@ -21182,7 +21318,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0033Z4H5S",
@@ -21239,7 +21376,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796808884
+   "price_at": 1796808884,
+   "rejudge": true
   },
   {
    "asin": "B00IO29CI2",
@@ -21312,7 +21450,8 @@
    "ok": false,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B0C77KYXKK",
@@ -21578,7 +21717,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796754152
+   "price_at": 1796754152,
+   "rejudge": true
   },
   {
    "asin": "B0FDB9MJL2",
@@ -21628,7 +21768,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "code",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B0FHJY9RQQ",
@@ -21652,7 +21793,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796753506
+   "price_at": 1796753506,
+   "rejudge": true
   },
   {
    "asin": "B0H6GQ6WWG",
@@ -21673,7 +21815,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B07J5L7M6W",
@@ -21928,7 +22071,8 @@
    "ok": true,
    "why": "",
    "kind": "list",
-   "price_at": 1796833727
+   "price_at": 1796833727,
+   "rejudge": true
   },
   {
    "asin": "B0HH9C7FCT",
@@ -22035,7 +22179,8 @@
    "feed_orig": null,
    "why": "인기 생활템 아님",
    "kind": "code",
-   "price_at": 1796806798
+   "price_at": 1796806798,
+   "rejudge": true
   },
   {
    "asin": "B0DSFDLKYP",
@@ -22325,7 +22470,8 @@
    "list_kind": "list",
    "amz_image": "https://m.media-amazon.com/images/I/41gE16U7PTL._SL1000_.jpg",
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B01CSWQ8EE",
@@ -22454,7 +22600,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796748525
+   "price_at": 1796748525,
+   "rejudge": true
   },
   {
    "asin": "B0F1ZZ1FXV",
@@ -22550,7 +22697,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0HFMFD3CJ",
@@ -22750,7 +22898,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796746662
+   "price_at": 1796746662,
+   "rejudge": true
   },
   {
    "asin": "B09P4P4PFJ",
@@ -22822,7 +22971,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0FKSR8SGL",
@@ -22852,7 +23002,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796806798
+   "price_at": 1796806798,
+   "rejudge": true
   },
   {
    "asin": "B0HD6YMJDG",
@@ -22900,7 +23051,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796746012
+   "price_at": 1796746012,
+   "rejudge": true
   },
   {
    "asin": "B0HPDQRYM3",
@@ -22929,7 +23081,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0GZVJJ3MN",
@@ -23003,7 +23156,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796745383
+   "price_at": 1796745383,
+   "rejudge": true
   },
   {
    "asin": "B0HCC11ZMW",
@@ -23274,7 +23428,8 @@
    "feed_orig": null,
    "why": "인기 생활템 아님",
    "kind": "code",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B08T6NT456",
@@ -23362,7 +23517,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0FGCR9LSP",
@@ -23573,7 +23729,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B07KXPDK2H",
@@ -23639,7 +23796,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B07L4LVGX8",
@@ -23661,7 +23819,8 @@
    "cat_guess": "food",
    "title_ko": "bubly 라즈베리 스파클링 탄산수 12oz 8캔",
    "cat": "food",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0FB44TSGG",
@@ -23691,7 +23850,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0GT4M9HDY",
@@ -23852,7 +24012,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "할인 작음",
-   "kind": "typical"
+   "kind": "typical",
+   "rejudge": true
   },
   {
    "asin": "B0D7VG4754",
@@ -23882,7 +24043,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "list",
-   "price_at": 1796806798
+   "price_at": 1796806798,
+   "rejudge": true
   },
   {
    "asin": "B0HMX3GPZJ",
@@ -24265,7 +24427,8 @@
    "ok": true,
    "why": "",
    "kind": "code",
-   "price_at": 1796835740
+   "price_at": 1796835740,
+   "rejudge": true
   },
   {
    "asin": "B0DM5D7D5Z",
@@ -24515,7 +24678,8 @@
    "ok": false,
    "why": "카테고리 제외",
    "kind": "code",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B0H1SXNCFK",
@@ -24834,7 +24998,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_at": 1796739284,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0CKK6RKBF",
@@ -24864,7 +25029,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "list",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B0HCBY2984",
@@ -24976,7 +25142,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B0DNFJ6MQM",
@@ -25120,7 +25287,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "code",
-   "price_at": 1796814021
+   "price_at": 1796814021,
+   "rejudge": true
   },
   {
    "asin": "B0DBPTVP5P",
@@ -25204,7 +25372,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0FXXDVTDZ",
@@ -25225,7 +25394,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0HKSBQ2PQ",
@@ -25493,7 +25663,8 @@
    "ok": false,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0GP9R7QKZ",
@@ -25523,7 +25694,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0GWZS42PR",
@@ -25597,7 +25769,8 @@
    "feed_orig": null,
    "why": "정가 부풀리기 의심",
    "kind": "list",
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0GQJ94CYN",
@@ -25648,7 +25821,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0H6P3SR4C",
@@ -25678,7 +25852,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796837254
+   "price_at": 1796837254,
+   "rejudge": true
   },
   {
    "asin": "B0FM6N3PHM",
@@ -25976,7 +26151,8 @@
    "cat_guess": "etc",
    "title_ko": "TOSHIBA 디지털 미니 밥솥 3컵",
    "cat": "living",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B071Z7ZL6R",
@@ -26000,7 +26176,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796724880
+   "price_at": 1796724880,
+   "rejudge": true
   },
   {
    "asin": "B0H71QND92",
@@ -26103,7 +26280,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B0BNLZKQ16",
@@ -26125,7 +26303,8 @@
    "cat_guess": "food",
    "title_ko": "Snapple 제로 슈거 피치 티 473ml 12병",
    "cat": "food",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0DN7GYYV2",
@@ -26206,7 +26385,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B0FR9MRWKN",
@@ -26260,7 +26440,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "typical",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0DSP46TJT",
@@ -26376,7 +26557,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0F2Y5MR6Y",
@@ -26404,7 +26586,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0CGVS8BTH",
@@ -26615,7 +26798,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0F9J8NLZX",
@@ -26657,7 +26841,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0D98PVWDW",
@@ -26891,7 +27076,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796702900
+   "price_at": 1796702900,
+   "rejudge": true
   },
   {
    "asin": "B0CRFS59BP",
@@ -26941,7 +27127,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0GL89Y3ZM",
@@ -27015,7 +27202,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "rejudge": true
   },
   {
    "asin": "B0F7SYV4YS",
@@ -27037,7 +27225,8 @@
    "cat_guess": "beauty",
    "title_ko": "Naturium 점보 멀티 펩타이드 어드밴스드 세럼 60ml",
    "cat": "beauty",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B007V9VQ06",
@@ -27095,7 +27284,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "할인 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0FTGNCZPD",
@@ -27419,7 +27609,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "list",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B0D7QGZ7KC",
@@ -27566,7 +27757,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "typical",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0FJDF1CBP",
@@ -27596,7 +27788,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "typical",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "rejudge": true
   },
   {
    "asin": "B085494NWB",
@@ -27618,7 +27811,8 @@
    "cat_guess": "etc",
    "title_ko": "SNICKERS 오리지널 아몬드 피넛버터 버라이어티팩 24.02oz",
    "cat": "food",
-   "good": true
+   "good": true,
+   "rejudge": true
   },
   {
    "asin": "B0B8SYBVY5",
@@ -27667,7 +27861,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0G65LGZ2H",
@@ -27827,7 +28022,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B06Y39N4ZX",
@@ -27906,7 +28102,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B00WT6S6AO",
@@ -27949,7 +28146,8 @@
    "good": true,
    "ok": false,
    "why": "딜 글에 정가/할인가 없음",
-   "kind": "list"
+   "kind": "list",
+   "rejudge": true
   },
   {
    "asin": "B0H4R3DMWB",
@@ -27979,7 +28177,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B0FR79HZN8",
@@ -28116,7 +28315,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "list",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0CYBXSCGP",
@@ -28159,7 +28359,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0GGQTM54W",
@@ -28238,7 +28439,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0FLT2Z72Z",
@@ -28280,7 +28482,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0G64MM1HM",
@@ -28425,7 +28628,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0FJ2ZFQ6H",
@@ -28455,7 +28659,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "code",
-   "price_at": 1796836154
+   "price_at": 1796836154,
+   "rejudge": true
   },
   {
    "asin": "B00JAP44MQ",
@@ -28485,7 +28690,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "typical",
-   "price_at": 1796805624
+   "price_at": 1796805624,
+   "rejudge": true
   },
   {
    "asin": "B01M651GCB",
@@ -28538,7 +28744,8 @@
    "feed_orig": null,
    "why": "",
    "kind": "code",
-   "price_at": 1796814021
+   "price_at": 1796814021,
+   "rejudge": true
   },
   {
    "asin": "B0FXB1T7F8",
@@ -28665,7 +28872,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796674113
+   "price_at": 1796674113,
+   "rejudge": true
   },
   {
    "asin": "B0HF5W3SHF",
@@ -28738,7 +28946,8 @@
    "ok": false,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796807004
+   "price_at": 1796807004,
+   "rejudge": true
   },
   {
    "asin": "B0995NTVHJ",
@@ -28797,7 +29006,8 @@
    "feed_orig": null,
    "why": "카테고리 제외",
    "kind": "code",
-   "price_at": 1796804273
+   "price_at": 1796804273,
+   "rejudge": true
   },
   {
    "asin": "B0CZMWSTLM",
@@ -28946,7 +29156,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796672072
+   "price_at": 1796672072,
+   "rejudge": true
   },
   {
    "asin": "B0FQTYP6G2",
@@ -28994,7 +29205,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796671805
+   "price_at": 1796671805,
+   "rejudge": true
   },
   {
    "asin": "B0H8RQ6C13",
@@ -29024,7 +29236,8 @@
    "ok": false,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796804968
+   "price_at": 1796804968,
+   "rejudge": true
   },
   {
    "asin": "B0DQY6LSWL",
@@ -29177,7 +29390,8 @@
    "feed_orig": null,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796804968
+   "price_at": 1796804968,
+   "rejudge": true
   },
   {
    "asin": "B0G2XJNSSL",
@@ -29198,7 +29412,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0F3CZ4LJ2",
@@ -29343,7 +29558,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796669832
+   "price_at": 1796669832,
+   "rejudge": true
   },
   {
    "asin": "B0FDW85PN1",
@@ -29409,7 +29625,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0DC696KZM",
@@ -29489,7 +29706,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0H5HLVF5D",
@@ -29510,7 +29728,8 @@
    "good": true,
    "ok": false,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0H9Q6G426",
@@ -29531,7 +29750,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0DY7FCZXG",
@@ -29582,7 +29802,8 @@
    "ok": false,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0FW9TJ1DJ",
@@ -29655,7 +29876,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0H4VNL51J",
@@ -29721,7 +29943,8 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_at": 1796666408,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0FWR5T3LM",
@@ -29775,7 +29998,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_at": 1796664130,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0H4VCFV1Q",
@@ -29804,7 +30028,8 @@
    "good": true,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0D89MY7Z1",
@@ -29908,7 +30133,8 @@
    "good": true,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0FJXFVRHH",
@@ -29959,7 +30185,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0GCHYPHRL",
@@ -30035,7 +30262,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0BHH3DW7S",
@@ -30079,7 +30307,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0HTPJP63R",
@@ -30107,7 +30336,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0GYCL95HR",
@@ -30128,7 +30358,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0H9S1DS2T",
@@ -30152,7 +30383,8 @@
    "why": "카테고리 제외",
    "kind": "list",
    "price_at": 1796656280,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0HLDZ6QT9",
@@ -30176,7 +30408,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_at": 1796656095,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0FYCY49PP",
@@ -30248,7 +30481,8 @@
    "why": "트렌디하지 않은 패션",
    "kind": "list",
    "price_basis": "post",
-   "price_at": 1796655537
+   "price_at": 1796655537,
+   "rejudge": true
   },
   {
    "asin": "B0HDXNJ46N",
@@ -30269,7 +30503,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0H32Q26L5",
@@ -30329,7 +30564,8 @@
    "ok": false,
    "why": "트렌디하지 않은 패션",
    "kind": "code",
-   "price_at": 1796806447
+   "price_at": 1796806447,
+   "rejudge": true
   },
   {
    "asin": "B0HT3YCQG2",
@@ -30358,7 +30594,8 @@
    "feed_pct": null,
    "feed_orig": null,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0HBB3GN54",
@@ -30442,7 +30679,8 @@
    "good": true,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0HCCKSTM9",
@@ -30484,7 +30722,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0FVLTYXKD",
@@ -30543,7 +30782,8 @@
    "ok": true,
    "why": "",
    "kind": "code",
-   "price_at": 1796806798
+   "price_at": 1796806798,
+   "rejudge": true
   },
   {
    "asin": "B0FVS7TYBR",
@@ -30600,7 +30840,8 @@
    "good": true,
    "ok": false,
    "why": "별점 4.0 미만 또는 리뷰 50개 미만",
-   "kind": "code"
+   "kind": "code",
+   "rejudge": true
   },
   {
    "asin": "B0GZK66KJL",
@@ -30654,7 +30895,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_at": 1796652659,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0C2CLQW34",
@@ -30742,7 +30984,8 @@
    "ok": true,
    "why": "",
    "kind": "code",
-   "price_at": 1796835740
+   "price_at": 1796835740,
+   "rejudge": true
   },
   {
    "asin": "B0H4ZW8P4M",
@@ -30766,7 +31009,8 @@
    "why": "인기 생활템 아님",
    "kind": "list",
    "price_at": 1796652194,
-   "price_basis": "post"
+   "price_basis": "post",
+   "rejudge": true
   },
   {
    "asin": "B0H3326QCW",
@@ -30787,7 +31031,8 @@
    "ok": false,
    "feed_pct": null,
    "feed_orig": null,
-   "why": "딜 글에 정가/할인가 없음"
+   "why": "딜 글에 정가/할인가 없음",
+   "rejudge": true
   },
   {
    "asin": "B0F1MZRG4F",
@@ -30817,7 +31062,8 @@
    "why": "",
    "kind": "code",
    "price_at": 1796836154,
-   "list_price": null
+   "list_price": null,
+   "rejudge": true
   },
   {
    "asin": "B0HL3W6Q8K",
@@ -30899,7 +31145,8 @@
    "ok": true,
    "why": "",
    "kind": "code",
-   "price_at": 1796836566
+   "price_at": 1796836566,
+   "rejudge": true
   },
   {
    "asin": "B0GQSGMZRX",
@@ -31062,7 +31309,8 @@
    "ok": true,
    "why": "",
    "kind": "code",
-   "price_at": 1796835740
+   "price_at": 1796835740,
+   "rejudge": true
   },
   {
    "asin": "B0FCDCWKJV",
