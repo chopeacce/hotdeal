@@ -842,7 +842,7 @@ def main():
         if pct < 10:
             d["why"] = "할인 작음"
             continue
-        if pct > 70:
+        if pct > 95:
             d["why"] = "할인율 과장 의심 (70% 초과)"
             continue
         if not d.get("code") and d["kind"] == "list" and pct > 50 and (d.get("reviews") or 0) < 300:
