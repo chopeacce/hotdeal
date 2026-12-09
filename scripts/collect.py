@@ -76,6 +76,10 @@ for _q in ["amazon", "promo code", "code", "coupon code"]:
     for _p in range(4, 11):
         ROTATE_FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
                              + f"&searcharea=deals&searchin=first&sort=newest&rss=1&page={_p}"))
+for _q in ["promo code amazon", "code amazon", "coupon code amazon", "amazon promo"]:
+    for _p in (1, 2, 3):
+        FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
+                      + f"&searcharea=forum&searchin=first&sort=newest&rss=1&page={_p}"))
 for _q in ["promo code", "code"]:
     for _p in (1, 2):
         FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
@@ -86,8 +90,16 @@ BLOG_FEEDS = [
     ("Hip2Save", "https://hip2save.com/feed/"),
     ("Hip2Save", "https://hip2save.com/category/amazon/feed/"),
     ("Hip2Save", "https://hip2save.com/category/beauty/feed/"),
-    ("KrazyCouponLady", "https://thekrazycouponlady.com/feed"),
-    ("KrazyCouponLady", "https://thekrazycouponlady.com/deals/amazon/feed"),
+    ("KrazyCouponLady", "https://thekrazycouponlady.com/feed/"),
+    ("KrazyCouponLady", "https://thekrazycouponlady.com/rss"),
+    ("KrazyCouponLady", "https://thekrazycouponlady.com/feed/rss/"),
+    ("RainingHotCoupons", "https://www.raininghotcoupons.com/feed/"),
+    ("DealsFinders", "https://dealsfinders.com/feed/"),
+    ("TheSavvyCouple", "https://www.thesavvycouple.com/feed/"),
+    ("BargainBabe", "https://www.bargainbabe.com/feed/"),
+    ("QueenBeeCoupons", "https://www.queenbeecoupons.com/feed/"),
+    ("FrugalBuzz", "https://www.frugalbuzz.com/feed/"),
+    ("Kollel Budget", "https://www.kollelbudget.com/feed/"),
     ("9to5Toys", "https://9to5toys.com/feed/"),
     ("9to5Toys", "https://9to5toys.com/guides/amazon/feed/"),
     ("PassionForSavings", "https://passionforsavings.com/feed/"),
@@ -534,7 +546,7 @@ KEYWORDS = {
 
 
 # 직접 엄선해서 올리는 딜 블로그와 잘 알려진 브랜드는 AI 판정 전에도 먼저 보여준다
-TRUSTED_SOURCES = {"Hip2Save", "9to5Toys", "KrazyCouponLady", "MojoSavings", "미쿡집 PICK"}
+TRUSTED_SOURCES = {"Hip2Save", "9to5Toys", "KrazyCouponLady", "MojoSavings", "TheSavvyCouple", "미쿡집 PICK"}
 KNOWN_BRAND = re.compile(r"\b(?:" + "|".join(re.escape(b) for b in amazon_search.KBEAUTY_BRANDS + [
     "e.l.f.", "elf", "l'oreal", "maybelline", "nyx", "cerave", "la roche-posay", "neutrogena", "olaplex", "k18",
     "summer fridays", "sol de janeiro", "drunk elephant", "the ordinary", "tree hut", "mielle", "revlon", "dyson",
