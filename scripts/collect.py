@@ -607,9 +607,11 @@ def translate_titles(deals):
                   "- true: 미국이나 한국에서 이름이 잘 알려진 브랜드의 인기 상품 (예: Stanley, Owala, Dyson, Ninja, e.l.f., L'Oreal, CeraVe, COSRX, 메디큐브, 아누아, Gap, UGG, Levi's, Jack Link's, Chick-fil-A).\n"
                   "- false: 알리익스프레스나 테무에 있을 법한 이름 모를 중국산 브랜드(알파벳을 아무렇게나 붙인 브랜드 포함), 저가 잡동사니, 촌스러운 디자인, "
                   "피부에 자극적일 수 있는 거친 각질 제거 도구나 스크럽 타월, 공구, 자동차·산업 용품, 의료기기, 교체 부품, 너무 평범한 생필품.\n"
+                  "- 처음 보는 브랜드라도 별점 4.5 이상이고 리뷰 1,000개 이상이면 true. 단 알리·테무식 중국 무명 셀러 브랜드는 별점이 높아도 false.\n"
                   "- 애매하면 false.\n"
+                  "입력은 [제목, 브랜드, 별점, 리뷰 수] 목록이야.\n"
                   "fashion(옷, 신발, 가방, 액세서리), living(주방, 욕실, 침구, 수납, 청소, 인테리어, 장식, 생활가전), etc(공구, 자동차 부품, 전문 장비, 책, 영화, 장난감, 컴퓨터 부품, 그 외).\n"
-                  + json.dumps([d["title"] for d in chunk], ensure_ascii=False))
+                  + json.dumps([[d["title"], d.get("brand") or "", d.get("rating"), d.get("reviews")] for d in chunk], ensure_ascii=False))
         arr = gemini(prompt)
         if arr == "quota":
             break
