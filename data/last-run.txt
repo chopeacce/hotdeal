@@ -5,11 +5,11 @@
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 5개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 2개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -71,7 +71,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=makeup%20amazon&searc)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=hair%20amazon&searcha)
+[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=hair%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=beauty%20amazon&searc)
 [Slickdeals] 글 25개
@@ -85,7 +85,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=women%27s%20amazon&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=men%27s%20amazon&sear)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=men%27s%20amazon&sear)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=dress%20amazon&search)
 [Slickdeals] 글 25개
@@ -107,7 +107,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=owala&searcharea=foru)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=stanley&searcharea=de)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=stanley&searcharea=de)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=stanley&searcharea=fo)
 [Slickdeals] 글 25개
@@ -142,6 +142,12 @@
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=ugg&searcharea=deals&)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=ugg&searcharea=forum&)
+[Slickdeals] 글 3개
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=vt%20cosmetics&search)
+[Slickdeals] 글 9개
+[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=d%27alba&searcharea=d)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=medicube&searcharea=d)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=elf%20cosmetics&searc)
 [Slickdeals] 글 25개
@@ -214,6 +220,8 @@
 [Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=columbia&searcharea=d)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=the%20north%20face&se)
+[Slickdeals] 글 11개
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=smirly&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=calvin%20klein&search)
 [Slickdeals] 글 25개
@@ -245,7 +253,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
@@ -352,7 +360,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=loreal%20paris&search)
 [Slickdeals] 글 5개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=loreal%20lash%20parad)
+[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=loreal%20lash%20parad)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=maybelline&searcharea)
 [Slickdeals] 글 25개
@@ -360,34 +368,40 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=nyx%20butter%20gloss&)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=nyx%20fat%20oil%20lip)
+[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=nyx%20fat%20oil%20lip)
 나눠서 확인한 상품 페이지: 0개
+차트 빈 페이지 gp/bestsellers/beauty/11058281 (3781자)
 차트 gp/bestsellers/beauty/11058281: 50개
 차트 gp/bestsellers/beauty/11057241: 50개
 차트 gp/bestsellers/beauty/11062741: 50개
-차트 gp/bestsellers/grocery: 52개
+차트 gp/bestsellers/grocery: 50개
 차트 빈 페이지 gp/movers-and-shakers/grocery (3781자)
-차트 빈 페이지 gp/movers-and-shakers/grocery (346162자)
-차트 빈 페이지 gp/movers-and-shakers/grocery (345096자)
+차트 빈 페이지 gp/movers-and-shakers/grocery (345343자)
+차트 빈 페이지 gp/movers-and-shakers/grocery (344973자)
 차트 gp/movers-and-shakers/grocery: 0개
-차트 빈 페이지 gp/new-releases/grocery (344141자)
-차트 빈 페이지 gp/new-releases/grocery (354162자)
-차트 빈 페이지 gp/new-releases/grocery (347004자)
+차트 빈 페이지 gp/new-releases/grocery (345010자)
+차트 빈 페이지 gp/new-releases/grocery (344907자)
+차트 빈 페이지 gp/new-releases/grocery (3781자)
 차트 gp/new-releases/grocery: 0개
 차트로 감시 목록 추가: 0개 (전체 2049개)
-아마존 확인: 28개 (8초), 남은 것 2472개
+아마존 확인: 12개 (3초), 남은 것 2488개
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
 짧은 링크 https://a.co/d/0eBm2uQF → OK
 [인스타템] 37개 중 지금 할인 중 10개
-번역/분류: 49개
+[지켜보는 상품] 1개 중 지금 할인 중 0개
+번역/분류: 51개
 사이트에 보이는 딜: 141
-빠진 이유: {"지금은 할인 아님": 27, "구린 상품 (AI 판정)": 444, "딜 글에 정가/할인가 없음": 412, "정가 부풀리기 의심": 48, "할인 없음": 155, "정기배송 할인이라 제외": 33, "카테고리 제외": 260, "별점 4.0 미만 또는 리뷰 50개 미만": 134, "트렌디하지 않은 패션": 36, "할인 작음": 35, "코드 할인 금액 모름": 4, "인기 생활템 아님": 14, "중복": 6, "핫하지 않은 전자기기": 1, "할인율 과장 의심 (70% 초과)": 1}
+빠진 이유: {"지금은 할인 아님": 27, "확인 대기": 1, "딜 글에 정가/할인가 없음": 414, "할인 작음": 36, "구린 상품 (AI 판정)": 441, "정가 부풀리기 의심": 48, "정기배송 할인이라 제외": 34, "카테고리 제외": 260, "할인 없음": 154, "별점 4.0 미만 또는 리뷰 50개 미만": 134, "트렌디하지 않은 패션": 36, "중복": 7, "코드 할인 금액 모름": 4, "인기 생활템 아님": 14, "핫하지 않은 전자기기": 1, "할인율 과장 의심 (70% 초과)": 1}
 
-링크추적 580479자, 아마존 31개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20475981-10-pack-garpar-130-led-sol
-링크추적 797706자, 아마존 22개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20474910-3-port-cuktech-65w-gan-usb
-링크추적 554968자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20507898-step2-sport-tastic-activit
-링크추적 589150자, 아마존 88개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20507895-disney-girls-ruffled-long-
+링크추적 711800자, 아마존 64개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20475816-prime-hamuni-lightweight-s
+링크추적 578127자, 아마존 31개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20475981-10-pack-garpar-130-led-sol
+링크추적 794754자, 아마존 22개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20474910-3-port-cuktech-65w-gan-usb
+링크추적 555787자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20507937-goplus-5-pre-lit-fiber-opt
+링크추적 577340자, 아마존 70개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20507919-disney-girls-long-sleeve-d
+링크추적 552493자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20507898-step2-sport-tastic-activit
+링크추적 586671자, 아마존 88개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20507895-disney-girls-ruffled-long-
+링크추적 585129자, 아마존 16개 ['amazon.com/Glade-Fres..._1_29?crid', 'amazon.com/Glade-Fres..._1_29?crid']: https://slickdeals.net/f/20470899-12-35-s-s-25-off-q-glade-p
 
 아마존 언급했지만 상품번호 못 찾은 글:
 DealNews: Shure DMK57-52 Drum Microphone Kit for $365 + free shipping | https://www.dealnews.com/products/Shure/Shure-DMK57-52-Drum-Microphone-Kit/570264.html?iref=rss
