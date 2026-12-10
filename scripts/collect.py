@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 # ---------------- 설정 ----------------
-TAG = os.environ.get("AMAZON_TAG", "mikookzip-20")
+TAG = os.environ.get("AMAZON_TAG", "mikookziphotdeal-20")  # 사이트 전용 트래킹 ID (인스타는 mikookzip-20)
 MAX_AGE_HOURS = 24          # 아마존 규정: 가격 정보는 24시간 넘게 두지 않는다
 MAX_DEALS = 4000
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")  # 있으면 제목을 한국어로 번역
@@ -992,6 +992,9 @@ def main():
     LOG.append("빠진 이유: " + json.dumps(collections.Counter(d.get("why") for d in deals if not d.get("ok")), ensure_ascii=False))
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    for d in deals:  # 예전 실행에서 넘어온 딜도 모두 사이트 전용 트래킹 ID로 맞춘다
+        if d.get("asin") and re.fullmatch(r"[A-Z0-9]{10}", d["asin"]):
+            d["url"] = f"https://www.amazon.com/dp/{d['asin']}?tag={TAG}"
     json.dump({"updated": int(now), "tag": TAG, "deals": deals}, open(OUT, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     if len(LINK_ASIN) > 5000:

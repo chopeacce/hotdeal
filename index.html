@@ -330,7 +330,7 @@ window.MZ={user:null,onLocalChange:null,
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>n==null?'':'$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-const amzImg=a=>`https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(a)}&Format=_SL500_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=mikookzip-20`;
+const amzImg=a=>`https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(a)}&Format=_SL500_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=mikookziphotdeal-20`;
 const asinImg=a=>`https://images-na.ssl-images-amazon.com/images/P/${encodeURIComponent(a)}.01._SCLZZZZZZZ_SX500_.jpg`;
 const ph='<span class="ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span>';
 window.imgFail=el=>{const fb=el.dataset.fb;if(fb){el.dataset.fb=el.dataset.fb2||'';el.dataset.fb2='';el.src=fb;return;}el.outerHTML=ph;};
@@ -581,7 +581,7 @@ function render(){
   list.sort((a,b)=>(Q?(rel.get(b)-rel.get(a)):0)||(s==='best'?score(b)-score(a):s==='pct'?(b.discount||0)-(a.discount||0):s==='low'?(a.price??1e9)-(b.price??1e9):(b.price_at||b.posted)-(a.price_at||a.posted)));
   let bar='';
   if(savedOnly){const liveIds=new Set(list.map(d=>d.asin));const onSale=list.length;
-    const ended=[...saved].filter(a=>!liveIds.has(a)&&!live.some(d=>d.asin===a)&&savedInfo[a]).map(a=>{const x=savedInfo[a];return {asin:a,title:x.t,title_ko:x.k,image:x.i,url:x.u||`https://www.amazon.com/dp/${a}?tag=mikookzip-20`,cat:x.c,ended:true};})
+    const ended=[...saved].filter(a=>!liveIds.has(a)&&!live.some(d=>d.asin===a)&&savedInfo[a]).map(a=>{const x=savedInfo[a];return {asin:a,title:x.t,title_ko:x.k,image:x.i,url:`https://www.amazon.com/dp/${a}?tag=mikookziphotdeal-20`,cat:x.c,ended:true};})
       .filter(d=>!Q||matchScore(d,Q));
     list=list.concat(ended);
     bar=(onSale?`<div class="savedbar">${t.savedOn(onSale)}</div>`:'')+(!window.MZ.user&&window.MZ.authReady?`<div class="savedbar">${t.savedHint} <button data-login>${t.login}</button></div>`:'');}
