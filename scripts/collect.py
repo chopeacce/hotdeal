@@ -61,7 +61,7 @@ PRIORITY_QUERIES = [
     "takis", "cheez-it", "goldfish", "jack link's", "chick-fil-a", "oreo", "lindt", "reese's", "liquid iv", "celsius",
     # 패션
     "gap", "levi's", "new balance", "adidas", "nike", "free people", "crocs", "birkenstock", "carhartt",
-    "columbia", "the north face", "smirly", "calvin klein", "champion", "crz yoga", "amazon essentials", "hanes", "uggs", "hoka",
+    "columbia", "the north face", "smirly", "tommy hilfiger", "chefman", "calvin klein", "champion", "crz yoga", "amazon essentials", "hanes", "uggs", "hoka",
 ]
 for _q in PRIORITY_QUERIES:
     FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
@@ -498,18 +498,40 @@ WATCH_CATS = {"뷰티": "beauty", "식품": "food", "간식": "food", "패션": 
               "beauty": "beauty", "food": "food", "fashion": "fashion", "living": "living", "digital": "digital"}
 
 
+# 사이트 관리자 화면에서 추가한 "지켜볼 상품"은 Firebase(Firestore)에 저장돼요. 읽기는 공개라서 키 없이 읽을 수 있어요.
+FIRESTORE_LIST = ("https://firestore.googleapis.com/v1/projects/mikookzip-hotdeal/databases/(default)/documents/watchItems"
+                  "?pageSize=300&key=AIzaSyApdMlKQL1UFscdVebx06qo6qyIQS0fuMw")
+
+
+def firestore_watch_lines():
+    try:
+        req = urllib.request.Request(FIRESTORE_LIST, headers={"User-Agent": "mikookzip-collector"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            docs = json.loads(r.read().decode("utf-8")).get("documents", [])
+    except Exception as e:
+        LOG.append(f"[지켜보는 상품] 사이트 목록을 못 읽음: {e}")
+        return []
+    lines = []
+    for doc in docs:
+        f = {k: (v.get("stringValue") or "") for k, v in doc.get("fields", {}).items()}
+        if f.get("link"):
+            lines.append(" | ".join([f["link"].replace("|", " "), f.get("name", "").replace("|", " "), f.get("cat", "")]))
+    LOG.append(f"[지켜보는 상품] 사이트에서 추가한 상품 {len(lines)}개")
+    return lines
+
+
 def watch_deals(old):
     """직접 골라 둔 상품을 계속 지켜보다가, 할인할 때만 일반 핫딜로 보여준다."""
-    return insta_deals(old, path=WATCH_FILE, insta=False)
+    return insta_deals(old, path=WATCH_FILE, insta=False, extra=firestore_watch_lines())
 
 
-def insta_deals(old, path=INSTA_FILE, insta=True):
+def insta_deals(old, path=INSTA_FILE, insta=True, extra=()):
     """인스타에 소개한 상품 중 지금 아마존에서 할인 중인 것만 맨 위에 올린다."""
     out = []
-    if not os.path.exists(path):
-        return out
+    lines = (list(open(path, encoding="utf-8")) if os.path.exists(path) else []) + list(extra)
     now = time.time()
-    for n, line in enumerate(open(path, encoding="utf-8")):
+    seen = set()
+    for n, line in enumerate(lines):
         line = line.strip()
         if not line or line.startswith("#"):
             continue
@@ -517,8 +539,9 @@ def insta_deals(old, path=INSTA_FILE, insta=True):
         key = "short:" + parts[0]
         asin = parts[0].upper() if re.fullmatch(r"B0[0-9A-Za-z]{8}", parts[0]) else (LINK_ASIN.get(key) or find_asin(resolve(parts[0])))
         LINK_ASIN[key] = asin or ""
-        if not asin:
+        if not asin or asin in seen:
             continue
+        seen.add(asin)
         prev = dict(old.get(asin, {}))
         info = {}
         if now - (prev.get("checked_at") or 0) > 4 * 3600:
@@ -567,7 +590,7 @@ TRUSTED_SOURCES = {"Hip2Save", "9to5Toys", "KrazyCouponLady", "MojoSavings", "Th
 KNOWN_BRAND = re.compile(r"\b(?:" + "|".join(re.escape(b) for b in amazon_search.KBEAUTY_BRANDS + [
     "e.l.f.", "elf", "l'oreal", "maybelline", "nyx", "cerave", "la roche-posay", "neutrogena", "olaplex", "k18",
     "summer fridays", "sol de janeiro", "drunk elephant", "the ordinary", "tree hut", "mielle", "revlon", "dyson",
-    "stanley", "owala", "yeti", "smirly", "hydro flask", "ninja", "shark", "cosori", "keurig", "nespresso", "le creuset",
+    "stanley", "owala", "yeti", "smirly", "chefman", "hydro flask", "ninja", "shark", "cosori", "keurig", "nespresso", "le creuset",
     "kitchenaid", "vitamix", "levoit", "bissell", "roborock", "lodge", "pyrex", "oxo", "simplehuman", "brita",
     "gap", "levi's", "ugg", "crocs", "new balance", "adidas", "nike", "carhartt", "columbia", "the north face",
     "calvin klein", "tommy hilfiger", "champion", "free people", "birkenstock", "hoka", "crz yoga",

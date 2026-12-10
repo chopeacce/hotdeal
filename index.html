@@ -171,6 +171,8 @@
   .fm label{display:block;font-size:12.5px;font-weight:700;color:var(--sub);margin:10px 0 4px}
   .fm input{width:100%;box-sizing:border-box;height:42px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:16px}
   .fm .gbtn{margin-top:16px;background:#e0245e;color:#fff;border:0}
+  .fm .gbtn:hover{background:#c81e52}
+  .gbtn:disabled{opacity:.6}
   .pickhead{margin-top:18px}
   .mcodes.locked{filter:blur(5px);pointer-events:none;user-select:none}
   .grid.locked{filter:blur(7px);pointer-events:none;user-select:none;max-height:520px;overflow:hidden;opacity:.85}
@@ -284,7 +286,7 @@ const T = {
       foot1:'공개된 딜 정보를 모아 보여주는 사이트예요. 가격과 코드는 표시된 시각 기준이며 언제든 바뀔 수 있어요.',
       foot2:'이 사이트의 링크로 구매하면 미쿡집이 아마존 어소시에이트로서 수수료를 받을 수 있어요. 구매 가격에는 영향이 없어요.',
       privacy:'개인정보 처리방침',mcT:'회원 전용 할인코드',mcAdd:'+ 코드 추가',mcGo:'사이트 가기',mcUntil:d=>`${d}까지`,mcCopied:'코드 복사 완료! 결제할 때 붙여넣으세요',mcNone:'아직 등록된 회원 전용 코드가 없어요. 곧 채워질 거예요!',
-      mcF:{store:'쇼핑몰 이름 (예: 울타리몰)',code:'할인코드',desc:'혜택 (예: 첫 주문 $10 할인)',url:'쇼핑몰 링크 (https://...)',until:'마감일 (없으면 비워두기)',save:'저장',edit:'수정',del:'삭제',delQ:'이 코드를 지울까요?',need:'쇼핑몰 이름과 코드는 꼭 넣어 주세요',saved:'저장했어요'},gateT:'미쿡집 회원만 받는 할인코드',gateP:'울타리몰·한품 같은 쇼핑몰에서 쓸 수 있는 미쿡집 회원 전용 할인코드와 인스타에 소개한 미쿡집 PICK을 모아 뒀어요. 구글 계정으로 3초면 가입돼요.',gateB:'로그인하고 보기',mineHi:n=>`${n}님만 볼 수 있는 할인코드예요.`,noPick:'지금 할인 중인 미쿡집 PICK이 없어요. 할인이 시작되면 여기에 바로 보여요.',noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
+      mcF:{store:'쇼핑몰 이름 (예: 울타리몰)',code:'할인코드',desc:'혜택 (예: 첫 주문 $10 할인)',url:'쇼핑몰 링크 (https://...)',until:'마감일 (없으면 비워두기)',save:'저장',edit:'수정',del:'삭제',delQ:'이 코드를 지울까요?',need:'쇼핑몰 이름과 코드는 꼭 넣어 주세요',saved:'저장했어요'},gateT:'미쿡집 회원만 받는 할인코드',gateP:'울타리몰·한품 같은 쇼핑몰에서 쓸 수 있는 미쿡집 회원 전용 할인코드와 인스타에 소개한 미쿡집 PICK을 모아 뒀어요. 구글 계정으로 3초면 가입돼요.',gateB:'로그인하고 보기',mineHi:n=>`${n}님만 볼 수 있는 할인코드예요.`,wT:'지켜볼 상품 관리',wP:'아마존 링크를 넣어 두면 수집기가 계속 가격을 확인하다가, 할인할 때 사이트에 핫딜로 올려요. 15~20분 뒤부터 반영돼요.',wLink:'아마존 링크',wName:'상품 이름 (한국어, 비워도 돼요)',wCat:'카테고리',wAuto:'자동',wAdd:'추가',wOk:'추가했어요! 할인 중이면 곧 사이트에 떠요',wBad:'아마존 링크(a.co, amzn.to, amazon.com)를 넣어 주세요',wNone:'아직 추가한 상품이 없어요.',noPick:'지금 할인 중인 미쿡집 PICK이 없어요. 할인이 시작되면 여기에 바로 보여요.',noSaved:'아직 찜한 상품이 없어요. 상품 사진 위 하트를 눌러 찜해 보세요.',ended:'지금은 할인 중이 아니에요. 다시 할인하면 여기에 바로 보여요.',view:'아마존에서 보기',
       savedOn:n=>`찜한 상품 ${n}개가 지금 할인 중이에요!`,savedNew:n=>`찜한 상품 ${n}개가 새로 할인 중이에요! 눌러서 보기`,
       savedHint:'로그인하면 폰·컴퓨터 어디서든 찜 목록이 똑같이 보여요.',login:'로그인',
       lgT:'로그인하고 찜 목록 저장하기',lgP:'구글 계정으로 로그인하면 찜한 상품이 폰과 컴퓨터 어디서든 똑같이 보여요. 찜한 상품이 할인하면 사이트에 들어왔을 때 바로 알려드려요.',
@@ -304,7 +306,7 @@ const T = {
       foot1:'We gather publicly posted deals. Prices and codes are as of the time shown and may change at any time.',
       foot2:'Purchases through links on this site may earn Mikookzip a commission at no extra cost to you.',
       privacy:'Privacy policy',mcT:'Members-only promo codes',mcAdd:'+ Add code',mcGo:'Visit store',mcUntil:d=>`Until ${d}`,mcCopied:'Code copied! Paste it at checkout',mcNone:'No members-only codes yet. Coming soon!',
-      mcF:{store:'Store name',code:'Promo code',desc:'Benefit (e.g. $10 off first order)',url:'Store link (https://...)',until:'Expires (leave blank if none)',save:'Save',edit:'Edit',del:'Delete',delQ:'Delete this code?',need:'Store name and code are required',saved:'Saved'},gateT:'Promo codes just for Mikookzip members',gateP:'Exclusive promo codes for stores like Wooltari and Hanpoom, plus the Mikookzip PICKs featured on our Instagram. Sign up with Google in seconds.',gateB:'Sign in to see',mineHi:n=>`Codes just for you${n?', '+n:''}.`,noPick:'No Mikookzip PICKs on sale right now. They show up here as soon as a sale starts.',noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
+      mcF:{store:'Store name',code:'Promo code',desc:'Benefit (e.g. $10 off first order)',url:'Store link (https://...)',until:'Expires (leave blank if none)',save:'Save',edit:'Edit',del:'Delete',delQ:'Delete this code?',need:'Store name and code are required',saved:'Saved'},gateT:'Promo codes just for Mikookzip members',gateP:'Exclusive promo codes for stores like Wooltari and Hanpoom, plus the Mikookzip PICKs featured on our Instagram. Sign up with Google in seconds.',gateB:'Sign in to see',mineHi:n=>`Codes just for you${n?', '+n:''}.`,wT:'Watched products',wP:'Add an Amazon link and the collector keeps checking its price, then posts it as a deal when it goes on sale. Takes effect in 15-20 min.',wLink:'Amazon link',wName:'Product name (optional)',wCat:'Category',wAuto:'Auto',wAdd:'Add',wOk:'Added! It will show up soon if it is on sale',wBad:'Please enter an Amazon link (a.co, amzn.to, amazon.com)',wNone:'No products yet.',noPick:'No Mikookzip PICKs on sale right now. They show up here as soon as a sale starts.',noSaved:'No saved items yet. Tap the heart on a product to save it.',ended:'Not on sale right now. It will show here again when it goes on sale.',view:'View on Amazon',
       savedOn:n=>`${n} saved item${n>1?'s are':' is'} on sale now!`,savedNew:n=>`${n} saved item${n>1?'s are':' is'} newly on sale! Tap to see`,
       savedHint:'Sign in to see the same saved list on your phone and computer.',login:'Sign in',
       lgT:'Sign in to keep your saved items',lgP:'Sign in with Google to see your saved items on any device. When a saved item goes on sale, we show it as soon as you visit.',
@@ -633,9 +635,29 @@ function openLogin(){const t=T[lang];
   openSheet(`<h3>${t.lgT}</h3><p>${t.lgP}</p>`+(INAPP?`<p style="color:var(--ink,#111)">${t.inapp}</p><button class="gbtn" id="cpUrl">${t.copyUrl}</button>`:`<button class="gbtn" id="gLogin">${gIcon}${t.lgG}</button>`)+`<div class="small">${t.lgS} <a href="privacy.html">${t.privacy}</a></div>`);
   const g=$('#gLogin');if(g)g.onclick=async()=>{g.disabled=true;try{const r=await window.MZ.login();closeSheet();toast(t.welcome((r&&r.user&&r.user.displayName)||''));}catch(e){if(!/popup-closed|cancelled-popup/.test(e&&e.code||''))toast(t.loginFail+' ('+((e&&(e.code||e.message))||'error')+')');}g.disabled=false;};
   const c=$('#cpUrl');if(c)c.onclick=async()=>{const u=location.href;try{await navigator.clipboard.writeText(u)}catch{const a=document.createElement('textarea');a.value=u;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(t.urlCopied);};}
+// ===== 관리자: 지켜볼 상품 (아마존 링크만 넣으면 수집기가 계속 확인하다가 할인할 때 사이트에 올려요) =====
+let WATCH=[];
+function watchHtml(){const t=T[lang];
+  return `<h3>${t.wT}</h3><p>${t.wP}</p><div class="fm">
+    <label>${t.wLink}</label><input id="wLink" inputmode="url" placeholder="https://a.co/d/...">
+    <label>${t.wName}</label><input id="wName" maxlength="80">
+    <label>${t.wCat}</label><select id="wCat" style="width:100%;height:42px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:inherit;font-size:16px;background:#fff">
+      ${[['',t.wAuto],['뷰티',t.cBeauty],['식품',t.cFood],['패션',t.cFashion],['생활',t.cLiving],['디지털',t.cDigital]].map(([v,l])=>`<option value="${v}">${esc(l)}</option>`).join('')}</select>
+    <button class="gbtn" id="wAdd">${t.wAdd}</button></div>
+    <div style="margin-top:16px;max-height:40vh;overflow:auto">${WATCH.length?WATCH.map(w=>`<div style="display:flex;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--line)"><div style="flex:1;min-width:0"><b style="font-size:14px">${esc(w.name||'-')}</b><div style="font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(w.cat||t.wAuto)} · ${esc(w.link)}</div></div><button class="sbtn danger" style="width:auto;margin:0;height:34px;padding:0 10px" data-wdel="${esc(w.id)}">${t.mcF.del}</button></div>`).join(''):`<p style="color:var(--mute)">${t.wNone}</p>`}</div>`;}
+function openWatch(){openSheet(watchHtml());bindWatch();if(window.MZ.watchOn)window.MZ.watchOn();}
+function bindWatch(){const t=T[lang];const b=$('#wAdd');if(!b)return;
+  b.onclick=async()=>{let link=$('#wLink').value.trim();const m=link.match(/https?:\/\/\S+/);if(m)link=m[0];
+    if(!/^(https?:\/\/)?([\w-]+\.)*(amazon\.com|a\.co|amzn\.to|amzn\.com|link\.amazon)\//i.test(link)&&!/^B0[0-9A-Z]{8}$/i.test(link)){toast(t.wBad);return;}
+    if(!/^https?:/i.test(link)&&!/^B0/i.test(link))link='https://'+link;
+    b.disabled=true;try{await window.MZ.addWatch({link,name:$('#wName').value.trim(),cat:$('#wCat').value});$('#wLink').value='';$('#wName').value='';toast(t.wOk);}catch(e){toast(t.loginFail+' ('+(e.code||e.message)+')');}b.disabled=false;};
+  document.querySelectorAll('[data-wdel]').forEach(x=>x.onclick=()=>{if(confirm(t.mcF.delQ))window.MZ.delWatch(x.dataset.wdel).catch(e=>toast(e.code||e.message));});}
+window.MZ.setWatch=list=>{WATCH=(list||[]).sort((a,b)=>String(b.created||'').localeCompare(String(a.created||'')));
+  if(!$('#sheet').hidden&&$('#wAdd')){const k={l:$('#wLink').value,n:$('#wName').value,c:$('#wCat').value};openSheet(watchHtml());$('#wLink').value=k.l;$('#wName').value=k.n;$('#wCat').value=k.c;bindWatch();}};
 function openMe(){const t=T[lang],u=window.MZ.user;
-  openSheet(`<h3>${t.me}</h3><div class="who"><span class="av">${avatar(u)}</span><div><b>${esc(u.name||'')}</b><div style="color:var(--mute);font-size:13px">${esc(u.email||'')}</div></div></div><p>${t.synced}</p><button class="sbtn" id="outBtn">${t.logout}</button><button class="sbtn danger" id="delBtn">${t.del}</button><div class="small"><a href="privacy.html">${t.privacy}</a></div>`);
+  openSheet(`<h3>${t.me}</h3><div class="who"><span class="av">${avatar(u)}</span><div><b>${esc(u.name||'')}</b><div style="color:var(--mute);font-size:13px">${esc(u.email||'')}</div></div></div><p>${t.synced}</p>${window.MZ.isAdmin?`<button class="gbtn" id="watchBtn" style="margin-bottom:4px">${t.wT}</button>`:''}<button class="sbtn" id="outBtn">${t.logout}</button><button class="sbtn danger" id="delBtn">${t.del}</button><div class="small"><a href="privacy.html">${t.privacy}</a></div>`);
   $('#outBtn').onclick=async()=>{await window.MZ.logout();closeSheet();};
+  const wb=$('#watchBtn');if(wb)wb.onclick=openWatch;
   $('#delBtn').onclick=async()=>{if(!confirm(t.delQ))return;try{await window.MZ.remove();closeSheet();toast(t.deleted);}catch(e){toast(t.loginFail);}};}
 function drawAcct(){const b=$('#acctBtn');if(!window.MZ.authReady)return;b.hidden=false;const u=window.MZ.user;
   b.setAttribute('aria-label',u?T[lang].me:T[lang].login);
@@ -713,6 +735,10 @@ if(cfg&&cfg.apiKey&&MZ){try{
   const ADMINS=(window.MZ_ADMINS||[]).map(x=>x.toLowerCase());
   MZ.saveCode=(id,v)=>id?FS.updateDoc(FS.doc(db,'memberCodes',id),v):FS.addDoc(FS.collection(db,'memberCodes'),{...v,created:new Date().toISOString()});
   MZ.deleteCode=id=>FS.deleteDoc(FS.doc(db,'memberCodes',id));
+  let watchUnsub=null;
+  MZ.watchOn=()=>{if(watchUnsub||!MZ.isAdmin)return;watchUnsub=FS.onSnapshot(FS.collection(db,'watchItems'),qs=>MZ.setWatch(qs.docs.map(d=>({id:d.id,...d.data()}))),e=>console.warn('watch',e));};
+  MZ.addWatch=v=>FS.addDoc(FS.collection(db,'watchItems'),{link:v.link.slice(0,500),name:v.name.slice(0,80),cat:v.cat,created:new Date().toISOString()});
+  MZ.delWatch=id=>FS.deleteDoc(FS.doc(db,'watchItems',id));
   const push=()=>{if(!ref)return;clearTimeout(writing);writing=setTimeout(()=>{const {ids,info}=MZ.getLocal();
     const keep={};ids.forEach(a=>{if(info[a])keep[a]=info[a];});
     FS.setDoc(ref,{ids,info:keep,updated:FS.serverTimestamp()}).catch(e=>console.warn('save failed',e));},400);};
