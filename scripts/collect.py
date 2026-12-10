@@ -546,6 +546,9 @@ def insta_deals(old, path=INSTA_FILE, insta=True, extra=()):
         info = {}
         if now - (prev.get("checked_at") or 0) > 4 * 3600:
             info = amazon_page(asin)
+            if info.get("blocked") and not prev.get("checked_at"):
+                time.sleep(3)
+                info = amazon_page(asin)
             if not info.get("blocked"):
                 prev.update({"checked_at": int(now), "amz_price": info.get("price"), "list_price": info.get("list_price"),
                              "list_kind": info.get("list_kind"), "rating": info.get("rating"), "reviews": info.get("reviews")})
@@ -821,6 +824,10 @@ def main():
         if d.get("ok"):
             return age > 2 * 3600
         return age > (8 if d.get("watch") else 20) * 3600
+    # 내 PICK·인스타템·지켜보는 상품을 먼저 확인한다 (아마존이 막기 전에 확인 기회를 먼저 쓰도록)
+    picks = my_deals(old)
+    picks += [d for d in insta_deals(old) if d["asin"] not in {p["asin"] for p in picks}]
+    picks += [d for d in watch_deals(old) if d["asin"] not in {p["asin"] for p in picks}]
     todo = sorted([d for d in deals if _due(d)],
                   key=lambda d: (not d.get("ok"), not KNOWN_BRAND.search(d.get("title") or ""), d["asin"] not in PREFETCH, bool(d.get("watch")), d.get("cat") not in ("beauty_any", "kbeauty"), d.get("checked_at") or 0))[:2500]
     from concurrent.futures import ThreadPoolExecutor
@@ -928,9 +935,6 @@ def main():
     deals = [d for d in deals if not d.get("watch") or (d.get("ok") and d.get("title"))]
     json.dump(state, open(STATE_FILE, "w", encoding="utf-8"))
 
-    picks = my_deals(old)
-    picks += [d for d in insta_deals(old) if d["asin"] not in {p["asin"] for p in picks}]
-    picks += [d for d in watch_deals(old) if d["asin"] not in {p["asin"] for p in picks}]
     pick_asins = {p["asin"] for p in picks}
     deals = picks + [d for d in deals if d["asin"] not in pick_asins]
     translate_titles(deals)
