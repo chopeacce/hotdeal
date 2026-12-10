@@ -1,5 +1,5 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
@@ -41,7 +41,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
@@ -251,19 +251,19 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
+[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
+[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
 [Slickdeals] 글 25개
@@ -336,7 +336,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=beauty%20of%20joseon%)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=d%27alba%20white%20tr)
+[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=d%27alba%20white%20tr)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=abib%20heartleaf%20su)
 [Slickdeals] 글 14개
@@ -366,7 +366,7 @@
 [Slickdeals] 글 4개
 [Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=mixsoon%20bean%20esse)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=isntree%20hyaluronic%)
+[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=isntree%20hyaluronic%)
 [Slickdeals] 글 1개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=aestura%20atobarrier%)
 [Slickdeals] 글 25개
@@ -378,16 +378,14 @@
 차트 gp/new-releases/home-garden: 50개
 차트 빈 페이지 gp/bestsellers/kitchen (3781자)
 차트 빈 페이지 gp/bestsellers/kitchen (3781자)
-차트 빈 페이지 gp/bestsellers/kitchen (3781자)
-차트 gp/bestsellers/kitchen: 0개
+차트 gp/bestsellers/kitchen: 50개
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
-차트 빈 페이지 gp/movers-and-shakers/kitchen (345740자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (345901자)
 차트 gp/movers-and-shakers/kitchen: 0개
 차트 gp/bestsellers/home-garden/1063252: 50개
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
 차트 gp/bestsellers/appliances: 50개
-차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
 차트 gp/bestsellers/beauty?pg=2: 50개
 차트로 감시 목록 추가: 0개 (전체 2090개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -396,20 +394,21 @@
 [인스타템] 37개 중 지금 할인 중 11개
 [지켜보는 상품] 사이트에서 추가한 상품 1개
 [지켜보는 상품] 2개 중 지금 할인 중 2개
-아마존 확인: 23개 (8초), 남은 것 2477개
-번역/분류: 46개
-사이트에 보이는 딜: 150
-빠진 이유: {"지금은 할인 아님": 26, "딜 글에 정가/할인가 없음": 385, "카테고리 제외": 278, "구린 상품 (AI 판정)": 480, "할인 없음": 183, "할인 작음": 39, "별점 4.0 미만 또는 리뷰 50개 미만": 154, "정기배송 할인이라 제외": 31, "정가 부풀리기 의심": 48, "인기 생활템 아님": 16, "트렌디하지 않은 패션": 37, "중복": 7, "코드 할인 금액 모름": 7, "핫하지 않은 전자기기": 1, "할인율 과장 의심 (70% 초과)": 1}
+아마존 확인: 16개 (9초), 남은 것 2484개
+번역/분류: 48개
+사이트에 보이는 딜: 148
+빠진 이유: {"지금은 할인 아님": 26, "카테고리 제외": 277, "구린 상품 (AI 판정)": 482, "딜 글에 정가/할인가 없음": 390, "할인 작음": 39, "별점 4.0 미만 또는 리뷰 50개 미만": 154, "할인 없음": 180, "정기배송 할인이라 제외": 33, "정가 부풀리기 의심": 48, "인기 생활템 아님": 15, "트렌디하지 않은 패션": 36, "중복": 7, "코드 할인 금액 모름": 7, "핫하지 않은 전자기기": 1, "할인율 과장 의심 (70% 초과)": 1}
 
-링크추적 543934자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20508423-tenet-digital-4k-uhd-5-pur
-링크추적 570090자, 아마존 55개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20508402-covergirl-perfect-point-pl
+링크추적 543997자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20508423-tenet-digital-4k-uhd-5-pur
+링크추적 570287자, 아마존 55개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20508402-covergirl-perfect-point-pl
+링크추적 403: https://dealsfinders.com/apasiri-dog-chew-bones-deal-amazon/
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Tenet Digital 4K UHD | $5 Purchase | Prime Video | https://slickdeals.net/f/20508423-tenet-digital-4k-uhd-5-purchase-prime-video?utm_source=rss&utm_content=def&utm_medium=
 Slickdeals: 100-Count 7.5" Amazon Basics Disposable Flexible Striped Pla | https://slickdeals.net/f/20508213-100-count-7-5-amazon-basics-disposable-flexible-striped-plastic-straws-0-95-free-shipp
 DealNews: Shure DMK57-52 Drum Microphone Kit for $365 + free shipping | https://www.dealnews.com/products/Shure/Shure-DMK57-52-Drum-Microphone-Kit/570264.html?iref=rss
 DealNews: Keeley Compressor Plus Pedal for $127 + free shipping | https://www.dealnews.com/products/Keeley/Keeley-Compressor-Plus-Pedal/530692.html?iref=rss
-DealNews: Nelko 2-in-1 Label Maker & Sticker Printer for $21 + free sh | https://www.dealnews.com/products/Nelko/Nelko-2-in-1-Label-Maker-Sticker-Printer/569566.html?iref=rss
-DealNews: Jack & Pup 12" Bully Sticks for Medium / Large Dogs 10-Count | https://www.dealnews.com/Jack-Pup-12-Bully-Sticks-for-Medium-Large-Dogs-10-Count-for-40-free-shipping/22482018.html?iref
 DealNews: Hugear Eirian Collection Non-Slip Machine Washable Area Rug  | https://www.dealnews.com/Hugear-Eirian-Collection-Non-Slip-Machine-Washable-Area-Rug-for-17-free-shipping-w-Prime/224821
+DealNews: Nelko 2-in-1 Label Maker & Sticker Printer for $21 + free sh | https://www.dealnews.com/products/Nelko/Nelko-2-in-1-Label-Maker-Sticker-Printer/569566.html?iref=rss
 DealNews: Washable Vintage Non-Slip Area Rug for $12 + free shipping w | https://www.dealnews.com/Washable-Vintage-Non-Slip-Area-Rug-for-12-free-shipping-w-Prime/22482110.html?iref=rss
+Slickdeals: Levoit Superior Nook Evaporative Humidifier, Mist-Free, Tap- | https://slickdeals.net/f/20484249-levoit-superior-nook-evaporative-humidifier-mist-free-tap-water-friendly-3l-30h-runtim
