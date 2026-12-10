@@ -10,6 +10,7 @@ on:
       - data/my-deals.txt
       - data/blocklist.txt
       - data/insta-items.txt
+      - data/watch-items.txt
       - scripts/**
       - .github/workflows/collect.yml
 

@@ -55,13 +55,13 @@ for _q in ["owala", "stanley", "yeti", "dyson", "ninja", "e.l.f.", "medicube", "
 # 뷰티, 간식, 패션은 인기 브랜드를 매번 확인한다 (특히 패션)
 PRIORITY_QUERIES = [
     # 뷰티
-    "elf cosmetics", "maybelline", "loreal", "nyx", "la roche-posay", "cosrx", "anua", "beauty of joseon", "biodance",
+    "vt cosmetics", "d'alba", "medicube", "elf cosmetics", "maybelline", "loreal", "nyx", "la roche-posay", "cosrx", "anua", "beauty of joseon", "biodance",
     "olaplex", "sol de janeiro", "summer fridays", "drunk elephant", "tree hut", "mielle",
     # 간식
     "takis", "cheez-it", "goldfish", "jack link's", "chick-fil-a", "oreo", "lindt", "reese's", "liquid iv", "celsius",
     # 패션
     "gap", "levi's", "new balance", "adidas", "nike", "free people", "crocs", "birkenstock", "carhartt",
-    "columbia", "the north face", "calvin klein", "champion", "crz yoga", "amazon essentials", "hanes", "uggs", "hoka",
+    "columbia", "the north face", "smirly", "calvin klein", "champion", "crz yoga", "amazon essentials", "hanes", "uggs", "hoka",
 ]
 for _q in PRIORITY_QUERIES:
     FEEDS.append(("Slickdeals", "https://slickdeals.net/newsearch.php?q=" + urllib.parse.quote(_q)
@@ -493,21 +493,29 @@ def my_deals(old):
 
 
 INSTA_FILE = os.path.join(os.path.dirname(__file__), "..", "data", "insta-items.txt")
+WATCH_FILE = os.path.join(os.path.dirname(__file__), "..", "data", "watch-items.txt")
+WATCH_CATS = {"뷰티": "beauty", "식품": "food", "간식": "food", "패션": "fashion", "생활": "living", "디지털": "digital",
+              "beauty": "beauty", "food": "food", "fashion": "fashion", "living": "living", "digital": "digital"}
 
 
-def insta_deals(old):
+def watch_deals(old):
+    """직접 골라 둔 상품을 계속 지켜보다가, 할인할 때만 일반 핫딜로 보여준다."""
+    return insta_deals(old, path=WATCH_FILE, insta=False)
+
+
+def insta_deals(old, path=INSTA_FILE, insta=True):
     """인스타에 소개한 상품 중 지금 아마존에서 할인 중인 것만 맨 위에 올린다."""
     out = []
-    if not os.path.exists(INSTA_FILE):
+    if not os.path.exists(path):
         return out
     now = time.time()
-    for n, line in enumerate(open(INSTA_FILE, encoding="utf-8")):
+    for n, line in enumerate(open(path, encoding="utf-8")):
         line = line.strip()
         if not line or line.startswith("#"):
             continue
         parts = [p.strip() for p in line.split("|")]
         key = "short:" + parts[0]
-        asin = LINK_ASIN.get(key) or find_asin(resolve(parts[0]))
+        asin = parts[0].upper() if re.fullmatch(r"B0[0-9A-Za-z]{8}", parts[0]) else (LINK_ASIN.get(key) or find_asin(resolve(parts[0])))
         LINK_ASIN[key] = asin or ""
         if not asin:
             continue
@@ -525,17 +533,19 @@ def insta_deals(old):
         price, orig = prev.get("amz_price"), prev.get("list_price")
         pct = round((1 - price / orig) * 100) if price and orig and orig > price else 0
         name = parts[1] if len(parts) > 1 and parts[1] else ""
+        cat = WATCH_CATS.get((parts[2] if len(parts) > 2 else "").strip().lower()) or prev.get("cat")
         out.append({
             "asin": asin, "title": prev.get("title") or name or f"Amazon {asin}", "title_ko": name or prev.get("title_ko"),
-            "cat": prev.get("cat"), "good": True, "price": price if pct else None, "original": orig if pct else None,
+            "cat": cat, "good": True, "price": price if pct else None, "original": orig if pct else None,
             "discount": pct or None, "kind": prev.get("list_kind") or "list", "code": None, "clip": False,
-            "source": "미쿡집 인스타템", "pick": True, "insta": True, "order": 100 + n, "ok": pct >= 5,
-            "why": "" if pct >= 5 else ("지금은 할인 아님" if prev.get("checked_at") else "인스타템 확인 대기"), "checked_at": prev.get("checked_at"), "price_at": prev.get("checked_at"),
+            "source": "미쿡집 인스타템" if insta else "미쿡집 추천", "pick": insta, "insta": insta, "order": (100 + n) if insta else None,
+            "own_name": bool(name), "mine": True, "ok": pct >= 5,
+            "why": "" if pct >= 5 else ("지금은 할인 아님" if prev.get("checked_at") else "확인 대기"), "checked_at": prev.get("checked_at"), "price_at": prev.get("checked_at"),
             "posted": int(now), "image": prev.get("image"), "rating": prev.get("rating"), "reviews": prev.get("reviews"),
             "amz_price": prev.get("amz_price"), "list_price": prev.get("list_price"), "list_kind": prev.get("list_kind"),
             "url": f"https://www.amazon.com/dp/{asin}?tag={TAG}",
         })
-    LOG.append(f"[인스타템] {len(out)}개 중 지금 할인 중 {sum(1 for d in out if d['ok'])}개")
+    LOG.append(f"[{'인스타템' if insta else '지켜보는 상품'}] {len(out)}개 중 지금 할인 중 {sum(1 for d in out if d['ok'])}개")
     return out
 
 BAD_EXAMPLES = []
@@ -548,7 +558,7 @@ KEYWORDS = {
     "beauty": r"skin|serum|toner|sunscreen|spf|moistur|cleanser|lotion|makeup|lipstick|mascara|eyeliner|foundation|nail|hair|shampoo|conditioner|perfume|fragrance|beauty|mask|cream|balm|razor|shaver|tallow",
     "food": r"snack|candy|chocolate|coffee|tea\b|protein|gummies|vitamin|supplement|drink|soda|cookie|chips|jerky|cheese|sauce|seasoning|cereal|nuts|grocery|water|juice|powerade|keebler",
     "fashion": r"women's|men's|dress|shirt|pants|jacket|hoodie|sweater|pullover|leggings|jeans|shoe|sneaker|boot|sock|gloves|hat|bag|wallet|jewelry|bracelet|necklace|earring|belt|pajama|bikini|swimsuit|sweatpants|skirt|coat|vest",
-    "living": r"kitchen|cookware|pan|knife|towel|bath|rug|bedding|sheet|pillow|blanket|comforter|mattress|storage|organizer|cleaning|vacuum|mop|lamp|light|curtain|frame|candle|furniture|sofa|chair|shelf|basket|trash|laundry|christmas|decor|wreath|garland|plant|garden",
+    "living": r"kitchen|cookware|pan|knife|towel|bath|rug|bedding|sheet|pillow|blanket|comforter|mattress|storage|organizer|cleaning|vacuum|mop|lamp|light|curtain|frame|candle|furniture|charcuterie|cheese board|serving (?:board|tray)|cutting board|sofa|chair|shelf|basket|trash|laundry|christmas|decor|wreath|garland|plant|garden",
 }
 
 
@@ -557,7 +567,7 @@ TRUSTED_SOURCES = {"Hip2Save", "9to5Toys", "KrazyCouponLady", "MojoSavings", "Th
 KNOWN_BRAND = re.compile(r"\b(?:" + "|".join(re.escape(b) for b in amazon_search.KBEAUTY_BRANDS + [
     "e.l.f.", "elf", "l'oreal", "maybelline", "nyx", "cerave", "la roche-posay", "neutrogena", "olaplex", "k18",
     "summer fridays", "sol de janeiro", "drunk elephant", "the ordinary", "tree hut", "mielle", "revlon", "dyson",
-    "stanley", "owala", "yeti", "hydro flask", "ninja", "shark", "cosori", "keurig", "nespresso", "le creuset",
+    "stanley", "owala", "yeti", "smirly", "hydro flask", "ninja", "shark", "cosori", "keurig", "nespresso", "le creuset",
     "kitchenaid", "vitamix", "levoit", "bissell", "roborock", "lodge", "pyrex", "oxo", "simplehuman", "brita",
     "gap", "levi's", "ugg", "crocs", "new balance", "adidas", "nike", "carhartt", "columbia", "the north face",
     "calvin klein", "tommy hilfiger", "champion", "free people", "birkenstock", "hoka", "crz yoga",
@@ -653,7 +663,7 @@ def translate_titles(deals):
         if isinstance(arr, list) and len(arr) == len(chunk):
             for d, t in zip(chunk, arr):
                 if isinstance(t, dict):
-                    if t.get("ko") and not d.get("pick"):
+                    if t.get("ko") and not d.get("pick") and not d.get("own_name"):
                         d["title_ko"] = str(t["ko"])[:160]
                     if t.get("cat") in CATS and (not d.get("cat") or d.get("cat") == "beauty_any"):
                         d["cat"] = t["cat"]
@@ -897,13 +907,14 @@ def main():
 
     picks = my_deals(old)
     picks += [d for d in insta_deals(old) if d["asin"] not in {p["asin"] for p in picks}]
+    picks += [d for d in watch_deals(old) if d["asin"] not in {p["asin"] for p in picks}]
     pick_asins = {p["asin"] for p in picks}
     deals = picks + [d for d in deals if d["asin"] not in pick_asins]
     translate_titles(deals)
     kb = re.compile(KEYWORDS["kbeauty"], re.I)
     for d in deals:
         c = d.get("cat") or d.get("cat_guess")
-        if d.get("pick") or not d.get("ok"):
+        if d.get("pick") or d.get("mine") or not d.get("ok"):
             continue
         if c == "beauty_any":
             c = "beauty"
