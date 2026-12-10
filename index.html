@@ -41,6 +41,14 @@
   .sbox input{flex:1;border:0;outline:0;font-family:inherit;font-size:16px;background:none;-webkit-appearance:none;appearance:none}
   .sbox svg{color:var(--blue);flex:none}
 </style>
+<!-- 방문자 분석 (Google 애널리틱스 GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FN2SR27MHF"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-FN2SR27MHF');
+// 이벤트 보내기 (분석이 막혀 있어도 사이트는 그대로 동작)
+function ga(name,params){try{gtag('event',name,params||{});}catch(e){}}
+</script>
 </head>
 <body>
 <header>
@@ -609,14 +617,14 @@ function applyLang(){
   $('#q').placeholder=t.q;$('#langBtn').textContent=lang==='ko'?'EN':'한국어';render();
 }
 function toast(m){const el=$('#toast');el.onclick=null;el.classList.remove('tap');el.textContent=m;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),1800);}
-async function copy(x){try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement('textarea');a.value=x;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(T[lang].copied);}
+async function copy(x){ga('copy_code',{code_type:tab==='mine'?'members':'amazon'});try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement('textarea');a.value=x;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(T[lang].copied);}
 const CATS=['all','beauty','food','fashion','living','digital'];
 // 지금 보고 있는 카테고리·탭·정렬을 주소(#beauty 등)와 브라우저에 기억해서 새로고침해도 그대로 보이게
 function saveView(){const h=[cat!=='all'?cat:'',tab!=='all'?tab:''].filter(Boolean).join('-');
   try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch{}
   store.set('view',{cat,tab,sort:$('#sort').value});}
-function setCat(c){cat=CATS.includes(c)?c:'all';shown=40;document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));saveView();render();}
-function setTab(x){tab=['code','mine'].includes(x)?x:'all';if(x==='mine')savedOnly=false;shown=40;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));saveView();render();}
+function setCat(c){cat=CATS.includes(c)?c:'all';ga('view_category',{category:cat});shown=40;document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));saveView();render();}
+function setTab(x){tab=['code','mine'].includes(x)?x:'all';ga('view_tab',{tab});if(x==='mine')savedOnly=false;shown=40;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));saveView();render();}
 function loadView(){const v=store.get('view',{})||{};const parts=(location.hash||'').replace('#','').split('-').filter(Boolean);
   const hc=parts.find(p=>CATS.includes(p)), ht=parts.includes('code')?'code':parts.includes('mine')?'mine':'';
   if(v.sort&&[...$('#sort').options].some(o=>o.value===v.sort))$('#sort').value=v.sort;
@@ -633,7 +641,7 @@ function closeSheet(){$('#sheet').hidden=true;}
 function openLogin(){const t=T[lang];
   if(window.MZ.user)return openMe();
   openSheet(`<h3>${t.lgT}</h3><p>${t.lgP}</p>`+(INAPP?`<p style="color:var(--ink,#111)">${t.inapp}</p><button class="gbtn" id="cpUrl">${t.copyUrl}</button>`:`<button class="gbtn" id="gLogin">${gIcon}${t.lgG}</button>`)+`<div class="small">${t.lgS} <a href="privacy.html">${t.privacy}</a></div>`);
-  const g=$('#gLogin');if(g)g.onclick=async()=>{g.disabled=true;try{const r=await window.MZ.login();closeSheet();toast(t.welcome((r&&r.user&&r.user.displayName)||''));}catch(e){if(!/popup-closed|cancelled-popup/.test(e&&e.code||''))toast(t.loginFail+' ('+((e&&(e.code||e.message))||'error')+')');}g.disabled=false;};
+  const g=$('#gLogin');if(g)g.onclick=async()=>{g.disabled=true;try{const r=await window.MZ.login();ga('login',{method:'Google'});closeSheet();toast(t.welcome((r&&r.user&&r.user.displayName)||''));}catch(e){if(!/popup-closed|cancelled-popup/.test(e&&e.code||''))toast(t.loginFail+' ('+((e&&(e.code||e.message))||'error')+')');}g.disabled=false;};
   const c=$('#cpUrl');if(c)c.onclick=async()=>{const u=location.href;try{await navigator.clipboard.writeText(u)}catch{const a=document.createElement('textarea');a.value=u;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}toast(t.urlCopied);};}
 // ===== 관리자: 지켜볼 상품 (아마존 링크만 넣으면 수집기가 계속 확인하다가 할인할 때 사이트에 올려요) =====
 let WATCH=[];
@@ -664,6 +672,13 @@ function drawAcct(){const b=$('#acctBtn');if(!window.MZ.authReady)return;b.hidde
   b.innerHTML=u?`<span class="av">${avatar(u)}</span>`:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"/></svg>';render();}
 $('#acctBtn').onclick=openLogin;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
+// 분석: 아마존으로 나가는 클릭 (어떤 상품·카테고리·화면에서 눌렀는지)
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="amazon.com"]');if(!a)return;
+  const card=a.closest('.card,.mcode');const h=card&&card.querySelector('[data-save]');const asin=h?h.dataset.save:((a.href.match(/\/dp\/([A-Z0-9]{10})/)||[])[1]||'');
+  const d=asin&&DATA.deals.find(x=>x.asin===asin);
+  ga('amazon_click',{asin,item_name:d?(d.title_ko||d.title||'').slice(0,90):'',item_category:d?(d.cat||''):'',price:d&&d.price||undefined,
+    has_code:!!(d&&d.code),pick:!!(d&&(d.pick||d.insta)),view:savedOnly?'saved':tab==='mine'?'members':cat,link_part:a.classList.contains('buy')?'button':a.classList.contains('thumb')?'image':'name',
+    outbound:true,transport_type:'beacon'});},true);
 // 찜한 상품이 새로 할인을 시작했으면 들어왔을 때 알려주기
 function savedAlert(){const seen=store.get('savedSeen',{})||{};const now={};let fresh=0;
   for(const d of DATA.deals){if(d.ok===false||!saved.has(d.asin))continue;now[d.asin]=d.price??0;
@@ -677,7 +692,7 @@ document.addEventListener('click',e=>{
   const c=e.target.closest('[data-code]');if(c){copy(c.dataset.code);return;}
   const h=e.target.closest('[data-save]');if(h){const a=h.dataset.save;
     if(saved.has(a)){saved.delete(a);delete savedInfo[a];}
-    else{if(saved.size>=MAX_SAVED){toast(`찜은 ${MAX_SAVED}개까지 할 수 있어요`);return;}const d=DATA.deals.find(x=>x.asin===a);saved.add(a);if(d)savedInfo[a]=snap(d);}
+    else{if(saved.size>=MAX_SAVED){toast(`찜은 ${MAX_SAVED}개까지 할 수 있어요`);return;}const d=DATA.deals.find(x=>x.asin===a);saved.add(a);ga('add_to_wishlist',{asin:a,item_category:d?(d.cat||''):''});if(d)savedInfo[a]=snap(d);}
     persistSaved();render();return;}
   if(e.target.closest('[data-login]')){openLogin();return;}
   const mc=e.target.closest('[data-mcopy]');if(mc){copy(mc.dataset.mcopy);return;}
@@ -693,7 +708,7 @@ document.addEventListener('click',e=>{
 $('#savedBtn').onclick=()=>{savedOnly=!savedOnly;render();toList();};
 $('#langBtn').onclick=()=>{lang=lang==='ko'?'en':'ko';store.set('lang',lang);applyLang();};
 $('#more').onclick=()=>{shown+=40;render();};
-$('#q').addEventListener('input',()=>{shown=40;render();});
+$('#q').addEventListener('input',()=>{shown=40;render();clearTimeout(ga.q);const v=$('#q').value.trim();if(v.length>1)ga.q=setTimeout(()=>ga('search',{search_term:v.slice(0,60),results:$('#grid').children.length}),1200);});
 $('#sort').onchange=()=>{shown=40;saveView();render();};
 
 // 배너 자동 넘김
