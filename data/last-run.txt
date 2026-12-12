@@ -1,5 +1,5 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
@@ -9,7 +9,7 @@
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -41,7 +41,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
@@ -55,7 +55,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
@@ -95,7 +95,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=kitchen%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
+[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
 [Slickdeals] 글 25개
@@ -309,7 +309,7 @@
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
 [DealNews] 글 47개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
-[DealNews] 글 45개
+[DealNews] 글 44개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c196/Home-Garden/?rss=1)
 [DealNews] 글 38개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/s313/Amazon/?rss=1)
@@ -376,19 +376,14 @@
 나눠서 확인한 상품 페이지: 0개
 차트 빈 페이지 gp/bestsellers/home-garden/1063252?pg=2 (3781자)
 차트 gp/bestsellers/home-garden/1063252?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/appliances?pg=2 (3781자)
 차트 gp/bestsellers/appliances?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/beauty (3781자)
 차트 빈 페이지 gp/bestsellers/beauty (3781자)
 차트 gp/bestsellers/beauty: 50개
 차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
 차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
-차트 빈 페이지 gp/movers-and-shakers/beauty (336034자)
+차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
 차트 gp/movers-and-shakers/beauty: 0개
-차트 빈 페이지 gp/new-releases/beauty (3781자)
 차트 gp/new-releases/beauty: 50개
-차트 빈 페이지 gp/bestsellers/beauty/11060451 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11060451 (3781자)
 차트 gp/bestsellers/beauty/11060451: 50개
 차트로 감시 목록 추가: 0개 (전체 2681개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -397,7 +392,7 @@
 [인스타템] 37개 중 지금 할인 중 12개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 7개
-아마존 확인: 13개 (10초), 남은 것 2487개
+아마존 확인: 3개 (5초), 남은 것 2497개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -423,15 +418,17 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 118
-빠진 이유: {"지금은 할인 아님": 25, "딜 글에 정가/할인가 없음": 638, "AI 판정 대기": 251, "카테고리 제외": 742, "정가 부풀리기 의심": 143, "별점 4.0 미만 또는 리뷰 50개 미만": 262, "할인 작음": 77, "할인 없음": 314, "구린 상품 (AI 판정)": 480, "코드 할인 금액 모름": 8, "인기 생활템 아님": 7, "정기배송 할인이라 제외": 40, "트렌디하지 않은 패션": 12, "중복": 3, "핫하지 않은 전자기기": 2, "할인율 과장 의심 (70% 초과)": 1}
+사이트에 보이는 딜: 119
+빠진 이유: {"지금은 할인 아님": 25, "카테고리 제외": 739, "딜 글에 정가/할인가 없음": 644, "AI 판정 대기": 252, "정가 부풀리기 의심": 143, "별점 4.0 미만 또는 리뷰 50개 미만": 258, "할인 작음": 77, "할인 없음": 312, "구린 상품 (AI 판정)": 478, "코드 할인 금액 모름": 8, "인기 생활템 아님": 7, "정기배송 할인이라 제외": 40, "트렌디하지 않은 패션": 12, "중복": 3, "핫하지 않은 전자기기": 2, "할인율 과장 의심 (70% 초과)": 1}
 
-링크추적 760986자, 아마존 17개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20515140-gooloo-a3-12v-3000a-portab
-링크추적 563669자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20520675-12-dc-comics-superman-gree
-링크추적 910234자, 아마존 0개 []: https://www.dealnews.com/Loona-AI-Robot-Pet-Dog-for-330-free
+링크추적 576553자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20520684-2-qt-whynter-ice-cream-mak
+링크추적 566270자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20520681-5-piece-just-play-inside-o
+링크추적 562867자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20520678-5-dog-man-cat-kid-action-f
+링크추적 565860자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20520675-12-dc-comics-superman-gree
+링크추적 910237자, 아마존 0개 []: https://www.dealnews.com/Loona-AI-Robot-Pet-Dog-for-330-free
 링크추적 915596자, 아마존 0개 []: https://www.dealnews.com/Battlefield-6-Standard-Edition-for-
-링크추적 581003자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20512383-15-oz-365-by-whole-foods-m
-링크추적 564143자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20512380-240-count-now-foods-plant-
+링크추적 584940자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20512383-15-oz-365-by-whole-foods-m
+링크추적 568153자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20512380-240-count-now-foods-plant-
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Beats Pill x Kim Kardashian Wireless Bluetooth Speaker (Ligh | https://slickdeals.net/f/20520243-beats-pill-x-kim-kardashian-wireless-bluetooth-speaker-and-portable-charger-via-usb-c-
@@ -442,3 +439,4 @@ DealNews: Battlefield 6 Standard Edition for PlayStation 5 for $23 + f | https:/
 DealNews: Karmiero Mini Bolt Cutters for $4 + free shipping w/ Prime | https://www.dealnews.com/Karmiero-Mini-Bolt-Cutters-for-4-free-shipping-w-Prime/22493006.html?iref=rss
 DealNews: Crayola Model Magic 14-Piece Deluxe Air Dry Clay for $8 + fr | https://www.dealnews.com/Crayola-Model-Magic-14-Piece-Deluxe-Air-Dry-Clay-for-8-free-shipping-w-Prime/22493005.html?iref
 DealNews: SmartWool Socks & Clothing Deals at Woot: Up to 80% off + fr | https://www.dealnews.com/Smart-Wool-Socks-Clothing-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22492990.html?iref=r
+DealNews: Woot Automotive Deals Market: Up to 92% off + extra 10% off  | https://www.dealnews.com/Woot-Automotive-Deals-Market-Up-to-92-off-extra-10-off-free-shipping-w-Prime/22492989.html?iref
